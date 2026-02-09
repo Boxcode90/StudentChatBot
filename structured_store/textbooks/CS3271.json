@@ -1,0 +1,19 @@
+{
+  "course_code": "CS3271",
+  "textbooks": [
+    {
+      "title": "ReemaThareja, “Programming in C”, Oxford University Press, Second Edition, 2016.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Kernighan, B.W and Ritchie,D.M, “The C Programming language”, Second Edition, Pearson\nEducation, 2015.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

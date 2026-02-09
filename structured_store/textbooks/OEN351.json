@@ -1,0 +1,33 @@
+{
+  "course_code": "OEN351",
+  "textbooks": [
+    {
+      "title": "Garg. S.K., \"Water Supply Engineering\", Khanna Publishers, Delhi, September 2008.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Punmia B.C, Arun K.Jain, Ashok K.Jain, “ Water supply Engineering” Lakshmi publication\nprivate limited, New Delhi, 2016.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Rangwala \"Water Supply and Sanitary Engineering\", February 2022",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Birdie.G.S., \"Water Supply and Sanitary Engineering\", Dhanpat Rai and sons, 2018.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

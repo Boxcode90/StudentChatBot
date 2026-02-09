@@ -1,0 +1,15 @@
+{
+  "course_code": "CCS338",
+  "exercises": [
+    {
+      "number": 1,
+      "title": "docs.opencv.org",
+      "description": null
+    },
+    {
+      "number": 2,
+      "title": "https://opencv.org/opencv-free-course/",
+      "description": null
+    }
+  ]
+}

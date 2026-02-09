@@ -1,0 +1,19 @@
+{
+  "course_code": "CCS339",
+  "textbooks": [
+    {
+      "title": "Bashir and Imran, Mastering Blockchain: Deeper insights into decentralization, cryptography,\nBitcoin, and popular Blockchain frameworks, 2017.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "2.Andreas Antonopoulos, “Mastering Bitcoin: Unlocking Digital Cryptocurrencies”, O’Reilly,",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

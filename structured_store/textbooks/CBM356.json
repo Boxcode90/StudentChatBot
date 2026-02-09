@@ -1,0 +1,19 @@
+{
+  "course_code": "CBM356",
+  "textbooks": [
+    {
+      "title": "Mohan Bansal, “Medical informatics”, Tata McGraw Hill Publishing Ltd, 2003.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "R.D.Lele, “Computers in medicine progress in medical informatics”, Tata Mcgraw Hill,2005",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

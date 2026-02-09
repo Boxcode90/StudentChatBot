@@ -1,0 +1,30 @@
+{
+  "course_code": "OMA357",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**RANDOM PROCESSES 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**MARKOVIAN QUEUEING MODELS 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**ADVANCED QUEUEING MODELS 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**SYSTEM RELIABILITY 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**MAINTAINABILITY AND AVAILABILITY 9**",
+      "hours": null
+    }
+  ]
+}

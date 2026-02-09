@@ -1,0 +1,26 @@
+{
+  "course_code": "CCS336",
+  "textbooks": [
+    {
+      "title": "Cloud Service Management and Governance: Smart Service Management in Cloud Era by\nEnamul Haque, Enel Publications",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Cloud Computing: Concepts, Technology & Architecture by Thomas Erl, Ricardo Puttini,\nZaigham Mohammad 2013",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Cloud Computing Design Patterns by Thomas Erl, Robert Cope, Amin Naserpour",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

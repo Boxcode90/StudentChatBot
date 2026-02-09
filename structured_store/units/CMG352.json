@@ -1,0 +1,30 @@
+{
+  "course_code": "CMG352",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**MARKETING ANALYTICS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**COMMUNITY BUILDING AND MANAGEMENT** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**SOCIAL MEDIA POLICIES AND MEASUREMENTS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**WEB ANALYTICS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**SEARCH ANALYTICS** **9**",
+      "hours": null
+    }
+  ]
+}

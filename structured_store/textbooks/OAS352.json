@@ -1,0 +1,33 @@
+{
+  "course_code": "OAS352",
+  "textbooks": [
+    {
+      "title": "John D. Anderson, Introduction to Flight, 8 th Ed., McGraw-Hill Education, New York,2015.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "E Rathakrishnan, “Introduction to Aerospace Engineering: Basic Principles of Flight”, John\nWiley, NJ, 2021.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Stephen. A. Brandt, &quot; Introduction to Aeronautics: A design perspective &quot;\nAmerican Institute of Aeronautics &amp; Astronautics,1997.\n**REFERENCE:**",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Kermode, A.C., “Mechanics of Flight”, Himalayan Book, 1997.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

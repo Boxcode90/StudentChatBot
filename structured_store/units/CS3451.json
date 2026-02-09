@@ -1,0 +1,30 @@
+{
+  "course_code": "CS3451",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION** **7**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**PROCESS MANAGEMENT** **11**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**MEMORY MANAGEMENT** **10**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**STORAGE MANAGEMENT** **10**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**VIRTUAL MACHINES AND MOBILE OS** **7**",
+      "hours": null
+    }
+  ]
+}

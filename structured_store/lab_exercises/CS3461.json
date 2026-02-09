@@ -1,0 +1,85 @@
+{
+  "course_code": "CS3461",
+  "exercises": [
+    {
+      "number": 1,
+      "title": "Installation of windows operating system",
+      "description": null
+    },
+    {
+      "number": 2,
+      "title": "Illustrate UNIX commands and Shell Programming",
+      "description": null
+    },
+    {
+      "number": 3,
+      "title": "Process Management using System Calls : Fork, Exit, Getpid, Wait, Close",
+      "description": null
+    },
+    {
+      "number": 4,
+      "title": "Write C programs to implement the various CPU Scheduling Algorithms",
+      "description": null
+    },
+    {
+      "number": 5,
+      "title": "Illustrate the inter process communication strategy",
+      "description": null
+    },
+    {
+      "number": 6,
+      "title": "Implement mutual exclusion by Semaphore",
+      "description": null
+    },
+    {
+      "number": 7,
+      "title": "Write C programs to avoid Deadlock using Banker's Algorithm",
+      "description": null
+    },
+    {
+      "number": 8,
+      "title": "Write a C program to Implement Deadlock Detection Algorithm",
+      "description": null
+    },
+    {
+      "number": 9,
+      "title": "Write C program to implement Threading",
+      "description": null
+    },
+    {
+      "number": 10,
+      "title": "Implement the paging Technique using C program",
+      "description": null
+    },
+    {
+      "number": 11,
+      "title": "Write C programs to implement the following Memory Allocation Methods",
+      "description": null
+    },
+    {
+      "number": 12,
+      "title": "Write C programs to implement the various Page Replacement Algorithms",
+      "description": null
+    },
+    {
+      "number": 13,
+      "title": "Write C programs to Implement the various File Organization Techniques",
+      "description": null
+    },
+    {
+      "number": 14,
+      "title": "Implement the following File Allocation Strategies using C programs",
+      "description": null
+    },
+    {
+      "number": 15,
+      "title": "Write C programs for the implementation of various disk scheduling algorithms",
+      "description": null
+    },
+    {
+      "number": 16,
+      "title": "Install any guest operating system like Linux using VMware.",
+      "description": null
+    }
+  ]
+}

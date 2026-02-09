@@ -1,0 +1,26 @@
+{
+  "course_code": "OMA353",
+  "references": [
+    {
+      "title": "San Ling and Chaoping Xing, “Coding Theory – A first Course”, Cambridge Publications,\nCambridge, 2004.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Niven.I, Zuckerman.H.S., and Montgomery, H.L., “An Introduction to Theory of Numbers”, John\nWiley and Sons, Singapore, 2004.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Lidl.R., and Pitz. G, \"Applied Abstract Algebra\", Springer Verlag, New Delhi, 2 [nd] Edition, 2006.\n**CO’s-PO’s & PSO’s MAPPING**\n\n\n|Col1|PO<br>01|PO<br>02|PO<br>03|PO<br>04|PO<br>05|PO<br>06|PO<br>07|PO<br>08|PO<br>09|PO<br>10|PO<br>11|PO<br>12|PS<br>O1|PS<br>O2|PS<br>O3|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|**CO1**|3|1|2|-|-|-|2|1|-|1|2|2|-|-|-|\n|**CO2**|3|3|1|1|3|1|2|1|1|1|2|2|-|-|-|\n|**CO3**|3|3|2|1|3|1|3|1|1|1|2|3|-|-|-|\n|**CO4**|3|3|2|2|3|2|2|1|1|1|2|3|-|-|-|\n|**CO5**|2|2|1|-|3|1|2|1|1|1|3|3|-|-|-|\n|**Avg**|2.8|2.4|1.6|0.8|2.4|1|2.2|1|0.8|1|2.2|2.6|-|-|-|\n\n\n**1 - low, 2 - medium, 3 - high, ‘-“- no correlation",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

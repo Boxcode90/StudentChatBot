@@ -1,0 +1,30 @@
+{
+  "course_code": "CCS375",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**WEBSITE BASICS, HTML 5, CSS 3, WEB 2.0** **7**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**CLIENT SIDE PROGRAMMING** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**SERVER SIDE PROGRAMMING** **5**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**PHP and XML** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**INTRODUCTION TO ANGULAR and WEB APPLICATIONS FRAMEWORKS** **6**",
+      "hours": null
+    }
+  ]
+}

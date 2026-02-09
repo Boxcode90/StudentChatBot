@@ -1,0 +1,26 @@
+{
+  "course_code": "CCS374",
+  "textbooks": [
+    {
+      "title": "Andrew Hoffman, Web Application Security: Exploitation and Countermeasures for Modern\nWeb Applications, First Edition, 2020, O’Reilly Media, Inc.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Bryan Sullivan, Vincent Liu, Web Application Security: A Beginners Guide, 2012, The McGraw\nHill Companies.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Neil Madden, API Security in Action, 2020, Manning Publications Co., NY, USA.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

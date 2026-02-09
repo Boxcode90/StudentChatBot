@@ -1,0 +1,11 @@
+{
+  "course_code": "CCS357",
+  "objectives": [
+    ":** The objective of this course is to enable the student to",
+    "Formulate and solve linear programming problems (LPP)",
+    "Evaluate Integer Programming Problems, Transportation and Assignment Problems.",
+    "Obtain a solution to network problems using CPM and PERT techniques.",
+    "Able to optimize the function subject to the constraints.",
+    "Identify and solve problems under Markovian queuing models."
+  ]
+}

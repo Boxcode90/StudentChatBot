@@ -1,0 +1,26 @@
+{
+  "course_code": "CCS368",
+  "textbooks": [
+    {
+      "title": "Streaming Systems: The What, Where, When and How of Large-Scale Data Processing by\nTyler Akidau, Slava Chemyak, Reuven Lax, O’Reilly publication",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Designing Data-Intensive Applications by Martin Kleppmann, O’Reilly Media",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Practical Real-time Data Processing and Analytics : Distributed Computing and Event\nProcessing using Apache Spark, Flink, Storm and Kafka, Packt Publishing",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

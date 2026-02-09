@@ -1,0 +1,11 @@
+{
+  "course_code": "CCS365",
+  "objectives": [
+    ":**",
+    "To understand the need for SDN and its data plane operations",
+    "To understand the functions of control plane",
+    "To comprehend the migration of networking functions to SDN environment",
+    "To explore various techniques of network function virtualization",
+    "To comprehend the concepts behind network virtualization"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "course_code": "OMA355",
+  "textbooks": [
+    {
+      "title": "Grewal, B.S., \"Numerical Methods in Engineering & Science \", Khanna Publications,\nDelhi, 2013.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Gupta, S.K., \"Numerical Methods for Engineers\", (Third Edition), New Age Publishers, 2015.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Jain, M.K., Iyengar, S.R.K. and Jain, R.K., \"Computational Methods for Partial Differential\nEquations\", New Age Publishers, 1994.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

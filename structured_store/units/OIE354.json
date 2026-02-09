@@ -1,0 +1,25 @@
+{
+  "course_code": "OIE354",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**CONTROLCHARTS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**SPECIAL CONTROL PROCEDURES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**STATISTICALPROCESSCONTROL** **9**",
+      "hours": null
+    }
+  ]
+}

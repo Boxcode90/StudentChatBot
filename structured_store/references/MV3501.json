@@ -1,0 +1,19 @@
+{
+  "course_code": "MV3501",
+  "references": [
+    {
+      "title": "DJ Eyers and GJ Bruse, “Ship Construction”, 7 [th] Edition, 2006.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "KJ Rawson and EC Tupper, “Basic Ship theory I” Vol. 1,5 [th] Edition,2001.\n\n\n**CO’s-PO’s & PSO’s MAPPING**\n\n\n|C<br>O|PO|Col3|Col4|Col5|Col6|Col7|Col8|Col9|Col10|Col11|Col12|Col13|PSO|Col15|Col16|Col17|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|C<br>O|PO<br>1|P<br>O2|P<br>O3|P<br>O4|P<br>O5|P<br>O6|P<br>O7|P<br>O8|P<br>O9|PO<br>10|PO<br>11|PO<br>12|PS<br>O1|PS<br>O2|PS<br>O3|PS<br>O4|\n|1|1|1|1|1|1||||||1|1||1||1|\n|2|1|1|1|||||||||||1||1|\n|3|1|||1|1||||1|1|1||1|1||1|\n|4|1||1|1||||||||||1||1|\n|5|1||1|1||||||||||1||1|\n|Av<br>g|5/5<br>=1|2/2<br>=1|4/4<br>=1|4/4<br>=1|2/2<br>=1||||1/1<br>=1|1/1<br>=1|2/2<br>=1|1/1<br>=1|1/1<br>=1|5/5<br>=1||5/5<br>=1|\n\n\n**1 - low, 2 - medium, 3 - high, ‘-“- no correlation",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

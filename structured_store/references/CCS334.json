@@ -1,0 +1,33 @@
+{
+  "course_code": "CCS334",
+  "references": [
+    {
+      "title": "E. Capriolo, D. Wampler, and J. Rutherglen, \"Programming Hive\", O'Reilley, 2012.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Lars George, \"HBase: The Definitive Guide\", O'Reilley, 2011.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Eben Hewitt, \"Cassandra: The Definitive Guide\", O'Reilley, 2010.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Alan Gates, \"Programming Pig\", O'Reilley, 2011.\n\n**CO’s-PO’s & PSO’s MAPPING**\n\n|CO’s|PO’s|Col3|Col4|Col5|Col6|Col7|Col8|Col9|Col10|Col11|Col12|Col13|PSO’s|Col15|Col16|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|**CO’s**|**1 **|**2 **|**3 **|**4 **|**5 **|**6 **|**7 **|**8 **|**9 **|**10**|**11**|**12**|**1 **|**2 **|**3 **|\n|**1 **|3|3|3|3|3|-|-|-|2|2|3|1|1|3|3|\n|**2 **|3|3|2|3|2|-|-|-|2|2|3|3|2|3|2|\n|**3 **|3|3|3|2|3|-|-|-|2|2|1|2|2|3|3|\n|**4 **|2|3|3|3|3|-|-|-|2|2|3|2|3|3|2|\n|**5 **|3|3|3|3|3|-|-|-|3|1|3|2|3|2|3|\n|**AVg.**|2.8|3|2.8|2.8|2.8|-|-|-|2.2|1.8|2.6|2|2.2|2.8|2.6|\n\n\n**1 - low, 2 - medium, 3 - high, ‘-' - no correlation",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

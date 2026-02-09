@@ -1,0 +1,26 @@
+{
+  "course_code": "CCS344",
+  "textbooks": [
+    {
+      "title": "Michael T. Simpson, Kent Backman, and James E. Corley, Hands-On Ethical Hacking and\nNetwork Defense, Course Technology, Delmar Cengage Learning, 2010.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "[The Basics of Hacking and Penetration Testing - Patrick Engebretson, SYNGRESS,](https://geni.us/oqWkm)\n\nElsevier, 2013.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "[The Web Application Hacker’s Handbook: Finding and Exploiting Security Flaws, Dafydd](https://geni.us/gMOMH)\n\n[Stuttard and Marcus Pinto, 2011.](https://www.amazon.in/Dafydd-Stuttard/e/B001JS8ORI?ref=sr_ntt_srch_lnk_1&qid=1658141275&sr=8-1)",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

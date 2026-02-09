@@ -1,0 +1,30 @@
+{
+  "course_code": "OML353",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**NANOMATERIALS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**THERMODYNAMICS & KINETICS OF NANOSTRUCTURED MATERIALS 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**PROCESSING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**STRUCTURAL CHARACTERISTICS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**APPLICATIONS** **9**",
+      "hours": null
+    }
+  ]
+}

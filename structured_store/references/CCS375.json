@@ -1,0 +1,40 @@
+{
+  "course_code": "CCS375",
+  "references": [
+    {
+      "title": "Stephen Wynkoop and John Burke “Running a Perfect Website”, QUE, 2nd Edition,1999.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Chris Bates, Web Programming – Building Intranet Applications, 3rd Edition, Wiley\nPublications, 2009.\n\n\n# Padeepz App\n\n\n# Padeepz App",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Gopalan N.P. and Akilandeswari J., “Web Technology”, Prentice Hall of India, 2011.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "UttamK.Roy, “Web Technologies”, Oxford University Press, 2011.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Angular: Up and Running: Learning Angular, Step by Step, Shyam Seshadri, 1st edition,\nO′Reilly\n\n**CO’s-PO’s & PSO’s MAPPING**\n\n|CO’s|PO’s|Col3|Col4|Col5|Col6|Col7|Col8|Col9|Col10|Col11|Col12|Col13|PSO’s|Col15|Col16|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|**CO’s**|**1 **|**2 **|**3 **|**4 **|**5 **|**6 **|**7 **|**8 **|**9 **|**10**|**11**|**12**|**1 **|**2 **|**3 **|\n|**1 **|3|2|3|3|3|-|-|-|1|3|3|1|3|2|3|\n|**2 **|<br>2|<br>2|<br>2|<br>1|<br>2|<br>-|<br>-|<br>-|<br>2|<br>2|<br>1|<br>3|<br>2|<br>2|<br>2|\n|**3 **|<br>1|<br>1|<br>3|<br>2|<br>3|<br>-|<br>-|<br>-|<br>1|<br>2|<br>1|<br>1|<br>1|<br>2|<br>1|\n|**4 **|<br>2|<br>3|<br>3|<br>1|<br>2|<br>-|<br>-|<br>-|<br>3|<br>1|<br>2|<br>2|<br>2|<br>2|<br>2|\n|**5 **|<br>1|<br>2|<br>3|<br>2|<br>2|<br>-|<br>-|<br>-|<br>2|<br>1|<br>3|<br>1|<br>1|<br>1|<br>2|\n|**AVg.**|<br> <br>1.8|<br>2|<br>2.8|<br>1.8|<br> 2.4|<br>-|<br>-|<br>-|<br>1.8|<br>1.8|<br>2|<br>1.6|<br>1.8|<br>1.8|<br>2|\n\n\n**1 - low, 2 - medium, 3 - high, ‘-' - no correlation",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "course_code": "HS3252",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**MAKING COMPARISONS** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**EXPRESSING CAUSAL RELATIONS IN SPEAKING AND WRITING 6**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**PROBLEM SOLVING** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**REPORTING OF EVENTS AND RESEARCH** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**THE ABILITY TO PUT IDEAS OR INFORMATION COGENTLY** **6**",
+      "hours": null
+    }
+  ]
+}

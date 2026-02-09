@@ -1,0 +1,30 @@
+{
+  "course_code": "CCS332",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**FUNDAMENTALS OF MOBILE & WEB APPLICATION DEVELOPMENT** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**NATIVE APP DEVELOPMENT USING JAVA** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**HYBRID APP DEVELOPMENT** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**CROSS-PLATFORM APP DEVELOPMENT USING REACT-NATIVE** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**NON-FUNCTIONAL CHARACTERISTICS OF APP FRAMEWORKS** **6**",
+      "hours": null
+    }
+  ]
+}

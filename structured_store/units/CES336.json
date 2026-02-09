@@ -1,0 +1,30 @@
+{
+  "course_code": "CES336",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**ENVIRONMENTAL MONITORING AND STANDARDS 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**MONITORING OF ENVIRONMENTAL PARAMETERS 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**ANALYTICAL METHODS FOR ENVIRONMENTAL MONITORING 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**ENVIRONMENTAL MONITORING PROGRAMME (EMP) & RISKASSESSMENT 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**AUTOMATED DATA ACQUISITION AND PROCESSING 9**",
+      "hours": null
+    }
+  ]
+}

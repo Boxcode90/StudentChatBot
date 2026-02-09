@@ -1,0 +1,19 @@
+{
+  "course_code": "CCS342",
+  "textbooks": [
+    {
+      "title": "Roberto Vormittag, “A Practical Guide to Git and GitHub for Windows Users: From Beginner\nto Expert in Easy Step-By-Step Exercises”, Second Edition, Kindle Edition, 2016.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Jason Cannon, “Linux for Beginners: An Introduction to the Linux Operating System and\nCommand Line”, Kindle Edition, 2014",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

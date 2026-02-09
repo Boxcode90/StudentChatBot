@@ -1,0 +1,30 @@
+{
+  "course_code": "CES332",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "AGROECOLOGY,** **AGROECOSYSTEM** **AND** **SUSTAINABLE** **AGRICULTURE**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "SOIL HEALTH, NUTRIENT AND PEST MANAGEMENT 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "WATER MANAGEMENT 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "ENERGY AND WASTE MANAGEMENT 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "EVALUATING SUSTAINABILITY IN AGROECOSYSTEMS 9**",
+      "hours": null
+    }
+  ]
+}

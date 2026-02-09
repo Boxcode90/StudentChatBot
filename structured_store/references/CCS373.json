@@ -1,0 +1,61 @@
+{
+  "course_code": "CCS373",
+  "references": [
+    {
+      "title": "Jon Gress, “Digital Visual Effects and Compositing”, New Riders Press, 1 [st] Edition, 2014.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Robin Brinkman, The Art and Science of Digital Compositing: Techniques for Visual Effects,\nAnimation and Motion Graphics”, Morgan Kauffman, 2008.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Luiz Velho, Bruno Madeira, “Introduction to Visual Effects A Computational Approach”,\nRoutledge, 2023.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Jasmine Katatikarn, Michael Tanzillo, “Lighting for Animation: The art of visual storytelling\n, Routledge, 1 [st] Edition, 2016.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Eran Dinur, “The Complete guide to Photorealism, for Visual Effects, Visualization",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Jeffrey A. Okun, Susan Zwerman, Christopher McKittrick, “ The VES Handbook of Visual\nEffects: Industry Standard VFX Practices and Procedures”, Third Edition, 2020.and\nGames”, Routledge, 1 [st] Edition, 2022.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "[https://www.blender.org/features/vfx/](https://www.blender.org/features/vfx/)",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "https://natrongithub.github.io/\n\n\n# Padeepz App\n\n\n# Padeepz App\n\n**CO’s-PO’s & PSO’s MAPPING**\n\n|CO’s|PO’s|Col3|Col4|Col5|Col6|Col7|Col8|Col9|Col10|Col11|Col12|Col13|PSO’s|Col15|Col16|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|**CO’s**|**1 **|**2 **|**3 **|**4 **|**5 **|**6 **|**7 **|**8 **|**9 **|**10**|**11**|**12**|**1 **|**2 **|**3 **|\n|**1 **|3|3|3|3|1|-|-|-|1|2|1|1|3|3|2|\n|**2 **|1|3|3|2|1|-|-|-|3|2|2|2|1|1|1|\n|**3 **|2|3|3|2|1|-|-|-|1|2|1|2|2|2|2|\n|**4 **|3|3|2|2|3|-|-|-|3|3|2|2|2|3|1|\n|**5 **|1|2|1|1|2|-|-|-|1|3|2|3|2|3|1|\n|**AVg.**|2|2.8|<br>2.4|2|1.6|-|-|-|1.8|2.4|1.6|2|2|2.4|1.4|\n\n\n**1 - low, 2 - medium, 3 - high, ‘-' - no correlation",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

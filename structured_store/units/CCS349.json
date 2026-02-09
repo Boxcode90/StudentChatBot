@@ -1,0 +1,30 @@
+{
+  "course_code": "CCS349",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**IMAGE PRE-PROCESSING** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**OBJECT DETECTION USING MACHINE LEARNING** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**FACE RECOGNITION AND GESTURE RECOGNITION** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**VIDEO ANALYTICS** **6**",
+      "hours": null
+    }
+  ]
+}

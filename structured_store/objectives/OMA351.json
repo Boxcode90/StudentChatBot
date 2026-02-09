@@ -1,0 +1,10 @@
+{
+  "course_code": "OMA351",
+  "objectives": [
+    "To understand the graph models and basic concepts of graphs.",
+    "To study the characterization and properties of trees and graph connectivity.",
+    "To provide an exposure to the Eulerian and Hamiltonian graphs.",
+    "To introduce Graph colouring and explain its significance.",
+    "To provide an understanding of Optimization Graph Algorithms."
+  ]
+}

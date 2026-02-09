@@ -1,0 +1,40 @@
+{
+  "course_code": "CCS375",
+  "exercises": [
+    {
+      "number": 1,
+      "title": "Create a web page with the following using HTML.",
+      "description": null
+    },
+    {
+      "number": 2,
+      "title": "Create a web page with all types of Cascading style sheets.",
+      "description": null
+    },
+    {
+      "number": 3,
+      "title": "Client Side Scripts for Validating Web Form Controls using DHTML.",
+      "description": null
+    },
+    {
+      "number": 4,
+      "title": "Installation of Apache Tomcat web server.",
+      "description": null
+    },
+    {
+      "number": 5,
+      "title": "Write programs in Java using Servlets:",
+      "description": null
+    },
+    {
+      "number": 6,
+      "title": "Write programs in Java to create three-tier applications using JSP and Databases",
+      "description": null
+    },
+    {
+      "number": 7,
+      "title": "Programs using XML – Schema – XSLT/XSL.",
+      "description": null
+    }
+  ]
+}

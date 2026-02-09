@@ -1,0 +1,30 @@
+{
+  "course_code": "CMG342",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**ESSENTIALS OF NEW BUSINES VENTURE** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**INTRODUCTION TO VENTURE FINANCING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**SOURCES OF DEBT FINANCING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**SOURCES OF EQUITY FINANCING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**METHODS OF FUND RAISING FOR NEW VENTURES** **9**",
+      "hours": null
+    }
+  ]
+}

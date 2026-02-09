@@ -1,0 +1,80 @@
+{
+  "course_code": "CCS355",
+  "exercises": [
+    {
+      "number": 1,
+      "title": "Implement simple vector addition in TensorFlow.",
+      "description": null
+    },
+    {
+      "number": 2,
+      "title": "Implement a regression model in Keras.",
+      "description": null
+    },
+    {
+      "number": 3,
+      "title": "Implement a perceptron in TensorFlow/Keras Environment.",
+      "description": null
+    },
+    {
+      "number": 4,
+      "title": "Implement a Feed-Forward Network in TensorFlow/Keras.",
+      "description": null
+    },
+    {
+      "number": 5,
+      "title": "Implement an Image Classifier using CNN in TensorFlow/Keras.",
+      "description": null
+    },
+    {
+      "number": 6,
+      "title": "Improve the Deep learning model by fine tuning hyper parameters.",
+      "description": null
+    },
+    {
+      "number": 7,
+      "title": "Implement a Transfer Learning concept in Image Classification.",
+      "description": null
+    },
+    {
+      "number": 8,
+      "title": "Using a pre trained model on Keras for Transfer Learning",
+      "description": null
+    },
+    {
+      "number": 9,
+      "title": "Perform Sentiment Analysis using RNN",
+      "description": null
+    },
+    {
+      "number": 10,
+      "title": "Implement an LSTM based Autoencoder in TensorFlow/Keras.",
+      "description": null
+    },
+    {
+      "number": 11,
+      "title": "Image generation using GAN",
+      "description": null
+    },
+    {
+      "number": 12,
+      "title": "Train a Deep learning model to classify a given image using pre trained model",
+      "description": null
+    },
+    {
+      "number": 13,
+      "title": "Recommendation system from sales data using Deep Learning",
+      "description": null
+    },
+    {
+      "number": 14,
+      "title": "Implement Object Detection using CNN",
+      "description": null
+    },
+    {
+      "number": 15,
+      "title": "Implement any simple Reinforcement Algorithm for an NLP problem",
+      "description": null
+    }
+  ]
+}

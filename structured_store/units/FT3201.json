@@ -1,0 +1,30 @@
+{
+  "course_code": "FT3201",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION TO TEXTILE FIBRES 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**REGENERATED FIBRES 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**SYNTHEITC FIBRES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**SPECIALITY FIBRES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**FUNCTIONAL SPECIALITY FIBRES 9**",
+      "hours": null
+    }
+  ]
+}

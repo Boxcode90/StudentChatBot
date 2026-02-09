@@ -1,0 +1,30 @@
+{
+  "course_code": "CCS365",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**SDN: INTRODUCTION** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**SDN DATA PLANE AND CONTROL PLANE** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**SDN APPLICATIONS** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**NETWORK FUNCTION VIRTUALIZATION** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**NFV FUNCTIONALITY** **6**",
+      "hours": null
+    }
+  ]
+}

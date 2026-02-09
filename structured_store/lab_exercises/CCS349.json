@@ -1,0 +1,40 @@
+{
+  "course_code": "CCS349",
+  "exercises": [
+    {
+      "number": 1,
+      "title": "Write a program that computes the T-pyramid of an image.",
+      "description": null
+    },
+    {
+      "number": 2,
+      "title": "Write a program that derives the quad tree representation of an image using the homogeneity",
+      "description": null
+    },
+    {
+      "number": 3,
+      "title": "Develop programs for the following geometric transforms: (a) Rotation (b) Change of scale",
+      "description": null
+    },
+    {
+      "number": 4,
+      "title": "Develop a program to implement Object Detection and Recognition",
+      "description": null
+    },
+    {
+      "number": 5,
+      "title": "Develop a program for motion analysis using moving edges, and apply it to your image",
+      "description": null
+    },
+    {
+      "number": 6,
+      "title": "Develop a program for Facial Detection and Recognition",
+      "description": null
+    },
+    {
+      "number": 7,
+      "title": "Write a program for event detection in video surveillance system",
+      "description": null
+    }
+  ]
+}

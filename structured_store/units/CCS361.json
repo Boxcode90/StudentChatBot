@@ -1,0 +1,30 @@
+{
+  "course_code": "CCS361",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION TO ROBOTIC PROCESS AUTOMATION** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**AUTOMATION PROCESS ACTIVITIES** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**APP INTEGRATION, RECORDING AND SCRAPING** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**EXCEPTION HANDLING AND CODE MANAGEMENT** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**DEPLOYMENT AND MAINTENANCE** **6**",
+      "hours": null
+    }
+  ]
+}

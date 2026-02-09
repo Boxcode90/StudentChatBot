@@ -1,0 +1,19 @@
+{
+  "course_code": "ORA351",
+  "textbooks": [
+    {
+      "title": "Ganesh.S.Hedge,”A textbook of Industrial Robotics”, Lakshmi Publications, 2006.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Mikell.P.Groover, “Industrial Robotics – Technology, Programming and applications”\n\nMcGraw Hill 2 [ND] edition 2012.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

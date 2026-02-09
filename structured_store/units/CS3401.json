@@ -1,0 +1,30 @@
+{
+  "course_code": "CS3401",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**GRAPH** **ALGORITHMS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**ALGORITHM** **DESIGN** **TECHNIQUES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**STATE SPACE SEARCH ALGORITHMS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**NP-COMPLETE AND APPROXIMATION ALGORITHM** **9**",
+      "hours": null
+    }
+  ]
+}

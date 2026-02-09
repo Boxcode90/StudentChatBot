@@ -1,0 +1,30 @@
+{
+  "course_code": "OME355",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**UI/UX 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "APP DEVELOPMENT 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "INDUSTRIAL DESIGN 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "MECHANICAL RAPID PROTOTYPING 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "ELECTRONIC RAPID PROTOTYPING 9**",
+      "hours": null
+    }
+  ]
+}

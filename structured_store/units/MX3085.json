@@ -1,0 +1,30 @@
+{
+  "course_code": "MX3085",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "HEALTH AND ITS IMPORTANCE 2+4**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "DIET 4+6**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "ROLE OF AYURVEDA & SIDDHA SYSTEMS IN MAINTAINING HEALTH 4+4**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "MENTAL WELLNESS 3+4**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "YOGA 2+12**",
+      "hours": null
+    }
+  ]
+}

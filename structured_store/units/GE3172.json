@@ -1,0 +1,30 @@
+{
+  "course_code": "GE3172",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "INTRODUCTION TO FUNDAMENTALS OF COMMUNICATION** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**NARRATION AND SUMMATION** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**DESCRIPTION OF A PROCESS / PRODUCT** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**CLASSIFICATION AND RECOMMENDATIONS** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**EXPRESSION** **6**",
+      "hours": null
+    }
+  ]
+}

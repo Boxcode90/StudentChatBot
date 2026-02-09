@@ -1,0 +1,21 @@
+{
+  "course_code": "CS3711",
+  "outcomes": [
+    {
+      "code": "CO1",
+      "description": "Industry Practices, Processes,Techniques, technology, automation and other core aspects of software industry"
+    },
+    {
+      "code": "CO2",
+      "description": "Analyze, Design solutions to complex business problems"
+    },
+    {
+      "code": "CO3",
+      "description": "Build and deploy solutions for target platform"
+    },
+    {
+      "code": "CO4",
+      "description": "Preparation of Technical reports and presentation."
+    }
+  ]
+}

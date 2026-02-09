@@ -1,0 +1,30 @@
+{
+  "course_code": "CS3551",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION** **8**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**LOGICAL TIME AND GLOBAL STATE** **10**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**DISTRIBUTED MUTEX AND DEADLOCK** **10**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**CONSENSUS AND RECOVERY** **10**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**CLOUD COMPUTING** **7**",
+      "hours": null
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "course_code": "OMA357",
+  "textbooks": [
+    {
+      "title": "Shortle J.F, Gross D, Thompson J.M,Harris C.M., “Fundamentals of Queueing Theory”, John\nWiley and Sons, New York,2018.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Balagurusamy E., “Reliability Engineering”, Tata McGraw Hill Publishing Company Ltd., New\nDelhi,2010.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

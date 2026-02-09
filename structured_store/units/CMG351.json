@@ -1,0 +1,30 @@
+{
+  "course_code": "CMG351",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION TO HR ANALYTICS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**HR ANLYTICS I: RECRUITMENT** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**HR ANALYTICS - TRAINING AND DEVELOPMENT** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**HR ANALYTICS EMPLOYEE ENGAGEMENT AND CAREER**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**HR ANALYTICS IV: WORKFORCE DIVERSITY AND DEVELOPMENT 9**",
+      "hours": null
+    }
+  ]
+}

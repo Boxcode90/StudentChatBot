@@ -1,0 +1,30 @@
+{
+  "course_code": "OAI351",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**VERTICAL FARMING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**SOIL LESS CULTIVATION** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**MODERN CONCEPTS 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**WASTE MANAGEMENT** **9**",
+      "hours": null
+    }
+  ]
+}

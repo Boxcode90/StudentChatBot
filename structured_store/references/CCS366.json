@@ -1,0 +1,40 @@
+{
+  "course_code": "CCS366",
+  "references": [
+    {
+      "title": "Paul C. Jorgensen, Software Testing: A Craftsman’s Approach, Fourth Edition, 2014, Taylor\n& Francis Group.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Carl Cocchiaro, Selenium Framework Design in Data-Driven Testing, 2018, Packt\nPublishing.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Elfriede Dustin, Thom Garrett, Bernie Gaurf, Implementing Automated Software Testing,\n2009, Pearson Education, Inc.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Satya Avasarala, Selenium WebDriver Practical Guide, 2014, Packt Publishing.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Varun Menon, TestNg Beginner's Guide, 2013, Packt Publishing.\n\n\n# Padeepz App\n\n\n# Padeepz App\n\n**CO’s-PO’s & PSO’s MAPPING**\n\n|CO’s|PO’s|Col3|Col4|Col5|Col6|Col7|Col8|Col9|Col10|Col11|Col12|Col13|PSO’s|Col15|Col16|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|**CO’s**|**1 **|**2 **|**3 **|**4 **|**5 **|**6 **|**7 **|**8 **|**9 **|**10**|**11**|**12**|**1 **|**2 **|**3 **|\n|**1 **|3|3|2|1|2|-|-|-|1|1|3|2|3|2|3|\n|**2 **|2|3|1|1|1|-|-|-|2|2|1|2|1|2|3|\n|**3 **|2|2|1|3|1|-|-|-|1|3|1|2|2|3|2|\n|**4 **|2|1|3|2|1|-|-|-|1|1|1|2|3|1|2|\n|**5 **|2|2|1|3|1|-|-|-|1|3|2|1|2|1|3|\n|**AVg.**|2.2|2.2|<br>1.6|2|1.2|-|-|-|1.2|2|1.6|1.8|2.2|1.8|2.6|\n\n\n**1 - low, 2 - medium, 3 - high, ‘-' - no correlation**",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

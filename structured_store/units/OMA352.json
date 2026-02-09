@@ -1,0 +1,30 @@
+{
+  "course_code": "OMA352",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**LINEAR PROGRAMMING 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**TRANSPORTATION AND ASSIGNMENT PROBLEMS 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**INTEGER PROGRAMMING 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**DYNAMIC PROGRAMMING PROBLEMS 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**NON - LINEAR PROGRAMMING PROBLEMS 9**",
+      "hours": null
+    }
+  ]
+}

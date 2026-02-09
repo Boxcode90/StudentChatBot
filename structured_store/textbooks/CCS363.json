@@ -1,0 +1,33 @@
+{
+  "course_code": "CCS363",
+  "textbooks": [
+    {
+      "title": "Peter Mika, Social Networks and the Semantic Web, First Edition, Springer 2007.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "BorkoFurht, Handbook of Social Network Technologies and Application, First Edition,\nSpringer, 2010.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Learning Neo4j 3.x Second Edition By Jérôme Baton, Rik Van Bruggen, Packt publishing",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "David Easley, Jon Kleinberg, Networks, Crowds, and Markets: Reasoning about a Highly\nConnected World‖, First Edition, Cambridge University Press, 2010.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

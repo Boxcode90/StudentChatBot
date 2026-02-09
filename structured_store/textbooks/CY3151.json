@@ -1,0 +1,26 @@
+{
+  "course_code": "CY3151",
+  "textbooks": [
+    {
+      "title": "P. C. Jain and Monica Jain, “Engineering Chemistry”, 17 [th] Edition, Dhanpat Rai Publishing\nCompany (P) Ltd, New Delhi, 2018.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Sivasankar B., “Engineering Chemistry”, Tata McGraw-Hill Publishing Company Ltd, New\nDelhi, 2008.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "S.S. Dara, “A Text book of Engineering Chemistry”, S. Chand Publishing, 12 [th] Edition,",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

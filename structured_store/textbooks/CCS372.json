@@ -1,0 +1,26 @@
+{
+  "course_code": "CCS372",
+  "textbooks": [
+    {
+      "title": "Chris Wolf, Erick M. Halter, “Virtualization: From the Desktop to the Enterprise”, APress,",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "**5.** James E. Smith, Ravi Nair, “Virtual Machines: Versatile Platforms for Systems and\nProcesses”, Elsevier/Morgan Kaufmann, 2005.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "David Marshall, Wade A. Reynolds, “Advanced Server Virtualization: VMware and Microsoft\nPlatform in the Virtual Data Center”, Auerbach Publications, 2006.\n\n**CO’s-PO’s & PSO’s MAPPING**\n\n|CO’s|PO’s|Col3|Col4|Col5|Col6|Col7|Col8|Col9|Col10|Col11|Col12|Col13|PSO’s|Col15|Col16|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|**CO’s**|**1 **|**2 **|**3 **|**4 **|**5 **|**6 **|**7 **|**8 **|**9 **|**10**|**11**|**12**|**1 **|**2 **|**3 **|\n|**1 **|1|3|1|3|2|-|-|-|1|1|3|1|2|3|2|\n|**2 **|3|2|2|1|2|-|-|-|1|2|2|3|3|2|1|\n|**3 **|3|2|1|3|1|-|-|-|2|2|1|3|3|3|2|\n|**4 **|1|1|2|3|3|-|-|-|3|3|1|1|3|2|2|\n|**5 **|1|3|2|3|1|-|-|-|2|1|3|3|1|1|2|\n|**AVg.**|1.8|2.2|<br>1.6|2.6|1.8|-|-|-|1.8|1.8|2|2.2|2.4|2.2|1.8|\n\n\n**1 - low, 2 - medium, 3 - high, ‘-' - no correlation",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

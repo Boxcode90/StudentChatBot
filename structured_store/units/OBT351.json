@@ -1,0 +1,30 @@
+{
+  "course_code": "OBT351",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**FOOD AND MICROBIOLOGY OF HEALTH:** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**NUTRIENTS AND FOOD ADDITIVES:** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**NANO FOOD TECHNOLOGY:** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**FOOD RELATED NUTRITIONAL DISORDERS AND ENERGY CALCULATION:**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**CONSUMERS ON GM FOODS AND CONTEMPORARY ISSUES:** **9**",
+      "hours": null
+    }
+  ]
+}

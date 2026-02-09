@@ -1,0 +1,30 @@
+{
+  "course_code": "OPY352",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION- INTELLECTUAL PROPERTY RIGHTS 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**PATENTS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**PLANT** **VARIETY-TRADITIONAL** **KNOWLEDGE** **–GEOGRAPHICAL**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**ENFORCEMENT AND PRACTICAL ASPECTS OF IPR 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**INTERNATIONAL BACKGROUND OF INTELLECTUAL PROPERTY 9**",
+      "hours": null
+    }
+  ]
+}

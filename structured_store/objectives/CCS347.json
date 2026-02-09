@@ -1,0 +1,11 @@
+{
+  "course_code": "CCS347",
+  "objectives": [
+    ":**",
+    "To know the basics of 2D and 3D graphics for game development.",
+    "To know the stages of game development.",
+    "To understand the basics of a game engine.",
+    "To survey the gaming development environment and tool kits.",
+    "To learn and develop simple games using Pygame environment"
+  ]
+}

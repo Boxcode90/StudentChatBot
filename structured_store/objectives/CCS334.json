@@ -1,0 +1,11 @@
+{
+  "course_code": "CCS334",
+  "objectives": [
+    ":**",
+    "To understand big data.",
+    "To learn and use NoSQL big data management.",
+    "To learn mapreduce analytics using Hadoop and related tools.",
+    "To work with map reduce applications",
+    "To understand the usage of Hadoop related tools for Big Data Analytics"
+  ]
+}

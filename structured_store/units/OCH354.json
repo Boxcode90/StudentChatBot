@@ -1,0 +1,30 @@
+{
+  "course_code": "OCH354",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**SURFACE STRUCTURE AND EXPERIMENTAL PROBES 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**ADSORPTION, DYNAMICS, THERMODYNAMICS AND KINETICS AT**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**LIQUID INTERFACES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**HETEROGENEOUS CATALYSIS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**EPITAXIAL GROWTH AND NANO SURFACE-STRUCTURES 9**",
+      "hours": null
+    }
+  ]
+}

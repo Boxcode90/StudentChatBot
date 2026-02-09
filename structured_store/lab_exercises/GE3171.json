@@ -1,0 +1,65 @@
+{
+  "course_code": "GE3171",
+  "exercises": [
+    {
+      "number": 1,
+      "title": "Identification and solving of simple real life or scientific or technical problems, and developing",
+      "description": null
+    },
+    {
+      "number": 2,
+      "title": "Python programming using simple statements and expressions (exchange the values of two",
+      "description": null
+    },
+    {
+      "number": 3,
+      "title": "Scientific problems using Conditionals and Iterative loops. (Number series, Number Patterns,",
+      "description": null
+    },
+    {
+      "number": 4,
+      "title": "Implementing real-time/technical applications using Lists, Tuples. (Items present in a",
+      "description": null
+    },
+    {
+      "number": 5,
+      "title": "Implementing real-time/technical applications using Sets, Dictionaries. (Language,",
+      "description": null
+    },
+    {
+      "number": 6,
+      "title": "Implementing programs using Functions. (Factorial, largest number in a list, area of shape)",
+      "description": null
+    },
+    {
+      "number": 7,
+      "title": "Implementing programs using Strings. (reverse, palindrome, character count, replacing",
+      "description": null
+    },
+    {
+      "number": 8,
+      "title": "Implementing programs using written modules and Python Standard Libraries (pandas,",
+      "description": null
+    },
+    {
+      "number": 9,
+      "title": "Implementing real-time/technical applications using File handling. (copy from one file to",
+      "description": null
+    },
+    {
+      "number": 10,
+      "title": "Implementing real-time/technical applications using Exception handling. (divide by zero",
+      "description": null
+    },
+    {
+      "number": 11,
+      "title": "Exploring Pygame tool.",
+      "description": null
+    },
+    {
+      "number": 12,
+      "title": "Developing a game activity using Pygame like bouncing ball, car race etc.",
+      "description": null
+    }
+  ]
+}

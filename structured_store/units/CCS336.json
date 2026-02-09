@@ -1,0 +1,30 @@
+{
+  "course_code": "CCS336",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**CLOUD SERVICE MANAGEMENT FUNDAMENTALS** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**CLOUD SERVICES STRATEGY** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**CLOUD SERVICE MANAGEMENT** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**CLOUD SERVICE ECONOMICS** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**CLOUD SERVICE GOVERNANCE & VALUE** **6**",
+      "hours": null
+    }
+  ]
+}

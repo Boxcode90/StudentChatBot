@@ -1,0 +1,11 @@
+{
+  "course_code": "OMA357",
+  "objectives": [
+    ":**",
+    "To provide necessary basic concepts in probability and random processes for applications such as random signals, linear systems in communication engineering.",
+    "To understand the concept of queueing models and apply in engineering.",
+    "To provide the required mathematical support in real life problems and develop probabilistic models which can be used in several areas of science and engineering.",
+    "To study the system reliability and hazard function for series and parallel systems.",
+    "To implement Markovian Techniques for availability and maintainability which opens up new avenues for research."
+  ]
+}

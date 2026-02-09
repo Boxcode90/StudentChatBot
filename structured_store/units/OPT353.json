@@ -1,0 +1,30 @@
+{
+  "course_code": "OPT353",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION TO CHARACTERIZATION AND TESTING OF POLYMERS 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**MECHANICAL PROPERTIES 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**THERMAL RHEOLOGICAL PROPERTIES 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**ELECTRICAL AND OPTICAL PROPERTIES 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**ENVIRONMENTAL AND CHEMICAL RESISTANCE 9**",
+      "hours": null
+    }
+  ]
+}

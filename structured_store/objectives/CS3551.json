@@ -1,0 +1,11 @@
+{
+  "course_code": "CS3551",
+  "objectives": [
+    ":**",
+    "To introduce the computation and communication models of distributed systems",
+    "To illustrate the issues of synchronization and collection of information in distributed systems",
+    "To describe distributed mutual exclusion and distributed deadlock detection techniques",
+    "To elucidate agreement protocols and fault tolerance mechanisms in distributed systems",
+    "To explain the cloud computing models and the underlying concepts"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "course_code": "OBT354",
+  "units": [
+    {
+      "unit_number": "II",
+      "unit_title": "**CELL ORGANELLES 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**BIO-MEMBRANE TRANSPORT 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**CELL CYCLE 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**CENTRAL DOGMA 9**",
+      "hours": null
+    }
+  ]
+}

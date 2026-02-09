@@ -1,0 +1,11 @@
+{
+  "course_code": "CCS369",
+  "objectives": [
+    ":**",
+    "Understand natural language processing basics",
+    "Apply classification algorithms to text documents",
+    "Build question-answering and dialogue systems",
+    "Develop a speech recognition system",
+    "Develop a speech synthesizer"
+  ]
+}

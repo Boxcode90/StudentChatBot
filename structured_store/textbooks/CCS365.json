@@ -1,0 +1,12 @@
+{
+  "course_code": "CCS365",
+  "textbooks": [
+    {
+      "title": "William Stallings, “Foundations of Modern Networking: SDN, NFV, QoE, IoT and Cloud”,\nPearson Education, 1 [st] Edition, 2015.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

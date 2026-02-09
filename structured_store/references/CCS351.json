@@ -1,0 +1,26 @@
+{
+  "course_code": "CCS351",
+  "references": [
+    {
+      "title": "ShaffiGoldwasser and MihirBellare, Lecture Notes on Cryptography, Available at\nhttp://citeseerx.ist.psu.edu/.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "OdedGoldreich, Foundations of Cryptography, CRC Press (Low Priced Edition Available),\nPart 1 and Part 23",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "William Stallings, “Cryptography and Network Security: Principles and Practice”, PHI 3rd\nEdition, 2006.\n\n**CO’s-PO’s & PSO’s MAPPING**\n\n|CO’s|PO’s|Col3|Col4|Col5|Col6|Col7|Col8|Col9|Col10|Col11|Col12|Col13|PSO’s|Col15|Col16|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|**CO’s**|**1 **|**2 **|**3 **|**4 **|**5 **|**6 **|**7 **|**8 **|**9 **|**10**|**11**|**12**|**1 **|**2 **|**3 **|\n|**1 **|3|3|3|3|1|-|-|-|2|1|1|2|2|1|1|\n|**2 **|1|3|2|1|2|-|-|-|3|2|2|2|2|1|3|\n|**3 **|1|1|2|3|2|-|-|-|1|1|1|3|1|1|3|\n|**4 **|3|1|2|1|3|-|-|-|3|2|1|2|3|2|1|\n|**5 **|2|3|3|3|3|-|-|-|3|1|1|1|2|1|1|\n|**AVg.**|2|2.2|<br>2.4|2.2|2.2|-|-|-|2.4|1.4|1.2|2|2|1.2|1.8|\n\n\n**1 - low, 2 - medium, 3 - high, ‘-' - no correlation**\n\n\n# Padeepz App\n\n\n# Padeepz App",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

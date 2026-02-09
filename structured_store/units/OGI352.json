@@ -1,0 +1,30 @@
+{
+  "course_code": "OGI352",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**FUNDAMENTALS OF GIS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**SPATIAL DATA MODELS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**DATA INPUT AND TOPOLOGY** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**DATA QUALITY AND STANDARDS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**DATA MANAGEMENT AND OUTPUT** **9**",
+      "hours": null
+    }
+  ]
+}

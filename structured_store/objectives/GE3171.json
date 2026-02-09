@@ -1,0 +1,23 @@
+{
+  "course_code": "GE3171",
+  "objectives": [
+    ":**",
+    "To understand the problem solving approaches.",
+    "To learn the basic programming constructs in Python.",
+    "To practice various computing strategies for Python-based solutions to real world problems.",
+    "To use Python data structures - lists, tuples, dictionaries.",
+    "To do input/output with files in Python. # Padeepz App # Padeepz App **EXPERIMENTS:** **Note: The examples suggested in each experiment are only indicative. The lab instructor is** **expected to design other problems on similar lines. The Examination shall not be restricted** **to the sample experiments listed here.**",
+    "Identification and solving of simple real life or scientific or technical problems, and developing flow charts for the same. (Electricity Billing, Retail shop billing, Sin series, weight of a motorbike, Weight of a steel bar, compute Electrical Current in Three Phase AC Circuit, etc.)",
+    "Python programming using simple statements and expressions (exchange the values of two variables, circulate the values of n variables, distance between two points).",
+    "Scientific problems using Conditionals and Iterative loops. (Number series, Number Patterns, pyramid pattern)",
+    "Implementing real-time/technical applications using Lists, Tuples. (Items present in a library/Components of a car/ Materials required for construction of a building –operations of list & tuples)",
+    "Implementing real-time/technical applications using Sets, Dictionaries. (Language, components of an automobile, Elements of a civil structure, etc.- operations of Sets & Dictionaries)",
+    "Implementing programs using Functions. (Factorial, largest number in a list, area of shape)",
+    "Implementing programs using Strings. (reverse, palindrome, character count, replacing characters)",
+    "Implementing programs using written modules and Python Standard Libraries (pandas, numpy. Matplotlib, scipy)",
+    "Implementing real-time/technical applications using File handling. (copy from one file to another, word count, longest word)",
+    "0. Implementing real-time/technical applications using Exception handling. (divide by zero error, voter’s age validity, student mark range validation)",
+    "1. Exploring Pygame tool.",
+    "2. Developing a game activity using Pygame like bouncing ball, car race etc. **TOTAL: 60 PERIODS**"
+  ]
+}

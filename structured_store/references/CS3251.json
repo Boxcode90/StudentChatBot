@@ -1,0 +1,47 @@
+{
+  "course_code": "CS3251",
+  "references": [
+    {
+      "title": "Paul Deitel and Harvey Deitel, “C How to Program with an Introduction to C++”, Eighth edition,\nPearson Education, 2018.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Yashwant Kanetkar, Let us C, 17th Edition, BPB Publications, 2020.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Byron S. Gottfried, “Schaum’s Outline of Theory and Problems of Programming with C”,\nMcGraw-Hill Education, 1996.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Pradip Dey, Manas Ghosh, “Computer Fundamentals and Programming in C”, Second",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Edition, Oxford University Press, 2013.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Anita Goel and Ajay Mittal, “Computer Fundamentals and Programming in C”, 1st Edition,\nPearson Education, 2013.\n\n**CO’s-PO’s & PSO’s MAPPING**\n\n|CO|PO1|PO2|PO3|PO4|PO5|PO6|PO7|PO8|PO9|PO10|PO11|PO12|PSO1|PSO2|PSO3|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|1|1|2|2|1|2|1|1|1|2|-|3|2|1|2|-|\n|2|2|2|2|1|2|1|1|1|2|-|3|3|2|2|-|\n|3|2|3|2|1|2|1|1|1|2|-|3|2|2|2|-|\n|4|3|2|2|1|3|1|1|1|2|-|3|3|2|2|-|\n|5|2|3|3|1|2|1|2|1|2|-|3|2|2|3|-|\n|**6**|2|2|3|2|1|2|-|-|2|1|2|2|2|2||\n|**CO**|**2 **|**2 **|**2 **|**1 **|**2 **|**1 **|**1 **|**1 **|**2 **|**- **|**3 **|**2 **|**2 **|**2 **|-|\n\n\n**1 - low, 2 - medium, 3 - high, ‘-' - no correlation**\n\n\n# Padeepz App\n\n\n# Padeepz App",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

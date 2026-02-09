@@ -1,0 +1,30 @@
+{
+  "course_code": "OTT351",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "RESIN FINISHING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "FLAME PROOF & WATERPROOF** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "SOIL RELEASE AND ANTISTATIC FINISHES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "MECHANICAL FINISHES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "STIFFENING AND SOFTENING** **9**",
+      "hours": null
+    }
+  ]
+}

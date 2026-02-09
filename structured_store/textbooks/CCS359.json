@@ -1,0 +1,26 @@
+{
+  "course_code": "CCS359",
+  "textbooks": [
+    {
+      "title": "Parag K Lala, Mc Graw Hill Education, “Quantum Computing, A Beginners Introduction”,\nFirst edition (1 November 2020).",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Michael A. Nielsen, Issac L. Chuang, “Quantum Computation and Quantum Information”,\nTenth Edition, Cambridge University Press, 2010.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Chris Bernhardt, The MIT Press; Reprint edition (8 September 2020), “Quantum Computing\nfor Everyone”.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

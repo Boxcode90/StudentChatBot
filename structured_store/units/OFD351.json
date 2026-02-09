@@ -1,0 +1,25 @@
+{
+  "course_code": "OFD351",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**NUTRITION AND HEALTH** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**NUTRITION AND ENVIRONMENT** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**COMPARATIVE DIETS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**PREVENTIVE HEALTH CARE** **9**",
+      "hours": null
+    }
+  ]
+}

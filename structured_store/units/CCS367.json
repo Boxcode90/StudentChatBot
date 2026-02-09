@@ -1,0 +1,30 @@
+{
+  "course_code": "CCS367",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**STORAGE SYSTEMS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**INTELLIGENT STORAGE SYSTEMS AND RAID** **5**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**STORAGE NETWORKING TECHNOLOGIES AND VIRTUALIZATION** **13**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**BACKUP, ARCHIVE AND REPLICATION** **12**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**SECURING STORAGE INFRASTRUCTURE** **6**",
+      "hours": null
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "course_code": "CCS362",
+  "objectives": [
+    ":**",
+    "To Introduce Cloud Computing terminology, definition & concepts",
+    "To understand the security design and architectural considerations for Cloud",
+    "To understand the Identity, Access control in Cloud",
+    "To follow best practices for Cloud security using various design patterns",
+    "To be able to monitor and audit cloud applications for security"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "course_code": "PH3151",
+  "textbooks": [
+    {
+      "title": "D.Kleppner and R.Kolenkow. An Introduction to Mechanics. McGraw Hill Education (Indian\nEdition), 2017.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "E.M.Purcell and D.J.Morin, Electricity and Magnetism, Cambridge Univ.Press, 2013.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Arthur Beiser, Shobhit Mahajan, S. Rai Choudhury, Concepts of Modern Physics, McGrawHill (Indian Edition), 2017.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

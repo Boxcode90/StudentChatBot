@@ -1,0 +1,19 @@
+{
+  "course_code": "CB3491",
+  "textbooks": [
+    {
+      "title": "William Stallings, \"Cryptography and Network Security - Principles and Practice\", Seventh\nEdition, Pearson Education, 2017.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Nina Godbole, S",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

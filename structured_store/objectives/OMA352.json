@@ -1,0 +1,11 @@
+{
+  "course_code": "OMA352",
+  "objectives": [
+    ":** This course will help the students to",
+    "determine the optimum solution for Linear programming problems.",
+    "study the Transportation and assignment models and various techniques to solve them.",
+    "acquire the knowledge of optimality, formulation and computation of integer programming problems.",
+    "acquire the knowledge of optimality, formulation and computation of dynamic programming problems.",
+    "determine the optimum solution for non-linear programming problems."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "course_code": "OCH353",
+  "textbooks": [
+    {
+      "title": "Rao, S. and Parulekar, B.B., Energy Technology, Khanna Publishers, 2005.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Rai, G.D., Non-conventional Energy Sources, Khanna Publishers, New Delhi, 1984.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Bansal, N.K., Kleeman, M. and Meliss, M., Renewable Energy Sources and Conversion\nTechnology, Tata McGraw Hill, 1990.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Nagpal, G.R., Power Plant Engineering, Khanna Publishers, 2008.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "course_code": "CRA332",
+  "textbooks": [
+    {
+      "title": "Daniel Tal and John Altschuld, “Drone Technology in Architecture, Engineering and\nConstruction: A Strategic Guide to Unmanned Aerial Vehicle Operation and\nImplementation”, 2021 John Wiley & Sons, Inc.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Terry Kilby and Belinda Kilby, “Make:Getting Started with Drones “,Maker Media, Inc, 2016",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

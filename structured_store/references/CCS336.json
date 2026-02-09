@@ -1,0 +1,19 @@
+{
+  "course_code": "CCS336",
+  "references": [
+    {
+      "title": "Economics of Cloud Computing by Praveen Ayyappa, LAP Lambert Academic Publishing",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Mastering Cloud Computing Foundations and Applications Programming Rajkumar Buyya,\nChristian Vechhiola, S. Thamarai Selvi\n\n\n**CO’s-PO’s & PSO’s MAPPING**\n\n|CO’s|PO’s|Col3|Col4|Col5|Col6|Col7|Col8|Col9|Col10|Col11|Col12|Col13|PSO’s|Col15|Col16|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|**CO’s**|**1 **|**2 **|**3 **|**4 **|**5 **|**6 **|**7 **|**8 **|**9 **|**10**|**11**|**12**|**1 **|**2 **|**3 **|\n|**1 **|3|3|1|1|1|-|-|-|2|1|3|2|2|1|3|\n|**2 **|3|1|2|3|2|-|-|-|1|2|3|1|2|2|2|\n|**3 **|1|1|3|1|3|-|-|-|3|3|1|1|3|2|1|\n|**4 **|1|1|1|2|3|-|-|-|2|3|3|1|1|1|1|\n|**5 **|1|3|3|2|2|-|-|-|1|3|1|2|1|3|2|\n|**AVg.**|1.8|1.8|<br>2|1.8|2.2|-|-|-|1.8|2.4|2.2|1.4|1.8|1.8|1.8|\n\n\n**1 - low, 2 - medium, 3 - high, ‘-' - no correlation**",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

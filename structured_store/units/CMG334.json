@@ -1,0 +1,30 @@
+{
+  "course_code": "CMG334",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION TO BLOCKCHAIN** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**INTRODUCTION TO CRYPTOCURRENCY** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**ETHEREUM** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**WEB3 AND HYPERLEDGE `** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**EMERGING TRENDS** **9**",
+      "hours": null
+    }
+  ]
+}

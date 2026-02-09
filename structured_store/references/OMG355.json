@@ -1,0 +1,33 @@
+{
+  "course_code": "OMG355",
+  "references": [
+    {
+      "title": "Joseph F Hair, Rolph E Anderson, Ronald L. Tatham & William C. Black, Multivariate Data\nAnalysis, Pearson Education, New Delhi, 2005.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Barbara G. Tabachnick, Linda S.Fidell, Using Multivariate Statistics, 6th Edition, Pearson, 2012.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Richard A Johnson and Dean W.Wichern, Applied Multivariate Statistical Analysis, Prentice Hall,\nNew Delhi, 2005.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "David R Anderson, Dennis J Seveency, and Thomas A Williams, Statistics for Business and\nEconomics, Thompson, Singapore, 2002",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

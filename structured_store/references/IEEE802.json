@@ -1,0 +1,40 @@
+{
+  "course_code": "IEEE802",
+  "references": [
+    {
+      "title": "Network Security: Private Communications in a Public World, M. Speciner, R. Perlman, C.\nKaufman, Prentice Hall, 2002.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Linux iptables Pocket Reference, Gregor N. Purdy, O'Reilly, 2004, ISBN-13: 9780596005696.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Linux Firewalls, by Michael Rash, No Starch Press, October 2007, ISBN: 978-1-59327-1411.\n\n\n# Padeepz App\n\n\n# Padeepz App",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Network Security, Firewalls And VPNs, J. Michael Stewart, Jones & Bartlett Learning, 2013,\nISBN-10: 1284031675, ISBN-13: 978-1284031676.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "The Network Security Test Lab: A Step-By-Step Guide, Michael Gregg, Dreamtech Press,\n2015, ISBN-10:8126558148, ISBN-13: 978-8126558148.\n\n**CO’s-PO’s & PSO’s MAPPING**\n\n|CO’s|PO’s|Col3|Col4|Col5|Col6|Col7|Col8|Col9|Col10|Col11|Col12|Col13|PSO’s|Col15|Col16|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|**CO’s**|**1 **|**2 **|**3 **|**4 **|**5 **|**6 **|**7 **|**8 **|**9 **|**10**|**11**|**12**|**1 **|**2 **|**3 **|\n|**1 **|3|3|2|2|2|-|-|-|2|1|2|1|2|3|1|\n|**2 **|1|1|3|2|2|-|-|-|2|2|1|1|3|1|2|\n|**3 **|1|2|1|1|2|-|-|-|3|3|1|3|2|1|3|\n|**4 **|2|2|3|2|3|-|-|-|3|3|2|1|2|1|3|\n|**5 **|2|1|3|2|2|-|-|-|2|1|1|3|2|1|1|\n|**AVg.**|1.8|1.8|<br>2.4|1.8|2.2|-|-|-|2.4|2|1.4|1.8|2.2|1.4|2|\n\n\n**1 - low, 2 - medium, 3 - high, ‘-' - no correlation",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

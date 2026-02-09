@@ -1,0 +1,47 @@
+{
+  "course_code": "AU3002",
+  "textbooks": [
+    {
+      "title": "Jiuchun Jiang and Caiping Zhang, “Fundamentals and applications of Lithium-Ion batteriesin\nElectric Drive Vehicles’’, Wiley, 2015.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Davide Andrea,“Battery Management Systems for Large Lithium-Ion Battery Packs” ARTECH\nHouse, 2010.\n\n\n**REFERENCE BOOKS**",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Developing Battery Management Systems with Simulink and Model-Based Design-whitepaper",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Panasonic _NCR18650B- DataSheet_",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "bq76PL536A-Q1- IC DataSheet",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "CC2662R-Q1- IC DataSheet",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "course_code": "GE3751",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION TO MANAGEMENT AND ORGANIZATIONS 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**PLANNING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "ORGANISING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "DIRECTING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**CONTROLLING 9**",
+      "hours": null
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "course_code": "CS3491",
+  "textbooks": [
+    {
+      "title": "Stuart Russell and Peter Norvig, “Artificial Intelligence – A Modern Approach”, Fourth\nEdition, Pearson Education, 2021.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Ethem Alpaydin, “Introduction to Machine Learning”, MIT Press, Fourth Edition, 2020.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

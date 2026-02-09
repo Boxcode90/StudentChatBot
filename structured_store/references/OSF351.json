@@ -1,0 +1,40 @@
+{
+  "course_code": "OSF351",
+  "references": [
+    {
+      "title": "Smith, E.E. and Harmathy, T.Z. (Editors),”Design of buildings for fire safety”. ASTM Special\nPublication 685, American Society for Testing and Materials, Boston, U.S.A,1979.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Butcher, E. G. and Parnell, A. C, ”Designing of fire safety”. JohnWiley and Sons Ltd., New\nYork, U.S.A.1983.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Jain, V.K,”Fire safety in buildings” (2nd edn.). New Age International(P) Ltd., New Delhi,2010.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Hazop&Hazan,”Identifying and Assessing Process Industry Hazards”, Fourth\nEdition,1999",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Frank R. Spellman, Nancy E. Whiting,”The Handbook of Safety Engineering: Principles and\nApplications”, 2009\n\n**CO’s- PO’s & PSO’s MAPPING**\n\n|CO’s|PO’s|Col3|Col4|Col5|Col6|Col7|Col8|Col9|Col10|Col11|Col12|Col13|PSO’s|Col15|Col16|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|~~**C**~~**O’s**|**1**|**2**|**3**|**4**|**5**|**6**|**7**|**8**|**9**|**10**|**11**|**12**|**1**|**2**|**3**|\n|**1**|2|-|1|-|-|1|-|-|-|-|-|-|-|-|-|\n|**2**|-|-|3|-|-|-|-|-|-|-|-|-|-|-|-|\n|**3**|1|-|2|-|-|-|3|-|-|1|-|-|-|-|-|\n|**4**|-|-|-|-|-|1|1|-|-|-|-|-|-|-|-|\n|**5**|2|-|1|-|-|1|1|1|-|1|-|1|-|-|-|\n|**AVg.**|<br>1.3|-|1.75|-|-|1|1.3|1||1|-|1|-|-|-|\n\n\n**1 - low, 2 - medium, 3 - high, ‘-“- no correlation",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

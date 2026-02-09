@@ -1,0 +1,55 @@
+{
+  "course_code": "CS3271",
+  "exercises": [
+    {
+      "number": 1,
+      "title": "I/O statements, operators, expressions",
+      "description": null
+    },
+    {
+      "number": 2,
+      "title": "decision-making constructs: if-else, goto, switch-case, break-continue",
+      "description": null
+    },
+    {
+      "number": 3,
+      "title": "Loops: for, while, do-while",
+      "description": null
+    },
+    {
+      "number": 4,
+      "title": "Arrays: 1D and 2D, Multi-dimensional arrays, traversal",
+      "description": null
+    },
+    {
+      "number": 5,
+      "title": "Strings: operations",
+      "description": null
+    },
+    {
+      "number": 6,
+      "title": "Functions: call, return, passing parameters by (value, reference), passing arrays to function.",
+      "description": null
+    },
+    {
+      "number": 7,
+      "title": "Recursion",
+      "description": null
+    },
+    {
+      "number": 8,
+      "title": "Pointers: Pointers to functions, Arrays,Strings, Pointers to Pointers, Array of Pointers",
+      "description": null
+    },
+    {
+      "number": 9,
+      "title": "Structures: Nested Structures, Pointers to Structures, Arrays of Structures and Unions.",
+      "description": null
+    },
+    {
+      "number": 10,
+      "title": "Files: reading and writing, File pointers, file operations, random access, processor directives.",
+      "description": null
+    }
+  ]
+}

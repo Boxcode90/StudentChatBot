@@ -1,0 +1,30 @@
+{
+  "course_code": "OAE352",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**HISTORY OF FLIGHT** **8**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**AIRCRAFT CONFIGURATIONS AND ITS CONTROLS 10**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**BASICS OF AERODYNAMICS 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**BASICS OF AIRCRAFT STRUCTURES 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**BASICS OF PROPULSION 9**",
+      "hours": null
+    }
+  ]
+}

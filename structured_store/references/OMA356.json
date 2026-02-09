@@ -1,0 +1,40 @@
+{
+  "course_code": "OMA356",
+  "references": [
+    {
+      "title": "Cooper. G.R., McGillem. C.D., \"Probabilistic Methods of Signal and System Analysis\", Oxford\nUniversity Press, New Delhi, 3 [rd] Indian Edition, 2012.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Hwei Hsu, \"Schaum’s Outline of Theory and Problems of Probability, Random\nVariables and Random Processes \", Tata McGraw Hill Edition, New Delhi, 2004.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Miller. S.L. and Childers. D.G., “Probability and Random Processes with Applications to\nSignal Processing and Communications \", Academic Press, 2004.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Stark. H. and Woods. J.W., “Probability and Random Processes with Applications to Signal\nProcessing \", Pearson Education, Asia, 3 [rd] Edition, 2002.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Yates. R.D. and Goodman. D.J., “Probability and Stochastic Processes\", Wiley India Pvt.\nLtd., Bangalore, 2 [nd] Edition, 2012.\n**CO’s-PO’s & PSO’s MAPPING**\n\n\n|Col1|PO<br>01|PO<br>02|PO<br>03|PO<br>04|PO<br>05|PO<br>06|PO<br>07|PO<br>08|PO<br>09|PO<br>10|PO<br>11|PO<br>12|PS<br>O1|PS<br>O2|PS<br>O3|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|**CO1**|3|3|0|0|0|0|0|0|3|0|0|2|-|-|-|\n|**CO2**|3|3|0|0|0|0|0|0|3|0|0|2|-|-|-|\n|**CO3**|3|3|0|0|0|0|0|0|3|0|0|2|-|-|-|\n|**CO4**|3|3|0|0|0|0|0|0|3|0|0|2|-|-|-|\n|**CO5**|3|3|0|0|0|0|0|0|3|0|0|2|-|-|-|\n|**Avg**|3|3|0|0|0|0|0|0|3|0|0|2|-|-|-|\n\n\n**1 - low, 2 - medium, 3 - high, ‘-“- no correlation",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

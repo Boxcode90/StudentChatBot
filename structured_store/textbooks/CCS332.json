@@ -1,0 +1,26 @@
+{
+  "course_code": "CCS332",
+  "textbooks": [
+    {
+      "title": "Head First Android Development, Dawn Griffiths, O’Reilly, 1 [st] edition",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Apache Cordova in Action, Raymond K. Camden, Manning. 2015",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Full Stack React Native: Create beautiful mobile apps with JavaScript and React Native,\nAnthony Accomazzo, Houssein Djirdeh, Sophia Shoemaker, Devin Abbott, FullStack\npublishing",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

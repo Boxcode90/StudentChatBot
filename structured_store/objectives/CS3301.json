@@ -1,0 +1,11 @@
+{
+  "course_code": "CS3301",
+  "objectives": [
+    ":**",
+    "To understand the concepts of ADTs.",
+    "To Learn linear data structures – lists, stacks, and queues.",
+    "To understand non-linear data structures – trees and graphs.",
+    "To understand sorting, searching and hashing algorithms.",
+    "To apply Tree and Graph structures."
+  ]
+}

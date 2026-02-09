@@ -1,0 +1,30 @@
+{
+  "course_code": "OBT357",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**PUBLIC HEALTH 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**CLINICAL DISEASES 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**VACCINOLOGY 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**OUTPATIENT & IN PATIENT SERVICES 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**BASICS OF IMAGING MODALITIES 9**",
+      "hours": null
+    }
+  ]
+}

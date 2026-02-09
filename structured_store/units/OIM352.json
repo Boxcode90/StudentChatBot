@@ -1,0 +1,30 @@
+{
+  "course_code": "OIM352",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION TO MANAGEMENT AND ORGANISATION** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**OPERATIONS AND MARKETING MANAGEMENT** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**HUMAN RESOURCES MANAGEMENT 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**PROJECT MANAGEMENT** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**STRATEGIC MANAGEMENT AND CONTEMPORARY STRATEGIC ISSUES** **9**",
+      "hours": null
+    }
+  ]
+}

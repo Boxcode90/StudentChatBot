@@ -1,0 +1,12 @@
+{
+  "course_code": "CS3501",
+  "textbooks": [
+    {
+      "title": "Alfred V. Aho, Monica S. Lam, Ravi Sethi, Jeffrey D. Ullman, “Compilers: Principles,\nTechniques and Tools”, Second Edition, Pearson Education, 2009.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

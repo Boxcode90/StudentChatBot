@@ -1,0 +1,30 @@
+{
+  "course_code": "CMG337",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION TO ENTREPRENEURSHIP** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**BUSINESS OWNERSHIP & ENVRIONMENT** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**FUNDAMENTALS OF TECHNOPRENEURSHIP** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**APPLICATIONS OF TECHNOPRENEURSHIP** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**EMERGING TRENDS IN ENTREPRENERUSHIP** **9**",
+      "hours": null
+    }
+  ]
+}

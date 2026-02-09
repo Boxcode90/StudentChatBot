@@ -1,0 +1,30 @@
+{
+  "course_code": "OMF354",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION TO COSTING CONCEPTS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**INTRODUCTION TO PROJECT MANAGEMENT** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**PROJECT EXECUTION AND COSTING CONCEPTS 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**COSTING OF SERVICE SECTOR AND BUDGETERY CONTROL 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**QUANTITATIVE TECHNIQUES FOR COST MANAGEMENT** **9**",
+      "hours": null
+    }
+  ]
+}

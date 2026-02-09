@@ -1,0 +1,30 @@
+{
+  "course_code": "CCS334",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**UNDERSTANDING BIG DATA** **5**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**NOSQL DATA MANAGEMENT** **7**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**MAP REDUCE APPLICATIONS** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**BASICS OF HADOOP** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**HADOOP RELATED TOOLS** **6**",
+      "hours": null
+    }
+  ]
+}

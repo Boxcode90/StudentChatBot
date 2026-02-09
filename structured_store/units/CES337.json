@@ -1,0 +1,30 @@
+{
+  "course_code": "CES337",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "ENERGY SCENARIO 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "ENERGY AND ENVIRONMENT** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "SUSTAINABLE DEVELOPMENT** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "RENEWABLE ENERGY TECHNOLOGY** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "ENERGY PLANNING FOR SUSTAINABLE DEVELOPMENT** **9**",
+      "hours": null
+    }
+  ]
+}

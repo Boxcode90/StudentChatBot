@@ -1,0 +1,30 @@
+{
+  "course_code": "OAS352",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**STANDARD ATMOSPHERE** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**AERODYNAMICS** **10**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**PERFORMANCE AND PROPULSION** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**AIRCRAFT STABILITY AND STRUCTURAL THEORY** **10**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**SPACE APPLICATIONS** **10**",
+      "hours": null
+    }
+  ]
+}

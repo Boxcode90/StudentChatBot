@@ -1,0 +1,30 @@
+{
+  "course_code": "OEC352",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "SEMICONDUCTOR DEVICES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**AMPLIFIERS 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**MULTISTAGE AMPLIFIERS AND DIFFERENTIAL AMPLIFIER** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**FEEDBACK AMPLIFIERS AND OSCILLATORS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**POWER AMPLIFIERS AND DC/DC CONVERTERS 9**",
+      "hours": null
+    }
+  ]
+}

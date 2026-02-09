@@ -1,0 +1,75 @@
+{
+  "course_code": "OEI351",
+  "references": [
+    {
+      "title": "Liptak B.G., “Instrument and Automation Engineers' Handbook: Process Measurement and\nAnalysis”, Fifth Edition, CRC Press, 2016.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "James R.couper, Roy Penny, W., James R.Fair and Stanley M.Walas, “Chemical\nProcessEquipment: Selection and Design”, Gulf Professional Publishing, 2010.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Austin G.T and Shreeves, A.G.T., “Chemical Process Industries”, McGraw–Hill International\nstudent, Singapore, 1985.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Luyben W.C., “Process Modeling, Simulation and Control for Chemical Engineers”, McGrawHill International edition, USA, 1989.\n**5.** [K. Krishnaswamy, Process Control, new age publishers, 2009.](https://www.goodreads.com/author/show/6053383.K_Krishnaswamy)\n**List of Open Source Software/ Learning website:**",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "https://www.aspentech.com/en",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "http://avtechscientific.com/",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "https://www.chemstations.com/CHEMCAD/",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "https://www.prosim.net/en/product/prosimplus-steady-state-simulation-and-optimizationof-processes/",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "https://www.cocosimulator.org/",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "https://dwsim.fossee.in/\n\n**CO’s-PO’s & PSO’s MAPPING**\n\n\n|PO,PSO<br>CO|PO<br>01|PO<br>02|PO<br>03|PO<br>04|PO<br>05|PO<br>06|PO<br>07|PO<br>08|PO<br>09|PO<br>10|PO<br>11|PO<br>12|PSO<br>1|PSO<br>2|PSO<br>3|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|**CO1 **|3|3|1|||||1||1||||||\n|**CO2 **|3|3|1|||||1||1|2||||2|\n|**CO3 **|3|3|1|||||1||1||||||\n|**CO4 **|3|3|1|3|3|||1||1|||3|3||\n|**CO5 **|3|3|3|||3||1||1|||3|3|3|\n|**CO6 **|3|3|2|3|2|1|2|1||2|1|1|||2|\n|**Avg**|3|3|1.5|3|2.5|2|2|1||1.16|1.5|1|3|3|2.3<br>3|\n\n\n**1- low, 2-medium, 3-high, ‘-“- no correlation**\n\n\n# Padeepz App\n\n\n# Padeepz App",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

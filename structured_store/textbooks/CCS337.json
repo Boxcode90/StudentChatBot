@@ -1,0 +1,33 @@
+{
+  "course_code": "CCS337",
+  "textbooks": [
+    {
+      "title": "Vijay V Raghavan,Venkat N.Gudivada, VenuGovindaraju, C.R. Rao, Cognitive Computing:\nTheory and Applications: (Handbook of Statistics 35), Elsevier publications, 2016",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Judith Hurwitz, Marcia Kaufman, Adrian Bowles, Cognitive Computing and Big Data\nAnalytics, Wiley Publications, 2015",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Robert A. Wilson, Frank C. Keil, “The MIT Encyclopedia of the Cognitive Sciences”,The MIT\nPress, 1999.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Jose Luis Bermúdez, Cognitive Science -An Introduction to the Science of the Mind,\nCambridge University Press 2020",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

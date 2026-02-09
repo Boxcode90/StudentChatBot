@@ -1,0 +1,28 @@
+{
+  "course_code": "CS3311",
+  "objectives": [
+    ":**",
+    "To demonstrate array implementation of linear data structure algorithms.",
+    "To implement the applications using Stack.",
+    "To implement the applications using Linked list",
+    "To implement Binary search tree and AVL tree algorithms.",
+    "To implement the Heap algorithm.",
+    "To implement Dijkstra’s algorithm.",
+    "To implement Prim’s algorithm",
+    "To implement Sorting, Searching and Hashing algorithms. **LIST OF EXERCISES:**",
+    "Array implementation of Stack, Queue and Circular Queue ADTs",
+    "Implementation of Singly Linked List",
+    "Linked list implementation of Stack and Linear Queue ADTs",
+    "Implementation of Polynomial Manipulation using Linked list",
+    "Implementation of Evaluating Postfix Expressions, Infix to Postfix conversion",
+    "Implementation of Binary Search Trees",
+    "Implementation of AVL Trees",
+    "Implementation of Heaps using Priority Queues",
+    "Implementation of Dijkstra’s Algorithm",
+    "0. Implementation of Prim’s Algorithm",
+    "1. Implementation of Linear Search and Binary Search",
+    "2. Implementation of Insertion Sort and Selection Sort",
+    "3. Implementation of Merge Sort",
+    "4. Implementation of Open Addressing (Linear Probing and Quadratic Probing) **TOTAL:45 PERIODS**"
+  ]
+}

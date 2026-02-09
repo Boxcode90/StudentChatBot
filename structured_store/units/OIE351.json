@@ -1,0 +1,30 @@
+{
+  "course_code": "OIE351",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**PLANT LOCATION AND LAYOUT** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**WORK SYSTEM DESIGN& ERGONOMICS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**STATISTICAL QUALITY CONTROL** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**PRODUCTION PLANNING AND CONTROL** **9**",
+      "hours": null
+    }
+  ]
+}

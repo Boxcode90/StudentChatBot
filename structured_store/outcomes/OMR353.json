@@ -1,0 +1,25 @@
+{
+  "course_code": "OMR353",
+  "outcomes": [
+    {
+      "code": "CO1",
+      "description": "Understand various sensor effects, sensor characteristics, signal types, calibration methods and obtain transfer function and empirical relation of sensors. They can also analyze the densor response."
+    },
+    {
+      "code": "CO2",
+      "description": "Analyze and select suitable sensor for displacement, proximity and range measurement. # Padeepz App # Padeepz App"
+    },
+    {
+      "code": "CO3",
+      "description": "Analyze and select suitable sensor for force, magnetic field, speed, position and direction measurement."
+    },
+    {
+      "code": "CO4",
+      "description": "Analyze and Select suitable sensor for light detection, pressure and temperature measurement and also familiar with other miniaturized smart sensors."
+    },
+    {
+      "code": "CO5",
+      "description": "Select and design suitable signal conditioning circuit with proper compensation and linearizing element based on sensor output signal. |s-PO’s & PSO’s MAPPING|Col2|Col3|Col4|Col5|Col6|Col7|Col8|Col9|Col10|Col11|Col12|Col13|Col14|Col15|Col16| |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---| |**Mapping of COs with POs and PSOs**|**Mapping of COs with POs and PSOs**|**Mapping of COs with POs and PSOs**|**Mapping of COs with POs and PSOs**|**Mapping of COs with POs and PSOs**|**Mapping of COs with POs and PSOs**|**Mapping of COs with POs and PSOs**|**Mapping of COs with POs and PSOs**|**Mapping of COs with POs and PSOs**|**Mapping of COs with POs and PSOs**|**Mapping of COs with POs and PSOs**|**Mapping of COs with POs and PSOs**|**Mapping of COs with POs and PSOs**|**Mapping of COs with POs and PSOs**|**Mapping of COs with POs and PSOs**|**Mapping of COs with POs and PSOs**| |**COs/POs**<br>**& **<br>**PSOs**|**POs**|**POs**|**POs**|**POs**|**POs**|**POs**|**POs**|**POs**|**POs**|**POs**|**POs**|**POs**|** PSOs**|** PSOs**|** PSOs**| |**COs/POs**<br>**& **<br>**PSOs**|**1**|** 2**|**3 **|**4 **|**5 **|**6 **|**7 **|**8**|** 9**|**10**|**11**|**12**|**1 **|**2 **|**3 **| |CO1|3|3|2||||||||1|2|3|2|1| |CO2|3|3|2|1|1|1|||||1|2|3|2|1| |CO3|3|3|2|1|1|1|||||1|2|3|2|1| |CO4|3|3|2|1|1|1|||||1|2|3|2|1| |CO5|3|3|2|1|1|1|||||1|2|3|2|1| |CO/PO & PSO<br>Average|3|3|2|0.<br>8|0.<br>8|0.8|||||0.8|2|3|2|1| |**1 - low, 2 - medium, 3 - high, ‘-“- no correlation **|**1 - low, 2 - medium, 3 - high, ‘-“- no correlation **|**1 - low, 2 - medium, 3 - high, ‘-“- no correlation **|**1 - low, 2 - medium, 3 - high, ‘-“- no correlation **|**1 - low, 2 - medium, 3 - high, ‘-“- no correlation **|**1 - low, 2 - medium, 3 - high, ‘-“- no correlation **|**1 - low, 2 - medium, 3 - high, ‘-“- no correlation **|**1 - low, 2 - medium, 3 - high, ‘-“- no correlation **|**1 - low, 2 - medium, 3 - high, ‘-“- no correlation **|**1 - low, 2 - medium, 3 - high, ‘-“- no correlation **|**1 - low, 2 - medium, 3 - high, ‘-“- no correlation **|**1 - low, 2 - medium, 3 - high, ‘-“- no correlation **|**1 - low, 2 - medium, 3 - high, ‘-“- no correlation **|**1 - low, 2 - medium, 3 - high, ‘-“- no correlation **|**1 - low, 2 - medium, 3 - high, ‘-“- no correlation **|**1 - low, 2 - medium, 3 - high, ‘-“- no correlation **|"
+    }
+  ]
+}

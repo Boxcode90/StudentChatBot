@@ -1,0 +1,30 @@
+{
+  "course_code": "OMA356",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**RANDOM VARIABLES 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**RANDOM PROCESSES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**SPECIAL RANDOM PROCESSES 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**CORRELATION AND SPECTRAL DENSITIES 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**LINEAR SYSTEMS WITH RANDOM INPUTS** **9**",
+      "hours": null
+    }
+  ]
+}

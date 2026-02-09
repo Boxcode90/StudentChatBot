@@ -1,0 +1,30 @@
+{
+  "course_code": "CMG341",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "INTRODUCTION TO HRM** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "HUMAN RESOURCE PLANNING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "RECRUITMENT AND SELECTION** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**TRAINING AND EMPLOYEE DEVELOPMENT** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "CONTROLLING HUMAN RESOURCES** **9**",
+      "hours": null
+    }
+  ]
+}

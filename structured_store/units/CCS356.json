@@ -1,0 +1,30 @@
+{
+  "course_code": "CCS356",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**SOFTWARE PROCESS AND AGILE DEVELOPMENT** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**REQUIREMENTS ANALYSIS AND SPECIFICATION** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**SOFTWARE DESIGN** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**SOFTWARE TESTING AND MAINTENANCE** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**PROJECT MANAGEMENT** **9**",
+      "hours": null
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "course_code": "CCS347",
+  "exercises": [
+    {
+      "number": 1,
+      "title": "Installation of a game engine, e.g., Unity, Unreal Engine, familiarization of the GUI.",
+      "description": null
+    },
+    {
+      "number": 2,
+      "title": "Character design, sprites, movement and character control",
+      "description": null
+    },
+    {
+      "number": 3,
+      "title": "Level design: design of the world in the form of tiles along with interactive and collectible",
+      "description": null
+    },
+    {
+      "number": 4,
+      "title": "Design of interaction between the player and the world, optionally using the physics engine.",
+      "description": null
+    },
+    {
+      "number": 5,
+      "title": "Developing a 2D interactive using Pygame",
+      "description": null
+    },
+    {
+      "number": 6,
+      "title": "Developing a Puzzle game",
+      "description": null
+    },
+    {
+      "number": 7,
+      "title": "Design of menus and user interaction in mobile platforms.",
+      "description": null
+    },
+    {
+      "number": 8,
+      "title": "Developing a 3D Game using Unreal",
+      "description": null
+    }
+  ]
+}

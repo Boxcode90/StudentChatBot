@@ -1,0 +1,33 @@
+{
+  "course_code": "CCS360",
+  "textbooks": [
+    {
+      "title": "Charu C. Aggarwal, Recommender Systems: The Textbook, Springer, 2016.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Dietmar Jannach, Markus Zanker, Alexander Felfernig and Gerhard Friedrich,\nRecommender Systems: An Introduction, Cambridge University Press (2011), 1st ed.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Francesco Ricci, Lior Rokach, Bracha Shapira, Recommender Sytems Handbook, 1st ed,\nSpringer (2011),",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Jure Leskovec, Anand Rajaraman, Jeffrey David Ullman, Mining of massive datasets, 3 [rd]\nedition, Cambridge University Press, 2020.\n\n\n# Padeepz App\n\n\n# Padeepz App\n\n**CO’s-PO’s & PSO’s MAPPING**\n\n|CO’s|PO’s|Col3|Col4|Col5|Col6|Col7|Col8|Col9|Col10|Col11|Col12|Col13|PSO’s|Col15|Col16|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|**CO’s**|**1 **|**2 **|**3 **|**4 **|**5 **|**6 **|**7 **|**8 **|**9 **|**10**|**11**|**12**|**1 **|**2 **|**3 **|\n|**1 **|2|2|1|2|1|-|-|-|1|-|-|1|-|-|-|\n|**2 **|1|2|-|-|1|-|-|-|-|-|-|1|-|-|-|\n|**3 **|2|3|1|-|1|-|-|-|2|-|-|-|-|-|-|\n|**4 **|3|2|2|2|1|-|-|-|2|-|-|2|-|-|-|\n|**5 **|1|1|-|2|1|-|-|-|-|-|-|1|-|-|-|\n|**6 **|2|2|1|1|1|-|-|-|-|-|-|1|-|-|-|\n|**AVg**|1.83|2|0.83|1.16|1|-|-|-|0.83|-|-|1|-|-|-|\n\n\n**1 - low, 2 - medium, 3 - high, ‘-' - no correlation",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "course_code": "CCS343",
+  "exercises": [
+    {
+      "number": 1,
+      "title": "Installation of Sleuth Kit on Linux. List all data blocks. Analyze allocated as well as unallocated",
+      "description": null
+    },
+    {
+      "number": 2,
+      "title": "Data extraction from call logs using Sleuth Kit.",
+      "description": null
+    },
+    {
+      "number": 3,
+      "title": "Data extraction from SMS and contacts using Sleuth Kit.",
+      "description": null
+    },
+    {
+      "number": 4,
+      "title": "Install Mobile Verification Toolkit or MVT and decrypt encrypted iOS backups.",
+      "description": null
+    },
+    {
+      "number": 5,
+      "title": "Process and parse records from the iOS system.",
+      "description": null
+    },
+    {
+      "number": 6,
+      "title": "Extract installed applications from Android devices.",
+      "description": null
+    },
+    {
+      "number": 7,
+      "title": "Extract diagnostic information from Android devices through the adb protocol.",
+      "description": null
+    },
+    {
+      "number": 8,
+      "title": "Generate a unified chronological timeline of extracted records,",
+      "description": null
+    }
+  ]
+}

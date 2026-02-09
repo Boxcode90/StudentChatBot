@@ -1,0 +1,19 @@
+{
+  "course_code": "CS3452",
+  "textbooks": [
+    {
+      "title": "Hopcroft J.E., Motwani R. & Ullman J.D., \"Introduction to Automata Theory, Languages and\nComputations\", 3rd Edition, Pearson Education, 2008.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "John C Martin, \"Introduction to Languages and the Theory of Computation\", 4th Edition,\nTata McGraw Hill, 2011.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

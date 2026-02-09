@@ -1,0 +1,10 @@
+{
+  "course_code": "OEC351",
+  "objectives": [
+    ":**",
+    "To understand the basic properties of signal & systems",
+    "To know the methods of characterization of LTI systems in time domain",
+    "To analyze continuous time signals and system in the Fourier and Laplace domain",
+    "To analyze discrete time signals and system in the Fourier and Z transform domain"
+  ]
+}

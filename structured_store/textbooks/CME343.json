@@ -1,0 +1,19 @@
+{
+  "course_code": "CME343",
+  "textbooks": [
+    {
+      "title": "Product Development – Sten Jonsson",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Product Design & Development – Karl T. Ulrich, Maria C. Young, Steven D. Eppinger",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

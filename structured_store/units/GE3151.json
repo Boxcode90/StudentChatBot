@@ -1,0 +1,30 @@
+{
+  "course_code": "GE3151",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**COMPUTATIONAL THINKING AND PROBLEM SOLVING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "DATA TYPES, EXPRESSIONS, STATEMENTS 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "CONTROL FLOW, FUNCTIONS, STRINGS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "LISTS, TUPLES, DICTIONARIES 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "FILES, MODULES, PACKAGES 9**",
+      "hours": null
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "course_code": "CBM370",
+  "references": [
+    {
+      "title": "Sandeep K.S, Gupta, Tridib Mukherjee and Krishna Kumar Venkatasubramanian, Body\nArea Networks Safety, Security, and Sustainability, Cambridge University Press, 2013.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Guang-Zhong Yang, Body Sensor Networks, Springer, 2006.\n\n**CO’s-PO’s & PSO’s MAPPING**\n\n|CO’s|PO’s|Col3|Col4|Col5|Col6|Col7|Col8|Col9|Col10|Col11|Col12|Col13|PSO’s|Col15|Col16|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|**CO’s**|<br>**1 **|**2 **|**3 **|**4 **|**5 **|**6 **|**7 **|**8 **|**9 **|**10**|**11**|**12**|**1 **|**2 **|**3 **|\n|**1 **|3|2|1|1|2|||1|||||1||1|\n|**2 **|3|2|1|1|2|||1|||||1||1|\n|**3 **|3|2|1|1|2|||1|||||1||1|\n|**4 **|3|2|1|1|2|||1|||||1||1|\n|**5 **|3|2|1|1|2|||1|||||1||1|\n|**AVg.**|<br>3|2|1|1|2|||1|||||1||1|\n\n\n**1 - low, 2 - medium, 3 - high, ‘-“- no correlation",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

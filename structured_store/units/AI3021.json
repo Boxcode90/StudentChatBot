@@ -1,0 +1,30 @@
+{
+  "course_code": "AI3021",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**PRECISION FARMING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**ENVIRONMENT CONTROL SYSTEMS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**AGRICULTURAL SYSTEMS MANAGEMENT** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**WEATHER PREDICTION MODELS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**E-GOVERNANCE IN AGRICULTURAL SYSTEMS** **9**",
+      "hours": null
+    }
+  ]
+}

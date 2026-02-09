@@ -1,0 +1,75 @@
+{
+  "course_code": "BS3171",
+  "exercises": [
+    {
+      "number": 1,
+      "title": "Torsional pendulum - Determination of rigidity modulus of wire and moment of inertia of",
+      "description": null
+    },
+    {
+      "number": 2,
+      "title": "Simple harmonic oscillations of cantilever.",
+      "description": null
+    },
+    {
+      "number": 3,
+      "title": "Non-uniform bending - Determination of Young’s modulus",
+      "description": null
+    },
+    {
+      "number": 4,
+      "title": "Uniform bending – Determination of Young’s modulus",
+      "description": null
+    },
+    {
+      "number": 5,
+      "title": "Laser- Determination of the wavelength of the laser using grating",
+      "description": null
+    },
+    {
+      "number": 6,
+      "title": "Air wedge - Determination of thickness of a thin sheet/wire",
+      "description": null
+    },
+    {
+      "number": 7,
+      "title": "a) Optical fibre -Determination of Numerical Aperture and acceptance angle",
+      "description": null
+    },
+    {
+      "number": 8,
+      "title": "Acoustic grating- Determination of velocity of ultrasonic waves in liquids.",
+      "description": null
+    },
+    {
+      "number": 9,
+      "title": "Ultrasonic interferometer – determination of the velocity of sound and compressibility of",
+      "description": null
+    },
+    {
+      "number": 10,
+      "title": "Post office box -Determination of Band gap of a semiconductor.",
+      "description": null
+    },
+    {
+      "number": 11,
+      "title": "Photoelectric effect",
+      "description": null
+    },
+    {
+      "number": 12,
+      "title": "Michelson Interferometer.",
+      "description": null
+    },
+    {
+      "number": 13,
+      "title": "Melde’s string experiment",
+      "description": null
+    },
+    {
+      "number": 14,
+      "title": "Experiment with lattice dynamics kit.",
+      "description": null
+    }
+  ]
+}

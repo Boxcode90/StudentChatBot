@@ -1,0 +1,80 @@
+{
+  "course_code": "CCW331",
+  "exercises": [
+    {
+      "number": 1,
+      "title": "Explore the features of Ms-Excel.",
+      "description": null
+    },
+    {
+      "number": 2,
+      "title": "(i) Get the input from user and perform numerical operations (MAX, MIN, AVG, SUM,",
+      "description": null
+    },
+    {
+      "number": 3,
+      "title": "Perform statistical operations - Mean, Median, Mode and Standard deviation, Variance,",
+      "description": null
+    },
+    {
+      "number": 4,
+      "title": "Perform Z-test, T-test & ANOVA",
+      "description": null
+    },
+    {
+      "number": 5,
+      "title": "Perform data pre-processing operations i) Handling Missing data ii) Normalization",
+      "description": null
+    },
+    {
+      "number": 6,
+      "title": "Perform dimensionality reduction operation using PCA, KPCA & SVD",
+      "description": null
+    },
+    {
+      "number": 7,
+      "title": "Perform bivariate and multivariate analysis on the dataset.",
+      "description": null
+    },
+    {
+      "number": 8,
+      "title": "Apply and explore various plotting functions on the data set.",
+      "description": null
+    },
+    {
+      "number": 9,
+      "title": "Explore the features of Power BI Desktop",
+      "description": null
+    },
+    {
+      "number": 10,
+      "title": "Prepare & Load data",
+      "description": null
+    },
+    {
+      "number": 11,
+      "title": "Develop the data model",
+      "description": null
+    },
+    {
+      "number": 12,
+      "title": "Perform DAX calculations",
+      "description": null
+    },
+    {
+      "number": 13,
+      "title": "Design a report",
+      "description": null
+    },
+    {
+      "number": 14,
+      "title": "Create a dashboard and perform data analysis",
+      "description": null
+    },
+    {
+      "number": 15,
+      "title": "Presentation of a case study",
+      "description": null
+    }
+  ]
+}

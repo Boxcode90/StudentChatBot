@@ -1,0 +1,40 @@
+{
+  "course_code": "CCS349",
+  "references": [
+    {
+      "title": "Richard Szeliski, “Computer Vision: Algorithms and Applications”, Springer Verlag London",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Limited,2011.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Caifeng Shan, FatihPorikli, Tao Xiang, Shaogang Gong, “Video Analytics for Business\nIntelligence”, Springer, 2012.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "D. A. Forsyth, J. Ponce, “Computer Vision: A Modern Approach”, Pearson Education, 2003.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "E. R. Davies, (2012), “Computer & Machine Vision”, Fourth Edition, Academic Press.\n\n\n**CO’s-PO’s & PSO’s MAPPING**\n\n|CO’s|PO’s|Col3|Col4|Col5|Col6|Col7|Col8|Col9|Col10|Col11|Col12|Col13|PSO’s|Col15|Col16|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|**CO’s**|**1 **|**2 **|**3 **|**4 **|**5 **|**6 **|**7 **|**8 **|**9 **|**10**|**11**|**12**|**1 **|**2 **|**3 **|\n|**1 **|3|1|2|2|2|-|-|-|3|3|2|1|2|1|3|\n|**2 **|2|2|3|3|3|-|-|-|3|2|1|1|2|2|1|\n|**3 **|1|2|2|2|3|-|-|-|1|2|1|2|1|1|3|\n|**4 **|1|2|3|2|3|-|-|-|2|2|2|3|2|2|2|\n|**5 **|3|2|1|3|2|-|-|-|2|1|1|3|3|2|1|\n|**AVg.**|2|1.8|<br>2.2|2.4|2.6|-|-|-|2.2|2|1.4|2|2|1.6|2|\n\n\n**1 - low, 2 - medium, 3 - high, ‘-' - no correlation**",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

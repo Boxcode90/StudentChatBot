@@ -1,0 +1,30 @@
+{
+  "course_code": "OTT352",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**WORK STUDY** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**METHOD STUDY** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**WORK MEASUREMENT** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**WORK STUDY APPLICATION** **9**",
+      "hours": null
+    }
+  ]
+}

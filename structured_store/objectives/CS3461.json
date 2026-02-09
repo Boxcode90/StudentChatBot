@@ -1,0 +1,29 @@
+{
+  "course_code": "CS3461",
+  "objectives": [
+    ":**",
+    "To install windows operating systems.",
+    "To understand the basics of Unix command and shell programming.",
+    "To implement various CPU scheduling algorithms.",
+    "To implement Deadlock Avoidance and Deadlock Detection Algorithms",
+    "To implement Page Replacement Algorithms",
+    "To implement various memory allocation methods.",
+    "To be familiar with File Organization and File Allocation Strategies. **LIST OF EXPERIMENTS:**",
+    "Installation of windows operating system",
+    "Illustrate UNIX commands and Shell Programming",
+    "Process Management using System Calls : Fork, Exit, Getpid, Wait, Close",
+    "Write C programs to implement the various CPU Scheduling Algorithms",
+    "Illustrate the inter process communication strategy",
+    "Implement mutual exclusion by Semaphore",
+    "Write C programs to avoid Deadlock using Banker's Algorithm",
+    "Write a C program to Implement Deadlock Detection Algorithm",
+    "Write C program to implement Threading",
+    "0. Implement the paging Technique using C program",
+    "1. Write C programs to implement the following Memory Allocation Methods a. First Fit b. Worst Fit c. Best Fit",
+    "2. Write C programs to implement the various Page Replacement Algorithms",
+    "3. Write C programs to Implement the various File Organization Techniques",
+    "4. Implement the following File Allocation Strategies using C programs a. Sequential b. Indexed c. Linked",
+    "5. Write C programs for the implementation of various disk scheduling algorithms # Padeepz App # Padeepz App",
+    "6. Install any guest operating system like Linux using VMware. **TOTAL:45 PERIODS**"
+  ]
+}

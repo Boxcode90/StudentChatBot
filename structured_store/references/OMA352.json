@@ -1,0 +1,40 @@
+{
+  "course_code": "OMA352",
+  "references": [
+    {
+      "title": "J.K.Sharma, \" Operations Research - Theory and Applications \" Mac Millan India Ltd,\nSecond Edition, New Delhi, 2003.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Richard Bronson & Govindasami Naadimuthu, \" Operations Research \" ( Schaum’s Outlines –\nTMH Edition) Tata McGraw Hill, Second Edition, New Delhi, 2004.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Pradeep Prabhakar Pai, \" Operations Research and Practice\", Oxford University Press, New\nDelhi, 2012.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "J.P.Singh and N.P.Singh, \" Operations Research, Ane Books Pvt.L.td, New Delhi, 2014.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "F.S.Hillier and G.J. Lieberman, \" Introduction to Operations Research \", Tata McGraw Hill,\nEighth Edition, New Delhi, 2005.\n\n**CO’s-PO’s & PSO’s MAPPING**\n\n\n|Col1|PO<br>01|PO<br>02|PO<br>03|PO<br>04|PO<br>05|PO<br>06|PO<br>07|PO<br>08|PO<br>09|PO<br>10|PO<br>11|PO<br>12|PS<br>O1|PS<br>O2|PS<br>O3|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|**CO1**|3|3|0|0|0|0|0|0|2|0|0|2|-|-|-|\n|**CO2**|3|3|3|2|0|0|0|0|2|0|0|2|-|-|-|\n|**CO3**|3|3|0|0|0|0|0|0|2|0|0|2|-|-|-|\n\n\n# Padeepz App\n\n\n# Padeepz App\n\n|CO4|3|3|0|0|0|0|0|0|2|0|0|2|-|-|-|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|**CO5**|3|3|2|2|0|0|0|0|2|0|0|2|-|-|-|\n|**Avg**|3|3|1|0.8|0|0|0|0|2|0|0|2|-|-|-|\n\n\n**1 - low, 2 - medium, 3 - high, ‘-“- no correlation",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

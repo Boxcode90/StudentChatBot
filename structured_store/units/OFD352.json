@@ -1,0 +1,30 @@
+{
+  "course_code": "OFD352",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**HISTORICAL AND CULTURAL PERSPECTIVES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**TRADITIONAL METHODS OF FOOD PROCESSING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**TRADITIONAL FOOD PATTERNS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**COMMERCIAL PRODUCTION OF TRADITIONAL FOODS 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**HEALTH ASPECTS OF TRADIONAL FOODS** **9**",
+      "hours": null
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "course_code": "CMG353",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**WAREHOUSING DECISIONS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**INVENTORY MANAGEMENT** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**TRANSPORTATION NETWORK MODELS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**MCDM MODELS** **9**",
+      "hours": null
+    }
+  ]
+}

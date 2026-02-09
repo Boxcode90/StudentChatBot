@@ -1,0 +1,30 @@
+{
+  "course_code": "OMR352",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**FLUID POWER PRINICIPLES AND HYDRAULIC PUMPS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**HYDRAULIC ACTUATORS AND CONTROL COMPONENTS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**HYDRAULIC CIRCUITS AND SYSTEMS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**PNEUMATIC AND ELECTRO PNEUMATIC SYSTEMS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**TROUBLE SHOOTING AND APPLICATIONS** **9**",
+      "hours": null
+    }
+  ]
+}

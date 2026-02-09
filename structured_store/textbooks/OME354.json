@@ -1,0 +1,40 @@
+{
+  "course_code": "OME354",
+  "textbooks": [
+    {
+      "title": "Steve Blank, (2013), The four steps to epiphany: Successful strategies for products that win,\nWiley.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Alexander Osterwalder, Yves Pigneur, Gregory Bernarda, Alan Smith, Trish Papadakos, (2014),\nValue",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Proposition Design: How to Create Products and Services Customers Want, Wiley",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Donella H. Meadows, (2015), “Thinking in Systems -A Primer”, Sustainability Institute.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Tim Brown,(2012) “Change by Design: How Design Thinking Transforms Organizations and\nInspires Innovation”, Harper Business.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

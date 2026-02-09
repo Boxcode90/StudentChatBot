@@ -1,0 +1,47 @@
+{
+  "course_code": "CCS357",
+  "references": [
+    {
+      "title": "ND Vohra, Quantitative Techniques in Management, Tata McGraw Hill, 4 [th] Edition, 2011.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "J. K. Sharma, Operations Research Theory and Applications, Macmillan, 5 [th] Edition, 2012.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Hiller F.S, Liberman G.J, Introduction to Operations Research, 10 [th] Edition McGraw Hill,",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "4. Jit. S. Chandran, Mahendran P. Kawatra, KiHoKim, Essentials of Linear Programming,\nVikas Publishing House Pvt.Ltd. New Delhi, 1994.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Ravindran A., Philip D.T., and Solberg J.J., Operations Research, John Wiley, 2 [nd] Edition,",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "# Padeepz App\n\n\n# Padeepz App\n\n**CO’s-PO’s & PSO’s MAPPING**\n\n|CO’s|PO’s|Col3|Col4|Col5|Col6|Col7|Col8|Col9|Col10|Col11|Col12|Col13|PSO’s|Col15|Col16|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|**CO’s**|**1 **|**2 **|**3 **|**4 **|**5 **|**6 **|**7 **|**8 **|**9 **|**10**|**11**|**12**|**1 **|**2 **|**3 **|\n|**1 **|3|3|2|1|1|-|-|-|2|1|1|2|3|3|3|\n|**2 **|3|1|2|2|3|-|-|-|3|2|3|1|2|1|1|\n|**3 **|2|3|3|2|2|-|-|-|3|3|1|3|1|3|1|\n|**4 **|2|2|1|1|3|-|-|-|2|1|3|1|2|1|2|\n|**5 **|2|1|1|3|2|-|-|-|3|3|1|3|3|2|1|\n|**AVg.**|2.4|2|1.8|1.8|2.2|-|-|-|2.6|2|1.8|2|2.2|2|1.6|\n\n\n**1 - low, 2 - medium, 3 - high, ‘-' - no correlation**",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "course_code": "CCS350",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**REASONING UNDER UNCERTAINTY** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**METHODOLOGY AND MODELING** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**ONTOLOGIES – DESIGN AND DEVELOPMENT** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**REASONIING WITH ONTOLOGIES AND RULES** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**LEARNING AND RULE LEARNING** **6**",
+      "hours": null
+    }
+  ]
+}

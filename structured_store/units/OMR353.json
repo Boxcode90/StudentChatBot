@@ -1,0 +1,30 @@
+{
+  "course_code": "OMR353",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**SENSOR CLASSIFICATION, CHARACTERISTICS AND SIGNAL TYPES 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**DISPLACEMENT, PROXIMITY AND RANGING SENSORS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**FORCE, MAGNETIC AND HEADING SENSORS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**OPTICAL, PRESSURE, TEMPERATURE AND OTHER SENSORS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**SIGNAL CONDITIONING** **9**",
+      "hours": null
+    }
+  ]
+}

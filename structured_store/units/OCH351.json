@@ -1,0 +1,30 @@
+{
+  "course_code": "OCH351",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION** **8**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**SYNTHESIS OF NANOMATERIALS 8**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**NANO COMPOSITES** **10**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**NANO STRUCTURES AND CHARACTERIZATION TECHNIQUES 10**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**APPLICATIONS OF NANO MATERIALS 9**",
+      "hours": null
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "course_code": "OEC352",
+  "objectives": [
+    ":**",
+    "To give a comprehensive exposure to all types of devices and circuits constructed with discrete components. This helps to develop a strong basis for building linear and digital integrated circuits",
+    "To analyze the frequency response of small signal amplifiers",
+    "To design and analyze single stage and multistage amplifier circuits",
+    "To study about feedback amplifiers and oscillators principles",
+    "To understand the analysis and design of multi vibrators"
+  ]
+}

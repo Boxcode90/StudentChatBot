@@ -1,0 +1,25 @@
+{
+  "course_code": "CCS364",
+  "units": [
+    {
+      "unit_number": "II",
+      "unit_title": "**NEURAL NETWORKS** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**GENETIC ALGORITHMS** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**NEURO FUZZY MODELING** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**APPLICATIONS** **6**",
+      "hours": null
+    }
+  ]
+}

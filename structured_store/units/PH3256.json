@@ -1,0 +1,30 @@
+{
+  "course_code": "PH3256",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**ELECTRICAL PROPERTIES OF MATERIALS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "SEMICONDUCTOR PHYSICS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "MAGNETIC PROPERTIES OF MATERIALS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "OPTICAL PROPERTIES OF MATERIALS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "NANODEVICES AND QUANTUM COMPUTING** **9**",
+      "hours": null
+    }
+  ]
+}

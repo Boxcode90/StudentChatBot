@@ -1,0 +1,30 @@
+{
+  "course_code": "CS3501",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION TO COMPILERS & LEXICAL ANALYSIS** **8**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**SYNTAX ANALYSIS 11**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**SYNTAX DIRECTED TRANSLATION & INTERMEDIATE CODE GENERATION 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**RUN-TIME ENVIRONMENT AND CODE GENERATION** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**CODE OPTIMIZATION** **8**",
+      "hours": null
+    }
+  ]
+}

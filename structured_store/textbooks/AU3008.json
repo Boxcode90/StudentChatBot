@@ -1,0 +1,33 @@
+{
+  "course_code": "AU3008",
+  "textbooks": [
+    {
+      "title": "[Doebelin's Measurement Systems: 7th Edition (SIE),Ernest O. Doebelin DhaneshN.Manik](https://www.flipkart.com/books/ernest-o-doebelin~contributor/pr?sid=bks)\nMcGraw Hill Publishers, 2019.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Robert Brandy, “ Automotive Electronics and Computer System”, Prentice Hall,2001",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "William Kimberley,” Bosch Automotive Handbook”, 6th Edition, Robert Bosch GmbH, 2004.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Bosch Automotive Electrics and Automotive Electronics Systems and Components,\nNetworking and Hybrid Drive, 5th Edition, 2007, ISBN No: 978 - 3 - 658 - 01783 - 5.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

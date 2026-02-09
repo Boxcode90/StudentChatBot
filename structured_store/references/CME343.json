@@ -1,0 +1,40 @@
+{
+  "course_code": "CME343",
+  "references": [
+    {
+      "title": "Revolutionizing Product Development – Steven C Wheelwright & Kim B. Clark",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Change by Design",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Toyota Product Development System – James Morgan & Jeffrey K. Liker",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Winning at New Products – Robert Brands 3rd Edition",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Product Design & Value Engineering – Dr. M.A. Bulsara &Dr. H.R. Thakkar\n**CO’s-PO’s & PSO’s MAPPING**\n\n\n|CO|PO|Col3|Col4|Col5|Col6|Col7|Col8|Col9|Col10|Col11|Col12|Col13|PSO|Col15|Col16|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|CO|1|2|3|4|5|6|7|8|9|10|11|12|1|2|3|\n|1|1|1|3|1||||1|1|||1|1|3|2|\n|2|1|1|3|1||||1|1|||1|1|3|2|\n|3|1|1|3|1||||1|1|||1|1|3|2|\n|4|1|1|3|1||||1|1|||1|1|3|2|\n|5|1|1|3|1||||1|1|||1|1|3|2|\n|Low (1) ; Medium (2) ; High (3)|Low (1) ; Medium (2) ; High (3)|Low (1) ; Medium (2) ; High (3)|Low (1) ; Medium (2) ; High (3)|Low (1) ; Medium (2) ; High (3)|Low (1) ; Medium (2) ; High (3)|Low (1) ; Medium (2) ; High (3)|Low (1) ; Medium (2) ; High (3)|Low (1) ; Medium (2) ; High (3)|Low (1) ; Medium (2) ; High (3)|Low (1) ; Medium (2) ; High (3)|Low (1) ; Medium (2) ; High (3)|Low (1) ; Medium (2) ; High (3)|Low (1) ; Medium (2) ; High (3)|Low (1) ; Medium (2) ; High (3)|Low (1) ; Medium (2) ; High (3)|\n\n\n**1 - low, 2 - medium, 3 - high, ‘-“- no correlation",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

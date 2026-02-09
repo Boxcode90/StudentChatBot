@@ -1,0 +1,30 @@
+{
+  "course_code": "OTT353",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**NATURAL FIBRES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**REGENERATED AND SYNTHETIC FIBRES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**BASICS OF SPINNING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**BASICS OF WEAVING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**BASICS OF KNITTING AND NONWOVEN** **9**",
+      "hours": null
+    }
+  ]
+}

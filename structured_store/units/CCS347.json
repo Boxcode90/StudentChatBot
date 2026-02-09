@@ -1,0 +1,30 @@
+{
+  "course_code": "CCS347",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**3D GRAPHICS FOR GAME DESIGN** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**GAME DESIGN PRINCIPLES** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**GAME ENGINE DESIGN** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**OVERVIEW OF GAMING PLATFORMS AND FRAMEWORKS** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**GAME DEVELOPMENT USING PYGAME** **6**",
+      "hours": null
+    }
+  ]
+}

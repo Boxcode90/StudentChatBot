@@ -1,0 +1,19 @@
+{
+  "course_code": "CCS355",
+  "textbooks": [
+    {
+      "title": "Ian Goodfellow, Yoshua Bengio, Aaron Courville, “Deep Learning”, MIT Press, 2016.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Francois Chollet, “Deep Learning with Python”, Second Edition, Manning Publications,",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "course_code": "OEI354",
+  "textbooks": [
+    {
+      "title": "S.K.Singh, “Industrial Instrumentation”, Tata Mcgraw Hill, 2nd edition companies,2003.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "C D Johnson, “Process Control Instrumentation Technology”, Prentice Hall India,8th Edition,",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "3. E.A.Parr, Newnes,NewDelhi,“Industrial Control Handbook”,3rd Edition, 2000.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

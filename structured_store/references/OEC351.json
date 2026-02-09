@@ -1,0 +1,26 @@
+{
+  "course_code": "OEC351",
+  "references": [
+    {
+      "title": "B. P. Lathi, “Principles of Linear Systems and Signals”, 2 [nd] Edition, Oxford, 2009.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "M. J. Roberts, “Signals and Systems Analysis using Transform methods and\nMATLAB”, McGraw- Hill Education, 2018.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "John Alan Stuller, “An Introduction to Signals and Systems”, Thomson, 2007.\n\n**CO’s-PO’s & PSO’s MAPPING**\n\n\n|C<br>O|PO<br>1|PO<br>2|PO<br>3|PO<br>4|PO<br>5|PO<br>6|PO<br>7|PO<br>8|PO<br>9|PO<br>10|PO<br>11|PO<br>12|PS<br>O1|PS<br>O2|PS<br>O3|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|1|3|-|3|-|3|2|-|-|-|-||3|-|-|1|\n|2|3|-|3|-|-|2|-|-|-|-||3|-|3|-|\n|3|3|3|-|-|3|2|-|-|-|-||3|2|-|-|\n|4|3|3|-|-|3|2|-|-|-|-||3|-|3|1|\n|5|3|3|-|3|3|2|-|-|-|-||3|-|3|1|\n|**C**|**3 **|**3 **|**3 **|**3 **|**3 **|**2 **|**- **|**- **|**- **|**- **|**- **|**3 **|**2 **|**3 **|**1 **|\n\n\n**1 - low, 2 - medium, 3 - high, ‘-' - no correlation**\n\n\n# Padeepz App\n\n\n# Padeepz App",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

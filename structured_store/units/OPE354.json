@@ -1,0 +1,30 @@
+{
+  "course_code": "OPE354",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**FLUID MECHANICS CONCEPTS**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**FLOW MEASUREMENTS & MECHANICAL OPERATIONS**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**CONDUCTIVE & CONVECTIVE HEAT TRANSFER**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**BASICS OF MASS TRANSFER**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**MASS TRANSFER OPERATIONS**",
+      "hours": null
+    }
+  ]
+}

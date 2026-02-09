@@ -1,0 +1,30 @@
+{
+  "course_code": "OMA355",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**ALGEBRAIC EQUATIONS AND EIGENVALUE PROBLEM** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**INTERPOLATION 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**NUMERICAL METHODS FOR ORDINARY DIFFERENTIAL EQUATIONS 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**FINITE DIFFERENCE METHODS FOR ELLIPTIC EQUATIONS 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**FINITE DIFFERENCE METHOD FOR TIME DEPENDENT PARTIAL**",
+      "hours": null
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "course_code": "CCS334",
+  "textbooks": [
+    {
+      "title": "Michael Minelli, Michelle Chambers, and AmbigaDhiraj, \"Big Data, Big Analytics:\nEmerging Business Intelligence and Analytic Trends for Today's Businesses\", Wiley,",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "2. Eric Sammer, \"Hadoop Operations\", O'Reilley, 2012.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Sadalage, Pramod J. “NoSQL distilled”, 2013",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "course_code": "CCS342",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION TO DEVOPS** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**COMPILE AND BUILD USING MAVEN & GRADLE** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**CONTINUOUS INTEGRATION USING JENKINS** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**CONFIGURATION MANAGEMENT USING ANSIBLE** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**BUILDING DEVOPS PIPELINES USING AZURE** **6**",
+      "hours": null
+    }
+  ]
+}

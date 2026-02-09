@@ -1,0 +1,11 @@
+{
+  "course_code": "CS3352",
+  "objectives": [
+    ":**",
+    "To understand the data science fundamentals and process.",
+    "To learn to describe the data for the data science process.",
+    "To learn to describe the relationship between data.",
+    "To utilize the Python libraries for Data Wrangling.",
+    "To present and interpret data using visualization libraries in Python"
+  ]
+}

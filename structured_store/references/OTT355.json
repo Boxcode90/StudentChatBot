@@ -1,0 +1,40 @@
+{
+  "course_code": "OTT355",
+  "references": [
+    {
+      "title": "Winifred Aldrich., “Metric Pattern Cutting”, Blackwell Science Ltd., Oxford, 1994",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Peggal H., “The Complete Dress Maker”, Marshall Caverdish, London, 1985",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Jai Prakash and Gaur R.K., “Sewing Thread”, NITRA, 1994",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Ruth Glock, Grace I. Kunz, “Apparel Manufacturing”, Dorling Kindersley Publishing Inc., New\nJersey, 1995.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Pradip V.Mehta, “An Introduction to Quality Control for the Apparel Industry”, J.S.N.\nInternationals, 1992.\n**CO’s-PO’s & PSO’s MAPPING**\n\n\n|CO’s|PO’s|Col3|Col4|Col5|Col6|Col7|Col8|Col9|Col10|Col11|Col12|Col13|PSO’s|Col15|Col16|Col17|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|<br>**CO’s**|**1 **|**2 **|**3 **|**4 **|**5 **|**6 **|**7 **|**8 **|**9 **|**10**|**11**|**12**|**1 **|**2 **|**3 **|**4 **|\n|**1 **|1|1|1|-|2|-|1|1|-|2|3|1|2|3|1|3|\n|**2 **|2|2|1|1|1|-|1|1|-|2|2|1|2|2|1|2|\n|**3 **|1|1|1|1|1|1|1|1|-|1|2|1|1|3|1|3|\n|**4 **|2|1|1|1|2|2|2|1|1|2|3|1|2|3|1|3|\n|**5 **|2|2|1|1|1|1|2|1|-|2|2|1|2|2|1|2|\n|**Avg**|1.6|1.2|1|0.8|1.4|0.8|1.4|1|0.2|1.8|2.4|1|1.8|2.6|1|2.6|\n\n\n**1 - low, 2 - medium, 3 - high, ‘-“- no correlation",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

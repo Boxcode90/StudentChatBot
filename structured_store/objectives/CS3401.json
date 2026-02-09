@@ -1,0 +1,11 @@
+{
+  "course_code": "CS3401",
+  "objectives": [
+    ":",
+    "To understand and apply the algorithm analysis techniques on searching and sorting algorithms",
+    "To critically analyze the efficiency of graph algorithms",
+    "To understand different algorithm design techniques",
+    "To solve programming problems using state space tree",
+    "To understand the concepts behind NP Completeness, Approximation algorithms and randomized algorithms."
+  ]
+}

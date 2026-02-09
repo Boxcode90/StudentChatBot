@@ -1,0 +1,30 @@
+{
+  "course_code": "CCS359",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**QUANTUM COMPUTING BASIC CONCEPTS** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**QUANTUM GATES AND CIRCUITS** **5**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**QUANTUM ALGORITHMS** **7**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**QUANTUM INFORMATION THEORY** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**QUANTUM CRYPTOGRAPHY** **6**",
+      "hours": null
+    }
+  ]
+}

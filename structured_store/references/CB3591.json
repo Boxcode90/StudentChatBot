@@ -1,0 +1,40 @@
+{
+  "course_code": "CB3591",
+  "references": [
+    {
+      "title": "Robert C. Seacord, “Secure Coding in C and C++ (SEI Series in Software Engineering)”,\nAddison-Wesley Professional, 2005.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Jon Erickson, “Hacking: The Art of Exploitation”, 2nd Edition, No Starch Press, 2008.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Mike Shema, “Hacking Web Apps: Detecting and Preventing Web Application Security\nProblems”, First edition, Syngress Publishing, 2012",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Bryan Sullivan and Vincent Liu, “Web Application Security, A Beginner's Guide”, Kindle\nEdition, McGraw Hill, 2012",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Lee Allen, “Advanced Penetration Testing for Highly-Secured Environments: The Ultimate\nSecurity Guide (Open Source: Comm",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

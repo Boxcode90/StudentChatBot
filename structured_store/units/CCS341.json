@@ -1,0 +1,30 @@
+{
+  "course_code": "CCS341",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION TO DATA WAREHOUSE** **5**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**ETL AND OLAP TECHNOLOGY** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**META DATA, DATA MART AND PARTITION STRATEGY** **7**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**DIMENSIONAL MODELING AND SCHEMA** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**SYSTEM & PROCESS MANAGERS** **6**",
+      "hours": null
+    }
+  ]
+}

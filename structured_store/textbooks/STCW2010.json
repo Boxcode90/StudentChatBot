@@ -1,0 +1,26 @@
+{
+  "course_code": "STCW2010",
+  "textbooks": [
+    {
+      "title": "D.J.Eyres, “Ship Constructions”, Seventh Edition, Butter Worth Heinemann Publishing,\nUSA, 2015",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Dr.DA Taylor, “Merchant Ship Naval Architecture” I. Mar EST publications, 2006",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "EA Stokoe, E.A, “Naval Architecture for Marine Engineers”, Vol.4, Reeds Publications,2000",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

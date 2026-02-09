@@ -1,0 +1,30 @@
+{
+  "course_code": "CBM333",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**CARDIAC ASSIST DEVICES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**HEMODIALYSERS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**HEARING AIDS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**PROSTHETIC AND ORTHODIC DEVICES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**RECENT TRENDS** **9**",
+      "hours": null
+    }
+  ]
+}

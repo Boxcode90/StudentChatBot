@@ -1,0 +1,11 @@
+{
+  "course_code": "GE3151",
+  "objectives": [
+    ":**",
+    "To understand the basics of algorithmic problem solving.",
+    "To learn to solve problems using Python conditionals and loops.",
+    "To define Python functions and use function calls to solve problems.",
+    "To use Python data structures - lists, tuples, dictionaries to represent complex data.",
+    "To do input/output with files in Python."
+  ]
+}

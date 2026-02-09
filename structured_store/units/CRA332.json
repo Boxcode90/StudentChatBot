@@ -1,0 +1,30 @@
+{
+  "course_code": "CRA332",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION TO DRONE TECHNOLOGY** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**DRONE DESIGN, FABRICATION AND PROGRAMMING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**DRONE FLYING AND OPERATION** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**DRONE COMMERCIAL APPLICATIONS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**FUTURE DRONES AND SAFETY** **9**",
+      "hours": null
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "course_code": "CCS354",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION** **8**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**KEY MANAGEMENT AND AUTHENTICATION** **7**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**ACCESS CONTROL AND SECURITY** **4**",
+      "hours": null
+    }
+  ]
+}

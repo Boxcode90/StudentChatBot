@@ -1,0 +1,30 @@
+{
+  "course_code": "AU3002",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**ADVANCED BATTERIES 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**BATTERY PACK 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "BATTERY MODELLING 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "BATTERY STATE ESTIMATION 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "BMS ARCHITECTURE AND REAL TIME COMPONENTS 9**",
+      "hours": null
+    }
+  ]
+}

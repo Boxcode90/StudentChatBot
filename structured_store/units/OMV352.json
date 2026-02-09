@@ -1,0 +1,30 @@
+{
+  "course_code": "OMV352",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "ELEMENTARY KNOWLEDGE ON MARINE MACHINERY SYSTEMS 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "MARINE PROPULSION MACHINERY SYSTEM 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**MARINE AUXILIARY MACHINERY SYSTEM 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**MARINE BOILER SYSTEM 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**SHIP PROPELLERS AND STEERING MECHANISM 9**",
+      "hours": null
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "course_code": "OBT351",
+  "outcomes": [
+    {
+      "code": "CO1",
+      "description": "To be able to understand the nutritional values of the various types of foods"
+    },
+    {
+      "code": "CO2",
+      "description": "To be able to Analyze the role of food in the metabolic activity of the healthy diet # Padeepz App # Padeepz App"
+    },
+    {
+      "code": "CO3",
+      "description": "To be able to Infer the BMI calculation and stress related diseases."
+    },
+    {
+      "code": "CO4",
+      "description": "To be able to Elaborate the independent decision on the choice of food to prevent life style disorders and diseases"
+    },
+    {
+      "code": "CO5",
+      "description": "To be able to Assess about the food laws governance"
+    },
+    {
+      "code": "CO6",
+      "description": "To be able to Compare junk, modified and super foods"
+    }
+  ]
+}

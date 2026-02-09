@@ -1,0 +1,33 @@
+{
+  "course_code": "OPY351",
+  "textbooks": [
+    {
+      "title": "Springer Handbook of Nanotechnology- Ed. by B. Bhushan, Springer-Verlag 2004",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Nanobiotechnology: Concepts, Applications and Perspectives,. CM.Niemeyer C A. Mirkin,\n(Eds), Wiley, 2004",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Nanotechnology: Health and Environmental Risks, Jo Anne Shatkin, Second Edition, CRC\nPress, 2013",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Sarah E. Morgan, Kathleen O. Havelka, Robert Y. Lochhead “Cosmetic Nanotechnology:\nPolymers and Colloids in Cosmetics”, American Chemical Society, 2006.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

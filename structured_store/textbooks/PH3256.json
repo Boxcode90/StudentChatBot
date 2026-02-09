@@ -1,0 +1,26 @@
+{
+  "course_code": "PH3256",
+  "textbooks": [
+    {
+      "title": "Jasprit Singh, “Semiconductor Devices: Basic Principles”, Wiley (Indian Edition), 2007.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "S.O. Kasap. Principles of Electronic Materials and Devices, McGraw-Hill Education (Indian\nEdition), 2020.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Parag K. Lala, Quantum Computing: A Beginner's Introduction, McGraw-Hill Education (Indian\nEdition), 2020.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

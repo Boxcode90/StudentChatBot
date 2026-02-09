@@ -1,0 +1,30 @@
+{
+  "course_code": "CS3491",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**PROBLEM SOLVING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**PROBABILISTIC REASONING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**SUPERVISED LEARNING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**ENSEMBLE TECHNIQUES AND UNSUPERVISED LEARNING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**NEURAL NETWORKS** **9**",
+      "hours": null
+    }
+  ]
+}

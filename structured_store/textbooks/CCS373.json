@@ -1,0 +1,26 @@
+{
+  "course_code": "CCS373",
+  "textbooks": [
+    {
+      "title": "Chris Roda, Real Time Visual Effects for the Technical Artist, CRC Press, 1 [st] Edition, 2022.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Steve Wright, Digital Compositing for film and video, Routledge, 4 [th] Edition, 2017.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "John Gress, Digital Visual Effects and Compositing **,** New Riders Press, 1 [st] Edition, 2014.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "course_code": "OIE352",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "LINEAR PROGRAMMING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "DUALITY AND NETWORKS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "INTEGER PROGRAMMING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "CLASSICAL OPTIMISATION THEROY:** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "OBJECT SCHEDULOING:** **9**",
+      "hours": null
+    }
+  ]
+}

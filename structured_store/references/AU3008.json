@@ -1,0 +1,33 @@
+{
+  "course_code": "AU3008",
+  "references": [
+    {
+      "title": "James D Halderman, “ Automotive Electrical and Electronics”, Prentice Hall, USA, 2013",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Tom Denton, “Automotive Electrical and Electronics Systems,” Third Edition, 2004, SAE\nInternational.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Patranabis.D, “ Sensors and Transducers”, 2nd Edition, Prentice Hall India Ltd,2003",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "William Ribbens, \"Understanding Automotive Electronics - An Engineering Perspective,\" 7th\nEdition, Elsevier Butterworth - Heinemann Publishers, 2012.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

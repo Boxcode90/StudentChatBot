@@ -1,0 +1,45 @@
+{
+  "course_code": "CCS371",
+  "exercises": [
+    {
+      "number": 1,
+      "title": "Write a Movie Synopsis (Individual/Team Writing)",
+      "description": null
+    },
+    {
+      "number": 2,
+      "title": "Present team stories in class.",
+      "description": null
+    },
+    {
+      "number": 3,
+      "title": "Script/Storyboard Writing(Individual Assignment)",
+      "description": null
+    },
+    {
+      "number": 4,
+      "title": "Pre-Production: Personnel, budgeting, scheduling, location scouting, casting, contracts &",
+      "description": null
+    },
+    {
+      "number": 5,
+      "title": "Production: Single camera production personnel & equipment, Documentary Production",
+      "description": null
+    },
+    {
+      "number": 6,
+      "title": "Writing The Final Proposal: Overview, Media Treatments, Summary, Pitching",
+      "description": null
+    },
+    {
+      "number": 7,
+      "title": "Write Documentary & Animation Treatment",
+      "description": null
+    },
+    {
+      "number": 8,
+      "title": "Post-production: Editing, Sound design, Finishing",
+      "description": null
+    }
+  ]
+}

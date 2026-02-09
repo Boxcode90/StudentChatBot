@@ -1,0 +1,11 @@
+{
+  "course_code": "CCS361",
+  "objectives": [
+    ":",
+    "To understand the basic concepts of Robotic Process Automation.",
+    "To expose to the key RPA design and development strategies and methodologies.",
+    "To learn the fundamental RPA logic and structure.",
+    "To explore the Exception Handling, Debugging and Logging operations in RPA.",
+    "To learn to deploy and Maintain the software bot."
+  ]
+}

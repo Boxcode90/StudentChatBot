@@ -1,0 +1,30 @@
+{
+  "course_code": "CES334",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**SUSTAINABLE ENERGY SOURCES 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**ELECTROCHEMICAL DEVICES 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**FUEL CELLS 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**PHOTOVOLTAICS 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**SUPERCAPACITORS 9**",
+      "hours": null
+    }
+  ]
+}

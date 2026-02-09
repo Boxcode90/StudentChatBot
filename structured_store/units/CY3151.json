@@ -1,0 +1,30 @@
+{
+  "course_code": "CY3151",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**WATER AND ITS TREATMENT 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**NANOCHEMISTRY** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**PHASE RULE AND COMPOSITES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**FUELS AND COMBUSTION 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**ENERGY SOURCES AND STORAGE DEVICES 9**",
+      "hours": null
+    }
+  ]
+}

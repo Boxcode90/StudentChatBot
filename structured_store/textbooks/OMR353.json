@@ -1,0 +1,19 @@
+{
+  "course_code": "OMR353",
+  "textbooks": [
+    {
+      "title": "Bolton W., “Mechatronics”, Pearson Education, 6th Edition, 2015.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Ramesh S Gaonkar, “Microprocessor Architecture, Programming, and Applications with the\n8085”, Penram International Publishing Private Limited, 6th Edition, 2013.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

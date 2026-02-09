@@ -1,0 +1,30 @@
+{
+  "course_code": "CMG336",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**PAYMENT INDUSTRY** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**INSURANCE INDUSTRY** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**FINTECH AROUND THE GLOBE** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**FUTURE OF FINTECH** **9**",
+      "hours": null
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "course_code": "CMG340",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION TO MARKETING MANAGEMENT** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**MARKETING ENVIRONMENT** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**PRODUCT AND PRICING MANAGEMENT** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**PROMOTION AND DISTRIBTUION MANAGEMENT** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**CONTEMPORARY ISSUES IN MARKETING MANAGEMENT** **9**",
+      "hours": null
+    }
+  ]
+}

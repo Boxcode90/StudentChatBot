@@ -1,0 +1,26 @@
+{
+  "course_code": "CS3451",
+  "references": [
+    {
+      "title": "Ramaz Elmasri, A. Gil Carrick, David Levine, “ Operating Systems – A Spiral Approach”,\nTata McGraw Hill Edition, 2010.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "William Stallings, \"Operating Systems: Internals and Design Principles\", 7 [th] Edition,\nPrentice Hall, 2018.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Achyut S.Godbole, Atul Kahate, “Operating Systems”, McGraw Hill Education, 2016.\n\n\n# Padeepz App\n\n\n# Padeepz App\n\n**CO’s-PO’s & PSO’s MAPPING**\n\n|CO’s|PO’s|Col3|Col4|Col5|Col6|Col7|Col8|Col9|Col10|Col11|Col12|Col13|PSO’s|Col15|Col16|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|**CO’s**|**1 **|**2 **|**3 **|**4 **|**5 **|**6 **|**7 **|**8 **|**9 **|**10**|**11**|**12**|**1 **|**2 **|**3 **|\n|**1 **|3|1|2|2|-|-|-|-|3|2|3|1|1|2|2|\n|**2 **|<br>2|<br>2|<br>3|<br>1|<br>1|<br>-|<br>-|<br>-|<br>2|<br>1|<br>1|<br>2|<br>2|<br>1|<br>2|\n|**3 **|<br>1|<br>3|<br>2|<br>2|<br>1|<br>-|<br>-|<br>-|<br>2|<br>2|<br>1|<br>1|<br>1|<br>2|<br>2|\n|**4 **|<br>1|<br>3|<br>3|<br>3|<br>-|<br>-|<br>-|<br>-|<br>1|<br>2|<br>1|<br>2|<br>1|<br>3|<br>2|\n|**5 **|<br>3|<br>1|<br>2|<br>1|<br>1|<br>-|<br>-|<br>-|<br>3|<br>2|<br>3|<br>2|<br>2|<br>2|<br>1|\n|**AVg.**|<br> <br>2|<br>2|<br>2|<br>2|<br>1|<br>-|<br>-|<br>-|<br>2|<br>2|<br>2|<br>2|<br>1|<br>2|<br>**2 **|\n\n\n**1 - low, 2 - medium, 3 - high, ‘-“- no correlation",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

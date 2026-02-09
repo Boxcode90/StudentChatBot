@@ -1,0 +1,30 @@
+{
+  "course_code": "OAS351",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**ORIGIN OF UNIVERSE** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**GALAXIES** **7**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**STARS** **10**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**SOLAR SYSTEM** **10**",
+      "hours": null
+    }
+  ]
+}

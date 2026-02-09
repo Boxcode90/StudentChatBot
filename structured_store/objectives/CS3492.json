@@ -1,0 +1,11 @@
+{
+  "course_code": "CS3492",
+  "objectives": [
+    ":**",
+    "To learn the fundamentals of data models, relational algebra and SQL",
+    "To represent a database system using ER diagrams and to learn normalization techniques",
+    "To understand the fundamental concepts of transaction, concurrency and recovery processing",
+    "To understand the internal storage structures using different file and indexing techniques which will help in physical DB design",
+    "To have an introductory knowledge about the Distributed databases, NOSQL and database security"
+  ]
+}

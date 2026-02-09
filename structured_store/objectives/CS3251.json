@@ -1,0 +1,12 @@
+{
+  "course_code": "CS3251",
+  "objectives": [
+    ":**",
+    "To understand the constructs of C Language.",
+    "To develop C Programs using basic programming constructs",
+    "To develop C programs using arrays and strings",
+    "To develop modular applications in C using functions",
+    "To develop applications in C using pointers and structures",
+    "To do input/output and file handling in C"
+  ]
+}

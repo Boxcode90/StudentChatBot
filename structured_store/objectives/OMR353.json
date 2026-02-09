@@ -1,0 +1,11 @@
+{
+  "course_code": "OMR353",
+  "objectives": [
+    ":**",
+    "To learn the various types of sensors, transducers, sensor output signal types, calibration techniques, formulation of system equation and its characteristics.",
+    "To understand basic working principle, construction, Application and characteristics of displacement, speed and ranging sensors.",
+    "To understand and analyze the working principle, construction, application and characteristics of force, magnetic and heading sensors.",
+    "To learn and analyze the working principle, construction, application and characteristics of optical, pressure, temperature and other sensors.",
+    "To familiarize students with different signal conditioning circuits design and data acquisition system."
+  ]
+}

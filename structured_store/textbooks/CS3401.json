@@ -1,0 +1,19 @@
+{
+  "course_code": "CS3401",
+  "textbooks": [
+    {
+      "title": "Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest and Clifford Stein, \"Introduction to\nAlgorithms\", 3rd Edition, Prentice Hall of India, 2009.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Ellis Horowitz, Sartaj Sahni, Sanguthevar Rajasekaran “Computer Algorithms/C++” Orient\nBlackswan, 2 [nd] Edition, 2019.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

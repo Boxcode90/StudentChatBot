@@ -1,0 +1,19 @@
+{
+  "course_code": "CCS353",
+  "textbooks": [
+    {
+      "title": "Khalid Sayood, Introduction to Data Compression, Morgan Kaufmann Series in Multimedia\nInformation and Systems, 2018, 5th Edition.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Philip K.C.Tse, Multimedia Information Storage and Retrieval: Techniques and\nTechnologies, 2008",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

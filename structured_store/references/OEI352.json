@@ -1,0 +1,75 @@
+{
+  "course_code": "OEI352",
+  "references": [
+    {
+      "title": "Katsuhiko Ogata, “Modern Control Engineering”, Pearson, 2015.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Richard C. Dorf and Bishop, R.H., “Modern Control Systems”, Pearson Education,2009.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "John J.D., Azzo Constantine, H. and HoupisSttuart, N Sheldon, “Linear Control System\nAnalysis and Design with MATLAB”, CRC Taylor& Francis Reprint 2009.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "RamesC.Panda and T. Thyagarajan, “An Introduction to Process Modelling Identification and\nControl of Engineers”, Narosa Publishing House, 2017.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "M. Gopal, “Control System: Principle and design”, McGraw Hill Education, 2012.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "NPTEL Video Lecture Notes on “Control Engineering “by Prof. S. D. Agashe, IIT Bombay.\n\n**List of Open Source Software/ Learning website:**",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "https://nptel.ac.in/courses/112107240",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "https://onlinecourses.nptel.ac.in/noc20_me25/preview",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "[https://onlinecourses.nptel.ac.in/noc20_ee90/preview](https://onlinecourses.nptel.ac.in/noc20_ee90/preview)",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "https://www.classcentral.com/course/swayam-automatic-control-9850\n\n\n**CO’s-PO’s & PSO’s MAPPING**\n\n\n|CO’s|PO’s|Col3|Col4|Col5|Col6|Col7|Col8|Col9|Col10|Col11|Col12|Col13|PSO’s|Col15|Col16|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|<br>**CO’s**|**1 **|**2 **|**3 **|**4 **|**5 **|**6 **|**7 **|**8 **|**9 **|**10**<br>|**11**|**12**|**1 **|**2 **|**3 **|\n|1 L5|3|3|3|3|-|-|-|1|-|1|-|1||||\n|2 L4|3|3|3|2|-|-|-|1|-|1|-|1||||\n|3 L2|2|1|2|1|-|-|-|1|-|1|-|1||||\n|4 L5|3|3|3|3|-|-|-|1|-|1|-|1||||\n|5 L4|3|3|3|2|-|-|-|1|-|1|-|1||||\n|6 L4|3|3|3|2|-|-|-|1|-|1|-|1||||\n|AVg.|2.8|2.6|3|2.1|-|-|-|1|-|1|-|1||||\n\n\n**1-low, 2-medium, 3-high, ‘-“- no correlation**\n**Note: The average value of this course to be used for program articulation matrix.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

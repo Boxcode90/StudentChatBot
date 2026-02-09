@@ -1,0 +1,30 @@
+{
+  "course_code": "CS3691",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**8-BIT EMBEDDED PROCESSOR** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**EMBEDDED C PROGRAMMING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**IOT AND ARDUINO PROGRAMMING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**IOT COMMUNICATION AND OPEN PLATFORMS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**APPLICATIONS DEVELOPMENT** **9**",
+      "hours": null
+    }
+  ]
+}

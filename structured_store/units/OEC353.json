@@ -1,0 +1,30 @@
+{
+  "course_code": "OEC353",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**MOS TRANSISTOR PRINCIPLES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**COMBINATIONAL LOGIC CIRCUITS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**SEQUENTIAL LOGIC CIRCUITS AND CLOCKING STRATEGIES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**INTERCONNECT, MEMORY ARCHITECTURE** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**DESIGN OF ARITHMETIC BUILDING BLOCKS** **9**",
+      "hours": null
+    }
+  ]
+}

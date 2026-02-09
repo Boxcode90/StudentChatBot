@@ -1,0 +1,19 @@
+{
+  "course_code": "CS3301",
+  "textbooks": [
+    {
+      "title": "Mark Allen Weiss, Data Structures and Algorithm Analysis in C, 2nd Edition, Pearson\nEducation, 2005.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Kamthane, Introduction to Data Structures in C, 1st Edition, Pearson Education, 2007",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

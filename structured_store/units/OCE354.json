@@ -1,0 +1,30 @@
+{
+  "course_code": "OCE354",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**OVERVIEW OF IWRM** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**WATER USE SECTORS: IMPACTS AND SOLUTION** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**WATER ECONOMICS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**RECENT TREANDS IN WATER MANAGEMENT** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**IMPLEMENTATION OF IWRM** **9**",
+      "hours": null
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "course_code": "OCH353",
+  "outcomes": [
+    {
+      "code": "CO1",
+      "description": "Students will be able to describe the fundamentals and main characteristics of renewable energy sources and their differences compared to fossil fuels."
+    },
+    {
+      "code": "CO2",
+      "description": "Students will excel as professionals in the various fields of energy engineering"
+    },
+    {
+      "code": "CO3",
+      "description": "Compare different renewable energy technologies and choose the most appropriate based on local conditions."
+    },
+    {
+      "code": "CO4",
+      "description": "Explain the technological basis for harnessing renewable energy sources. # Padeepz App # Padeepz App"
+    },
+    {
+      "code": "CO5",
+      "description": "Identify and critically evaluate current developments and emerging trends within the field of renewable energy technologies and to develop in-depth technical understanding of energy problems at an advanced level."
+    }
+  ]
+}

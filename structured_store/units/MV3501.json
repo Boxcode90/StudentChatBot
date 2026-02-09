@@ -1,0 +1,30 @@
+{
+  "course_code": "MV3501",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**BASICS SHIP PROPULSION SYSTEM AND EQUIPMENTS 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**SHIPS MOVEMENTS AND SHIP STABILIZATION 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**SHIPS SPEED AND ITS PERFORMANCE 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**BASICS OF PROPELLER 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**BASICS OF RUDDER 9**",
+      "hours": null
+    }
+  ]
+}

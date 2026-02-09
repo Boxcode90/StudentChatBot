@@ -1,0 +1,68 @@
+{
+  "course_code": "CCS355",
+  "references": [
+    {
+      "title": "2. Josh Patterson, Adam Gibson, “Deep Learning: A Practitioner’s Approach”, O’Reilly Media,",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "# Padeepz App\n\n\n# Padeepz App",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Charu C. Aggarwal, “Neural Networks and Deep Learning: A Textbook”, Springer\nInternational Publishing, 1st Edition, 2018.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Learn Keras for Deep Neural Networks, Jojo Moolayil, Apress,2018",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Deep Learning Projects Using TensorFlow 2, Vinita Silaparasetty, Apress, 2020",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Deep Learning with Python, FRANÇOIS CHOLLET, MANNING SHELTER ISLAND,2017.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "S Rajasekaran, G A Vijayalakshmi Pai, “Neural Networks, FuzzyLogic and Genetic\nAlgorithm, Synthesis and Applications”, PHI Learning, 2017.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Pro Deep Learning with TensorFlow, Santanu Pattanayak, Apress,2017",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "James A Freeman, David M S Kapura, “Neural Networks Algorithms, Applications, and\nProgramming Techniques”, Addison Wesley, 2003.\n\n\n**CO’s-PO’s & PSO’s MAPPING**\n\n|CO’s|PO’s|Col3|Col4|Col5|Col6|Col7|Col8|Col9|Col10|Col11|Col12|Col13|PSO’s|Col15|Col16|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|**CO’s**|**1 **|**2 **|**3 **|**4 **|**5 **|**6 **|**7 **|**8 **|**9 **|**10**|**11**|**12**|**1 **|**2 **|**3 **|\n|**1 **|3|2|3|2|3|1|-|-|2|1|-|-|2|2|1|\n|**2 **|3|1|2|1|-|-|-|-|-|1|2|2|-|1|-|\n|**3 **|3|3|3|3|3|1|-|-|2|1|-|-|2|2|1|\n|**4 **|3|3|3|3|3|-|-|-|2|-|2|3|2|2|2|\n|**5 **|1|1|3|2|3|-|-|-|2|-|-|-|1|1|-|\n|**AVg.**|<br>2.6|2|2.8|2.2|2.4|0.4|0|0|1.6|0.6|0.8|1|1.4|1.6|0.8|\n\n\n**1 - low, 2 - medium, 3 - high, ‘-' - no correlation**",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

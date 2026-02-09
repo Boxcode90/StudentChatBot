@@ -1,0 +1,30 @@
+{
+  "course_code": "CS3591",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION AND APPLICATION LAYER** **10**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**TRANSPORT LAYER** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**NETWORK LAYER** **7**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**ROUTING** **7**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**DATA LINK AND PHYSICAL LAYERS** **12**",
+      "hours": null
+    }
+  ]
+}

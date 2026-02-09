@@ -1,0 +1,30 @@
+{
+  "course_code": "OSF351",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INHERENT SAFETY CONCEPTS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**PLANT LOCATIONS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**WORKING CONDITIONS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**FIRE SEVERITY AND REPAIR TECHNIQUES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**WORKING AT HEIGHTS** **9**",
+      "hours": null
+    }
+  ]
+}

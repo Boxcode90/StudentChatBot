@@ -1,0 +1,33 @@
+{
+  "course_code": "OME355",
+  "references": [
+    {
+      "title": "https://www.adobe.com/products/xd/learn/get-star ted.html",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "[https://developer.android.com/guide](https://developer.android.com/guide)",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "[https://help.autodesk.com/view/fusion360/ENU/courses/](https://help.autodesk.com/view/fusion360/ENU/courses/)",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "[https://help.prusa3d.com/en/categor y/prusaslicer_204](https://help.prusa3d.com/en/category/prusaslicer_204)",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "course_code": "CCS351",
+  "textbooks": [
+    {
+      "title": "Hans Delfs and Helmut Knebl, Introduction to Cryptography: Principles and Applications,\nSpringer Verlag.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Wenbo Mao, Modern Cryptography, Theory and Practice, Pearson Education (Low Priced\nEdition)",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

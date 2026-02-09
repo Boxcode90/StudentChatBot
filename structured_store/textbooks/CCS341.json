@@ -1,0 +1,19 @@
+{
+  "course_code": "CCS341",
+  "textbooks": [
+    {
+      "title": "Alex Berson and Stephen J. Smith “Data Warehousing, Data Mining & OLAP”, Tata\nMcGraw – Hill Edition, Thirteenth Reprint 2008.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Ralph Kimball, “The Data Warehouse Toolkit: The Complete Guide to Dimensional\nModeling”, Third edition, 2013.\n\n\n# Padeepz App\n\n\n# Padeepz App",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

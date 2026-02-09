@@ -1,0 +1,30 @@
+{
+  "course_code": "CBM370",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION TO WEARABLE SYSTEMS AND SENSORS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**SIGNAL PROCESSING AND ENERGY HARVESTING FOR WEARABLE**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**WIRELESS HEALTH SYSTEMS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**SMART TEXTILE** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**APPLICATIONS OF WEARABLE SYSTEMS** **9**",
+      "hours": null
+    }
+  ]
+}

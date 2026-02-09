@@ -1,0 +1,30 @@
+{
+  "course_code": "CS3452",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**AUTOMATA AND REGULAR EXPRESSIONS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**REGULAR EXPRESSIONS AND LANGUAGES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**CONTEXT FREE GRAMMAR AND PUSH DOWN AUTOMATA** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**NORMAL FORMS AND TURING MACHINES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**UNDECIDABILITY** **9**",
+      "hours": null
+    }
+  ]
+}

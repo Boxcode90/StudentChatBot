@@ -1,0 +1,30 @@
+{
+  "course_code": "OPE353",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**OCCUPATIONAL HEALTH AND HYGIENE** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**WORKPLACE SAFETY AND SAFETY SYSTEMS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**HAZARDS AND RISK MANAGEMENT** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**ENVIRONMENTAL HEALTH AND SAFETY MANAGEMENT** **9**",
+      "hours": null
+    }
+  ]
+}

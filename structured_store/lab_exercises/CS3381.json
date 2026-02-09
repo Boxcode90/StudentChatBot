@@ -1,0 +1,60 @@
+{
+  "course_code": "CS3381",
+  "exercises": [
+    {
+      "number": 1,
+      "title": "Solve problems by using sequential search, binary search, and quadratic sorting algorithms",
+      "description": null
+    },
+    {
+      "number": 2,
+      "title": "Develop stack and queue data structures using classes and objects.",
+      "description": null
+    },
+    {
+      "number": 3,
+      "title": "Develop a java application with an Employee class with Emp_name, Emp_id, Address,",
+      "description": null
+    },
+    {
+      "number": 4,
+      "title": "Write a Java Program to create an abstract class named Shape that contains two integers",
+      "description": null
+    },
+    {
+      "number": 5,
+      "title": "Solve the above problem using an interface.",
+      "description": null
+    },
+    {
+      "number": 6,
+      "title": "Implement exception handling and creation of user defined exceptions.",
+      "description": null
+    },
+    {
+      "number": 7,
+      "title": "Write a java program that implements a multi-threaded application that has three",
+      "description": null
+    },
+    {
+      "number": 8,
+      "title": "Write a program to perform file operations.",
+      "description": null
+    },
+    {
+      "number": 9,
+      "title": "Develop applications to demonstrate the features of generics classes.",
+      "description": null
+    },
+    {
+      "number": 10,
+      "title": "Develop applications using JavaFX controls, layouts and menus.",
+      "description": null
+    },
+    {
+      "number": 11,
+      "title": "Develop a mini project for any application using Java concepts.",
+      "description": null
+    }
+  ]
+}

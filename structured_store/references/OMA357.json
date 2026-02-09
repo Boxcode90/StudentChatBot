@@ -1,0 +1,33 @@
+{
+  "course_code": "OMA357",
+  "references": [
+    {
+      "title": "Medhi J, ”Stochastic models of Queueing Theory”, Academic Press, Elsevier, Amsterdam, 2003.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Taha, H.A., \"Operations Research\", 9 [th] Edition, Pearson India Education Services, Delhi, 2016.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Trivedi, K.S., \"Probability and Statistics with Reliability, Queueing and Computer Science\nApplications\", 2 [nd] Edition, John Wiley and Sons, 2002.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Govil A.K., “Reliability Engineering”, Tata-McGraw Hill Publishing Company Ltd., New\nDelhi,1983.\n**CO’s-PO’s & PSO’s MAPPING**\n\n\n|Col1|PO<br>01|PO<br>02|PO<br>03|PO<br>04|PO<br>05|PO<br>06|PO<br>07|PO<br>08|PO<br>09|PO<br>10|PO<br>11|PO<br>12|PS<br>O1|PS<br>O2|PS<br>O3|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|**CO1**|<br>3|<br>3|<br>0|<br>0|<br>0|<br>0|<br>0|<br>0|<br>2|<br>0|<br>0|<br>2|<br>-|<br>-|<br>-|\n|**CO2**|3|3|2|0|0|0|0|0|2|0|0|2|-|-|-|\n|**CO3**|3|3|0|2|0|0|0|0|2|0|0|2|-|-|-|\n|<br>**CO4**|3|3|2|0|0|0|0|0|2|0|0|2|-|-|-|\n|**CO5**|3|3|3|2|0|0|0|0|2|0|0|2|-|-|-|\n|**Avg**|3|3|1.4|0.8|0|0|0|0|2|0|0|2|-|-|-|\n\n\n**1 - low, 2 - medium, 3 - high, ‘-“- no correlation**\n\n\n# Padeepz App\n\n\n# Padeepz App",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "course_code": "CCS363",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**FUNDAMENTALS OF SOCIAL NETWORKING** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**SECURITY ISSUES IN SOCIAL NETWORKS** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**EXTRACTION AND MINING IN SOCIAL NETWORKING DATA** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**PREDICTING HUMAN BEHAVIOR AND PRIVACY ISSUES** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**ACCESS CONTROL, PRIVACY AND IDENTITY MANAGEMENT** **6**",
+      "hours": null
+    }
+  ]
+}

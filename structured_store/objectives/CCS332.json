@@ -1,0 +1,10 @@
+{
+  "course_code": "CCS332",
+  "objectives": [
+    ":**",
+    "To learn development of native applications with basic GUI Components",
+    "To develop cross-platform applications with event handling",
+    "To develop applications with location and data storage capabilities",
+    "To develop web applications with database access"
+  ]
+}

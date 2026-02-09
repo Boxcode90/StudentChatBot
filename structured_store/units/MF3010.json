@@ -1,0 +1,30 @@
+{
+  "course_code": "MF3010",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION TO MICROSYSTEMS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**FABRICATION PROCESSES FOR MICRO-SYSTEMS:** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**INTRODUCTION TO PRECISION ENGINEERING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**PRECISION MACHINING PROCESSES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**METROLOGY FOR MICRO SYSTEMS** **9**",
+      "hours": null
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "course_code": "CES335",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**PRINCIPLES OF GREEN CHEMISTRY** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**POLLUTION TYPES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**GREEN REAGENTS AND GREEN SYNTHESIS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**DESIGNING GREEN PROCESSES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**GREEN NANOTECHNOLOGY** **9**",
+      "hours": null
+    }
+  ]
+}

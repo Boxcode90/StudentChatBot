@@ -1,0 +1,19 @@
+{
+  "course_code": "CS3691",
+  "textbooks": [
+    {
+      "title": "Muhammed Ali Mazidi, Janice Gillispie Mazidi, Rolin D. McKinlay, “The 8051 Microcontroller\nand Embedded Systems”, Pearson Education, Second Edition, 2014",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Robert Barton, Patrick Grossetete, David Hanes, Jerome Henry, Gonzalo Salgueiro, “IoT\nFundamentals: Networking Technologies, Protocols, and Use Cases for the Internet of\nThings”, CISCO Press, 2017.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

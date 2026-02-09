@@ -1,0 +1,30 @@
+{
+  "course_code": "GE3451",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**ENVIRONMENT AND BIODIVERSITY** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**ENVIRONMENTAL POLLUTION** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**RENEWABLE SOURCES OF ENERGY** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**SUSTAINABILITY AND MANAGEMENT** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**SUSTAINABILITY PRACTICES** **6**",
+      "hours": null
+    }
+  ]
+}

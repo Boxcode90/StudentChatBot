@@ -1,0 +1,30 @@
+{
+  "course_code": "CCW332",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION TO ONLINE MARKET** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**SEARCH ENGINE OPTIMISATION** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**E- MAIL MARKETING** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**SOCIAL MEDIA MARKETING** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**DIGITAL TRANSFORMATION** **6**",
+      "hours": null
+    }
+  ]
+}

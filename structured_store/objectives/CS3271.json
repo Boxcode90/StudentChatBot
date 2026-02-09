@@ -1,0 +1,22 @@
+{
+  "course_code": "CS3271",
+  "objectives": [
+    ":**",
+    "To familiarise with C programming constructs.",
+    "To develop programs in C using basic constructs.",
+    "To develop programs in C using arrays.",
+    "To develop applications in C using strings, pointers, functions.",
+    "To develop applications in C using structures.",
+    "To develop applications in C using file processing. **LIST OF EXPERIMENTS:** **Note:** **The lab instructor is expected to design problems based on the topics listed. The** **Examination shall not be restricted to the sample experiments designed.**",
+    "I/O statements, operators, expressions",
+    "decision-making constructs: if-else, goto, switch-case, break-continue",
+    "Loops: for, while, do-while",
+    "Arrays: 1D and 2D, Multi-dimensional arrays, traversal",
+    "Strings: operations",
+    "Functions: call, return, passing parameters by (value, reference), passing arrays to function.",
+    "Recursion # Padeepz App # Padeepz App",
+    "Pointers: Pointers to functions, Arrays,Strings, Pointers to Pointers, Array of Pointers",
+    "Structures: Nested Structures, Pointers to Structures, Arrays of Structures and Unions.",
+    "0. Files: reading and writing, File pointers, file operations, random access, processor directives. **TOTAL: 60 PERIODS**"
+  ]
+}

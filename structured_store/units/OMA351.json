@@ -1,0 +1,30 @@
+{
+  "course_code": "OMA351",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION TO GRAPHS 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "TREES AND CONNECTIVITY** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**TRAVERSABILITY 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**PLANARITY AND COLOURING 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**OPTIMIZATION GRAPH ALGORITHMS** **9**",
+      "hours": null
+    }
+  ]
+}

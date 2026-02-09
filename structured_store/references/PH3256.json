@@ -1,0 +1,47 @@
+{
+  "course_code": "PH3256",
+  "references": [
+    {
+      "title": "Charles Kittel, Introduction to Solid State Physics, Wiley India Edition, 2019.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Y.B.Band and Y.Avishai, Quantum Mechanics with Applications to Nanotechnology and",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Information Science, Academic Press, 2013.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "V.V.Mitin, V.A. Kochelap and M.A.Stroscio, Introduction to Nanoelectronics, Cambridge\nUniv.Press, 2008.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "G.W. Hanson, Fundamentals of Nanoelectronics, Pearson Education (Indian Edition) 2009.\n\n\n# Padeepz App\n\n\n# Padeepz App",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "B.Rogers, J.Adams and S.Pennathur, Nanotechnology: Understanding Small Systems, CRC\nPress, 2014.\n\n**CO’s-PO’s & PSO’s MAPPING**\n\n|CO’s|PO’s|Col3|Col4|Col5|Col6|Col7|Col8|Col9|Col10|Col11|Col12|Col13|PSO’s|Col15|Col16|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|**CO’s**|**1 **|**2 **|**3 **|**4 **|**5 **|**6 **|**7 **|**8 **|**9 **|**10**|**11**|**12**|**1 **|**2 **|**3 **|\n|**1 **|3|1|-|-|-|-|-|-|-|-|-|-|-|-|-|\n|**2 **|3|1|2|-|-|-|-|-|-|-|-|-|-|-|-|\n|**3 **|3|-|-|1|2|1|1|-|-|-|-|-|-|-|-|\n|**4 **|3|-|2|1|3|-|1|-|-|-|-|-|-|-|-|\n|**5 **|3|2|2|2|2|1|2|-|-|-|-|2|-|-|-|\n|**AVG**|3|1.3|2|1.3|2.3|1|1.3|-|-|-|-|2|-|-|-|\n\n\n**1-Low,2-Medium,3-High,”-“-no correlation**\n**Note: the average value of this course to be used for program articulation matrix.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

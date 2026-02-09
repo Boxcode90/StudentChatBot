@@ -1,0 +1,30 @@
+{
+  "course_code": "OTT355",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**PATTERN MAKING, MARKER PLANNING, CUTTING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**TYPES OF SEAMS, STITCHES AND FUNCTIONS OF NEEDLES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**COMPONENTS AND TRIMS USED IN GARMENT** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**GARMENT INSPECTION AND DIMENSIONAL CHANGES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**GARMENT PRESSING, PACKING AND CARE LABELING** **9**",
+      "hours": null
+    }
+  ]
+}

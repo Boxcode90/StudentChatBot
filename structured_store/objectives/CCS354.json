@@ -1,0 +1,11 @@
+{
+  "course_code": "CCS354",
+  "objectives": [
+    ":",
+    "To learn the fundamentals of cryptography.",
+    "To learn the key management techniques and authentication approaches.",
+    "To explore the network and transport layer security techniques.",
+    "To understand the application layer security standards.",
+    "To learn the real time security practices."
+  ]
+}

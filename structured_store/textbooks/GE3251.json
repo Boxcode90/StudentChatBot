@@ -1,0 +1,26 @@
+{
+  "course_code": "GE3251",
+  "textbooks": [
+    {
+      "title": "Bhatt N.D. and Panchal V.M., “Engineering Drawing”, Charotar Publishing House, 53rd\nEdition, 2019.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Natarajan K.V., “A Text Book of Engineering Graphics”, Dhanalakshmi Publishers, Chennai,",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "3. Parthasarathy, N. S. and Vela Murali, “Engineering Drawing”, Oxford University Press, 2015",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

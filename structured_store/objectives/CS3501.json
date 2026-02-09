@@ -1,0 +1,12 @@
+{
+  "course_code": "CS3501",
+  "objectives": [
+    ":**",
+    "To learn the various phases of compiler.",
+    "To learn the various parsing techniques.",
+    "To understand intermediate code generation and run-time environment.",
+    "To learn to implement the front-end of the compiler.",
+    "To learn to implement code generator.",
+    "To learn to implement code optimization."
+  ]
+}

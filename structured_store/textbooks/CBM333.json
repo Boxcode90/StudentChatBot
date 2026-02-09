@@ -1,0 +1,26 @@
+{
+  "course_code": "CBM333",
+  "textbooks": [
+    {
+      "title": "Joseph D. Bronzino, The Biomedical Engineering Handbook, Third Edition: Three Volume Set,\nCRC Press,2006",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Marion. A. Hersh, Michael A. Johnson,Assistive Technology for visually impaired and\nblind,Springer Science & Business Media, 1st edition, 12-May-2010",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Yadin David, Wolf W. von Maltzahn, Michael R. Neuman, Joseph.D, Bronzino, Clinical\nEngineering, CRC Press, 1st edition,2010.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

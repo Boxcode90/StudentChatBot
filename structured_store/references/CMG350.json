@@ -1,0 +1,82 @@
+{
+  "course_code": "CMG350",
+  "references": [
+    {
+      "title": "Jaiwei Ham and Micheline Kamber, Data Mining concepts and techniques, Kauffmann Publishers",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Efraim Turban, Ramesh Sharda, Jay E. Aronson and David King, Business Intelligence, Prentice\nHall, 2008.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "W.H.Inmon, Building the Data Warehouse, fourth edition Wiley India pvt. Ltd. 2005.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Ralph Kimball and Richard Merz, The data warehouse toolkit, John Wiley, 3rd edition,2013.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Michel Berry and Gordon Linoff, Mastering Data mining, John Wiley and Sons Inc, 2nd Edition,",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Michel Berry and Gordon Linoff, Data mining techniques for Marketing, Sales and Customer\nsupport, John Wiley, 2011",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "G. K. Gupta, Ïntroduction to Data mining with Case Studies, Prentice hall of India, 2011",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Giudici, Applied Data mining – Statistical Methods for Business and Industry, John Wiley. 2009",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Elizabeth Vitt, Michael Luckevich Stacia Misner, Business Intelligence, Microsoft, 2011",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Michalewicz Z., Schmidt M. Michalewicz M and Chiriac C, Adaptive Business Intelligence,\nSpringer – Verlag, 2007",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "GalitShmueli, Nitin R. Patel and Peter C. Bruce, Data Mining for Business Intelligence –\nConcepts, Techniques and Applications Wiley, India, 2010.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

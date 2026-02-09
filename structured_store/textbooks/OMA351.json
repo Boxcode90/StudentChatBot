@@ -1,0 +1,19 @@
+{
+  "course_code": "OMA351",
+  "textbooks": [
+    {
+      "title": "Gary Chatrand and Ping Zhang, “Introduction to Graph Theory”, Tata McGraw – Hill\ncompanies Inc., New York, 2006.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Ralph P. Grimaldi, “Discrete and Combinatorial Mathematics, An applied introduction\" Fifth\nedition, Pearson Education, Inc, Singapore, 2004.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

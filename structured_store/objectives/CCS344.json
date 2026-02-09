@@ -1,0 +1,12 @@
+{
+  "course_code": "CCS344",
+  "objectives": [
+    ":",
+    "To understand the basics of computer based vulnerabilities.",
+    "To explore different foot printing, reconnaissance and scanning methods.",
+    "To expose the enumeration and vulnerability analysis methods.",
+    "To understand hacking options available in Web and wireless applications.",
+    "To explore the options for network protection.",
+    "To practice tools to perform ethical hacking to expose the vulnerabilities."
+  ]
+}

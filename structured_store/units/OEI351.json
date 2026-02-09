@@ -1,0 +1,30 @@
+{
+  "course_code": "OEI351",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**COMMON UNIT OPERATIONS IN PROCESS INDUSTRIES -I** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**COMMON UNIT OPERATIONS IN PROCESS INDUSTRIES -II** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**PROCESS** **MEASUREMENT** **AND** **CONTROL** **IN** **PETROCHEMICAL**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**PROCESS MEASUREMENT AND CONTROL IN THERMAL POWER PLANT**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**PROCESS MEASUREMENT AND CONTROL IN PAPER & PULP INDUSTRY**",
+      "hours": null
+    }
+  ]
+}

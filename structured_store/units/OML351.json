@@ -1,0 +1,30 @@
+{
+  "course_code": "OML351",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION TO NDT & VISUAL TESTING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**LIQUID PENETRANT & MAGNETIC PARTICLE TESTING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**EDDY CURRENT TESTING & THERMOGRAPHY** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**ULTRASONIC TESTING & AET** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**RADIOGRAPHY TESTING** **9**",
+      "hours": null
+    }
+  ]
+}

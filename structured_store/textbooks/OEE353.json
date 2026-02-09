@@ -1,0 +1,26 @@
+{
+  "course_code": "OEE353",
+  "textbooks": [
+    {
+      "title": "[Farid Golnarghi](https://www.amazon.in/s/ref=dp_byline_sr_book_1?ie=UTF8&field-author=Farid+Golnarghi&search-alias=stripbooks) **,** [Benjamin C. Kuo, Automatic Control Systems Paper back McGraw Hill](https://www.amazon.in/Benjamin-C-Kuo/e/B001H6WEHI/ref=dp_byline_cont_book_2)\nEducation, 2018.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Katsuhiko Ogata, ‘Modern Control Engineering’, Pearson, 5 [th] Edition2015.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "J. Nagrath and M. Gopal, Control Systems Engineering (Multi Colour Edition), New Age\nInternational, 2018.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

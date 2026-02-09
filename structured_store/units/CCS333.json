@@ -1,0 +1,30 @@
+{
+  "course_code": "CCS333",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION** **7**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "VR MODELING** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**VR PROGRAMMING** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**APPLICATIONS** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**AUGMENTED REALITY** **5**",
+      "hours": null
+    }
+  ]
+}

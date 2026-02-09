@@ -1,0 +1,25 @@
+{
+  "course_code": "ISO22000",
+  "units": [
+    {
+      "unit_number": "II",
+      "unit_title": "**8**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**9**",
+      "hours": null
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "course_code": "GE3755",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "INTRODUCTION 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "CREATING THE CULTURE OF LEARNING AND KNOWLEDGE SHARING 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "KNOWLEDGE MANAGEMENT-THE TOOLS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "KNOWLEDGE MANAGEMENT APPLICATION 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "FUTURE TRENDS AND CASE** **STUDIES** **9**",
+      "hours": null
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "course_code": "CB3591",
+  "textbooks": [
+    {
+      "title": "Julia H. Allen, “Software Security Engineering”, Pearson Education, 2008",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Evan Wheeler, “Security Risk Management: Building an Information Security Risk Management\nProgram from the Ground Up”, First edition, Syngress Publishing, 2011",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Chris Wysopal, Lucas Nelson, Dino Dai Zovi, and Elfriede Dustin, “The Art of Software Security\nTesting: Identifying Software Security Flaws (Symantec Press)”, Addison-Wesley Professional,",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

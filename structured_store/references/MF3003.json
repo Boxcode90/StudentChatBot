@@ -1,0 +1,33 @@
+{
+  "course_code": "MF3003",
+  "references": [
+    {
+      "title": "Kevin Otto and Kristin Wood, Product Design: Techniques in Reverse Engineering and New\nProduct Development, Prentice Hall, 2001",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Kathryn, A. Ingle, “Reverse Engineering”, McGraw-Hill, 1994.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Linda Wills, “Reverse Engineering”, Kluver Academic Publishers, 1996",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Vinesh Raj and Kiran Fernandes, “Reverse Engineering: An Industrial Perspective”, SpringerVerlag London Limited 2008.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

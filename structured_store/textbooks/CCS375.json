@@ -1,0 +1,26 @@
+{
+  "course_code": "CCS375",
+  "textbooks": [
+    {
+      "title": "Deitel and Deitel and Nieto, Internet and World Wide Web - How to Program, Prentice Hall, 5th\nEdition, 2011.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Jeffrey C and Jackson, Web Technologies A Computer Science Perspective, Pearson\nEducation, 2011.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Angular 6 for Enterprise-Ready Web Applications, Doguhan Uluca, 1st edition, Packt\nPublishing",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

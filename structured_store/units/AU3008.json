@@ -1,0 +1,30 @@
+{
+  "course_code": "AU3008",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION TO MEASUREMENTS AND SENSORS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**VARIABLE RESISTANCE AND INDUTANCE SENSORS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**VARIABLE AND OTHER SPECIAL SENSORS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**AUTOMOTIVE ACTUATORS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**AUTOMATIC TEMPERATURE CONTROL ACTUATORS** **9**",
+      "hours": null
+    }
+  ]
+}

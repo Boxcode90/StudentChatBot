@@ -1,0 +1,19 @@
+{
+  "course_code": "OME352",
+  "textbooks": [
+    {
+      "title": "Ian Gibson, David Rosen, Brent Stucker, Mahyar Khorasani “Additive manufacturing\ntechnologies”. 3 [rd] edition Springer Cham, Switzerland. (2021). ISBN: 978-3-030-56126-0",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Andreas Gebhardt and Jan-Steffen Hötter “Additive Manufacturing: 3D Printing for Prototyping\nand Manufacturing”, Hanser publications,",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

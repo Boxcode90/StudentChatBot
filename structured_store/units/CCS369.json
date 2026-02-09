@@ -1,0 +1,30 @@
+{
+  "course_code": "CCS369",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**NATURAL LANGUAGE BASICS** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**TEXT CLASSIFICATION 6**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**QUESTION ANSWERING AND DIALOGUE SYSTEMS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**TEXT-TO-SPEECH SYNTHESIS** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**AUTOMATIC SPEECH RECOGNITION** **6**",
+      "hours": null
+    }
+  ]
+}

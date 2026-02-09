@@ -1,0 +1,11 @@
+{
+  "course_code": "CCS341",
+  "objectives": [
+    ":**",
+    "To know the details of data warehouse Architecture",
+    "To understand the OLAP Technology",
+    "To understand the partitioning strategy",
+    "To differentiate various schema",
+    "To understand the roles of process manager & system manager"
+  ]
+}

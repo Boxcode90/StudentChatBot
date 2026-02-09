@@ -1,0 +1,30 @@
+{
+  "course_code": "MX3081",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**CONCEPTS**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**FEMINIST THEORY**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**WOMEN’S MOVEMENTS: GLOBAL, NATIONAL AND LOCAL**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**GENDER AND LANGUAGE**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**GENDER AND REPRESENTATION**",
+      "hours": null
+    }
+  ]
+}

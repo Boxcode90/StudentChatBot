@@ -1,0 +1,26 @@
+{
+  "course_code": "MV3501",
+  "textbooks": [
+    {
+      "title": "GP. Ghose, “Basic Ship propulsion”,2015",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "E.A. Stokoe “Reeds Ship construction for marine engineers”, Vol. 5,2010",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "E.A. Stokoe, “Reeds Naval architecture for the marine engineers”,4 [th] Edition,2009",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

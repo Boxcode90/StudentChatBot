@@ -1,0 +1,33 @@
+{
+  "course_code": "OML351",
+  "references": [
+    {
+      "title": "ASM Metals Handbook, V-17, \"Nondestructive Evaluation and Quality Control\", American\nSociety of Metals, USA, 2001.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Barry Hull and Vernon John,\"Nondestructive Testing\", Macmillan, 1989.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Chuck Hellier, “Handbook of Nondestructive Evaluation”, Mc Graw Hill, 2012.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Louis Cartz, \"Nondestructive Testing\", ASM International, USA, 1995.\n**CO’s-PO’s & PSO’s MAPPING**\n\n\n|Col1|PO1|PO2|PO3|PO4|PO5|PO6|PO7|PO8|PO9|PO10|PO11|PO12|PSO<br>1|PSO<br>2|PSO<br>3|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|C01|2|2|2|3|||2|2||||2|1|2||\n|C02|3|1|2|2|||2|2||||2|2|2|1|\n|C03|3|2|1|2|||2|2||||2|2|2||\n|CO4|3|1|2|2|||2|2||||2|2|2|2|\n|CO5|3|2|2|2|||2|2||||2|2|2|1|\n|Avg|2.8|1.6|1.8|2.2|||2|2||||2|1.8|2|1.3|\n\n\n**1 - low, 2 - medium, 3 - high, ‘-“- no correlation**",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

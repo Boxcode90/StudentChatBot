@@ -1,0 +1,19 @@
+{
+  "course_code": "CCS366",
+  "textbooks": [
+    {
+      "title": "Yogesh Singh, “Software Testing”, Cambridge University Press, 2012",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Unmesh Gundecha, Satya Avasarala, \"Selenium WebDriver 3 Practical Guide\" - Second\nEdition 2018",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

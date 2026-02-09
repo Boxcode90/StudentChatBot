@@ -1,0 +1,30 @@
+{
+  "course_code": "CS3351",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**COMBINATIONAL LOGIC** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**SYNCHRONOUS SEQUENTIAL LOGIC** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**COMPUTER FUNDAMENTALS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**PROCESSOR** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**MEMORY AND I/O** **9**",
+      "hours": null
+    }
+  ]
+}

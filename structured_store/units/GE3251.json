@@ -1,0 +1,30 @@
+{
+  "course_code": "GE3251",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "PLANE CURVES 6+12**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "PROJECTION OF POINTS, LINES AND PLANE SURFACE 6+12**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "PROJECTION OF SOLIDS AND FREEHAND SKETCHING 6+12**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "PROJECTION OF SECTIONED SOLIDS AND DEVELOPMENT OF**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "ISOMETRIC AND PERSPECTIVE PROJECTIONS 6+12**",
+      "hours": null
+    }
+  ]
+}

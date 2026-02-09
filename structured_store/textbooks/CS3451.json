@@ -1,0 +1,19 @@
+{
+  "course_code": "CS3451",
+  "textbooks": [
+    {
+      "title": "Abraham Silberschatz, Peter Baer Galvin and Greg Gagne, “Operating System Concepts”‖,\n10 [th] Edition, John Wiley and Sons Inc., 2018.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Andrew S Tanenbaum, \"Modern Operating Systems\", Pearson, 5 [th] Edition, 2022 New Delhi.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

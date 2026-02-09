@@ -1,0 +1,60 @@
+{
+  "course_code": "CCS370",
+  "exercises": [
+    {
+      "number": 1,
+      "title": "Designing a Responsive layout for an societal application",
+      "description": null
+    },
+    {
+      "number": 2,
+      "title": "Exploring various UI Interaction Patterns",
+      "description": null
+    },
+    {
+      "number": 3,
+      "title": "Developing an interface with proper UI Style Guides",
+      "description": null
+    },
+    {
+      "number": 4,
+      "title": "Developing Wireflow diagram for application using open source software",
+      "description": null
+    },
+    {
+      "number": 5,
+      "title": "Exploring various open source collaborative interface Platform",
+      "description": null
+    },
+    {
+      "number": 6,
+      "title": "Hands on Design Thinking Process for a new product",
+      "description": null
+    },
+    {
+      "number": 7,
+      "title": "Brainstorming feature for proposed product",
+      "description": null
+    },
+    {
+      "number": 8,
+      "title": "Defining the Look and Feel of the new Project",
+      "description": null
+    },
+    {
+      "number": 9,
+      "title": "Create a Sample Pattern Library for that product (Mood board, Fonts, Colors based on",
+      "description": null
+    },
+    {
+      "number": 10,
+      "title": "Identify a customer problem to solve",
+      "description": null
+    },
+    {
+      "number": 11,
+      "title": "Conduct end-to-end user research - User research, creating personas, Ideation",
+      "description": null
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "course_code": "MX3084",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**HAZRADS, VULNERABILITY AND DISASTER RISKS 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**DISASTER RISK REDUCTION (DRR)** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**DISASTER MANAGEMENT 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**TOOLS AND TECHNOLOGY FOR DISASTER MANAGEMENT 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**DISASTER MANAGEMENT: CASE STUDIES 9**",
+      "hours": null
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "course_code": "CCS370",
+  "references": [
+    {
+      "title": "Jenifer Tidwell, Charles Brewer, Aynne Valencia, “Designing Interface” 3 rd Edition, O’Reilly",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Steve Schoger, Adam Wathan “Refactoring UI”, 2018",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Steve Krug, “Don't Make Me Think, Revisited: A Commonsense Approach to Web &\nMobile”, Third Edition, 2015",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "https://www.nngroup.com/articles/\n**5.** [https://www.interaction-design.org/literature.](https://www.interaction-design.org/literature)\n\n\n**CO’s-PO’s & PSO’s MAPPING**\n\n|CO’s|PO’s|Col3|Col4|Col5|Col6|Col7|Col8|Col9|Col10|Col11|Col12|Col13|PSO’s|Col15|Col16|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|**CO’s**|**1 **|**2 **|**3 **|**4 **|**5 **|**6 **|**7 **|**8 **|**9 **|**10**|**11**|**12**|**1 **|**2 **|**3 **|\n|**1 **|3|1|1|3|1|-|-|-|3|3|2|1|3|3|1|\n|**2 **|<br>2|<br>3|<br>1|<br>3|<br>2|<br>-|<br>-|<br>-|<br>1|<br>2|<br>2|<br>2|<br>1|<br>2|<br>2|\n|**3 **|<br>1|<br>3|<br>3|<br>2|<br>2|<br>-|<br>-|<br>-|<br>2|<br>3|<br>1|<br>2|<br>1|<br>3|<br>3|\n|**4 **|<br>1|<br>2|<br>3|<br>3|<br>1|<br>-|<br>-|<br>-|<br>3|<br>2|<br>1|<br>3|<br>3|<br>3|<br>3|\n|**5 **|<br>1|<br>2|<br>3|<br>2|<br>1|<br>-|<br>-|<br>-|<br>2|<br>1|<br>1|<br>1|<br>3|<br>2|<br>2|\n|**AVg.**|<br> <br>1.6|<br>2.2|<br> <br>2.2|<br>2.6|<br> 1.4|<br>-|<br>-|<br>-|<br>2.2|<br>2.2|<br>1.4|<br>1.8|<br>2.2|<br>2.6|<br>2.2|\n\n\n**1 - low, 2 - medium, 3 - high, ‘-' - no correlation",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "course_code": "OEN351",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**SOURCES OF WATER** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**CONVEYANCE FROM THE SOURCE** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**WATER TREATMENT** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "ADVANCED WATER TREATMENT** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**WATER DISTRIBUTION AND SUPPLY** **9**",
+      "hours": null
+    }
+  ]
+}

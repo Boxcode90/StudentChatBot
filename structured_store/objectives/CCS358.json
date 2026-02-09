@@ -1,0 +1,11 @@
+{
+  "course_code": "CCS358",
+  "objectives": [
+    ":**",
+    "To understand and describe syntax and semantics of programming languages",
+    "To understand data, data types, and basic statements",
+    "To understand call-return architecture and ways of implementing them",
+    "To understand object-orientation, concurrency, and event handling in programming languages",
+    "To develop programs in non-procedural programming paradigms"
+  ]
+}

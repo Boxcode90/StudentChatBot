@@ -1,0 +1,30 @@
+{
+  "course_code": "CS3391",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION TO OOP AND JAVA** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**INHERITANCE, PACKAGES AND INTERFACES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**EXCEPTION HANDLING AND MULTITHREADING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**I/O, GENERICS, STRING HANDLING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**JAVAFX EVENT HANDLING, CONTROLS AND COMPONENTS** **9**",
+      "hours": null
+    }
+  ]
+}

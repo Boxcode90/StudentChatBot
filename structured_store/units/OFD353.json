@@ -1,0 +1,30 @@
+{
+  "course_code": "OFD353",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**PROCESSING OF FOOD AND ITS IMPORTANCE 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**METHODS OF FOOD HANDLING AND STORAGE** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**LARGE-SCALE FOOD PROCESSING** **12**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**FOOD WASTES IN VARIOUS PROCESSES** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**FOOD HYGIENE** **9**",
+      "hours": null
+    }
+  ]
+}

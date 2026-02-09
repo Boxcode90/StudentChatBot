@@ -1,0 +1,19 @@
+{
+  "course_code": "CCS356",
+  "textbooks": [
+    {
+      "title": "Bernd Bruegge and Allen H. Dutoit, “Object-Oriented Software Engineering: Using UML,\nPatterns and Java”, Third Edition, Pearson Education, 2009.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Roger S. Pressman, Object-Oriented Software Engineering: An Agile Unified Methodology,\nFirst Edition, Mc Graw-Hill International Edition, 2014.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

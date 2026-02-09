@@ -1,0 +1,30 @@
+{
+  "course_code": "CMG332",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**THE INVESTMENT ENVIRONMENT** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**FIXED INCOME SECURITIES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**APPROACHES TOEQUITYANALYSIS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**PORTFOLIO ANALYSIS AND FINANCIAL DERIVATIVES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**INVESTOR PROTECTION** Role of SEBI and stock exchanges in investor protection;",
+      "hours": null
+    }
+  ]
+}

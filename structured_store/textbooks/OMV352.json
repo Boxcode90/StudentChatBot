@@ -1,0 +1,26 @@
+{
+  "course_code": "OMV352",
+  "textbooks": [
+    {
+      "title": "Taylor, “Introduction to Marine engineering”, Revised Second Edition, Butterworth\nHeinemann, London, 2011",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "J.K.Dhar, “Basic Marine Engineering”, Tenth Edition, G-Maritime Publications, Mumbai, 2011",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "K.Ramaraj, “ Text book on Marine Engineering”, Eswar Press, Chennai, 2018",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

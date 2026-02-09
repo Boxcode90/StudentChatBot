@@ -1,0 +1,30 @@
+{
+  "course_code": "ORA351",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**FUNDAMENTALS OF ROBOT** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**ROBOT KINEMATICS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**ROBOT DRIVE SYSTEMS AND END EFFECTORS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**SENSORS IN ROBOTICS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**PROGRAMMING AND APPLICATIONS OF ROBOT** **9**",
+      "hours": null
+    }
+  ]
+}

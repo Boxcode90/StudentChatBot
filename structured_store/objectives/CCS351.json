@@ -1,0 +1,11 @@
+{
+  "course_code": "CCS351",
+  "objectives": [
+    ":**",
+    "To learn about Modern Cryptography.",
+    "To focus on how cryptographic algorithms and protocols work and how to use them.",
+    "To build a Pseudorandom permutation.",
+    "To construct Basic cryptanalytic techniques.",
+    "To provide instruction on how to use the concepts of block ciphers and message authentication codes."
+  ]
+}

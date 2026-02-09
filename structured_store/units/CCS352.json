@@ -1,0 +1,30 @@
+{
+  "course_code": "CCS352",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION TO MULTIMEDIA** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**MULTIMEDIA FILE FORMATS AND STANDARDS** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**MULTIMEDIA AUTHORING** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**ANIMATION** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**MULTIMEDIA APPLICATIONS** **6**",
+      "hours": null
+    }
+  ]
+}

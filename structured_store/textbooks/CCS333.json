@@ -1,0 +1,33 @@
+{
+  "course_code": "CCS333",
+  "textbooks": [
+    {
+      "title": "Charles Palmer, John Williamson, “Virtual Reality Blueprints: Create compelling VR\nexperiences for mobile”, Packt Publisher, 2018",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Dieter Schmalstieg, Tobias Hollerer, “Augmented Reality: Principles & Practice”, Addison\n\nWesley, 2016",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "John Vince, “Introduction to Virtual Reality”, Springer-Verlag, 2004.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "William R. Sherman, Alan B. Craig: Understanding Virtual Reality – Interface, Application,\nDesign”, Morgan Kaufmann, 2003\n\n\n# Padeepz App\n\n\n# Padeepz App\n\n**CO’s-PO’s & PSO’s MAPPING**\n\n|CO’s|PO’s|Col3|Col4|Col5|Col6|Col7|Col8|Col9|Col10|Col11|Col12|Col13|PSO’s|Col15|Col16|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|**CO’s **|**1 **|**2 **|**3 **|**4 **|**5 **|**6 **|**7 **|**8 **|**9 **|**10**|**11**|**12**|**1 **|**2 **|**3 **|\n|**1 **|3|2|2|-|3|-|-|-|2|2|1|2|2|1|2|\n|**2 **|3|2|2|1|3|-|-|-|3|2|2|3|3|1|2|\n|**3 **|3|3|2|2|3|-|-|-|3|2|1|2|3|2|2|\n|**4 **|3|3|3|2|3|-|-|-|3|2|2|3|3|2|2|\n|**5 **|3|3|3|3|3|-|-|-|3|3|3|3|3|3|3|\n|**AVg.**|3.00|2.60|2.40|2.00|3.00|-|-|-|2.80|2.20|1.80|2.60|2.80|1.80|2.20|\n\n\n**1 - low, 2 - medium, 3 - high, ‘-' - no correlation",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

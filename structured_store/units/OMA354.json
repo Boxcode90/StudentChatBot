@@ -1,0 +1,30 @@
+{
+  "course_code": "OMA354",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**MATRICES AND SYSTEM OF LINEAR EQUATIONS 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**VECTOR SPACES 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**LINEAR TRANSFORMATION 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**INNER PRODUCT SPACES 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**EIGEN VALUE PROBLEMS AND MATRIX DECOMPOSITION 9**",
+      "hours": null
+    }
+  ]
+}

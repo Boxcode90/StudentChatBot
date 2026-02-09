@@ -1,0 +1,19 @@
+{
+  "course_code": "CCS349",
+  "textbooks": [
+    {
+      "title": "Milan Sonka, Vaclav Hlavac, Roger Boyle, “Image Processing, Analysis, and Machine\nVision”, 4nd edition, Thomson Learning, 2013.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Vaibhav Verdhan,(2021, Computer Vision Using Deep Learning Neural Network\nArchitectures with Python and Keras,Apress 2021(",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

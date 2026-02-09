@@ -1,0 +1,40 @@
+{
+  "course_code": "CS3361",
+  "exercises": [
+    {
+      "number": 1,
+      "title": "Download, install and explore the features of NumPy, SciPy, Jupyter, Statsmodels and",
+      "description": null
+    },
+    {
+      "number": 2,
+      "title": "Working with Numpy arrays",
+      "description": null
+    },
+    {
+      "number": 3,
+      "title": "Working with Pandas data frames",
+      "description": null
+    },
+    {
+      "number": 4,
+      "title": "Reading data from text files, Excel and the web and exploring various commands for doing",
+      "description": null
+    },
+    {
+      "number": 5,
+      "title": "Use the diabetes data set from UCI and Pima Indians Diabetes data set for performing the",
+      "description": null
+    },
+    {
+      "number": 6,
+      "title": "Apply and explore various plotting functions on UCI data sets.",
+      "description": null
+    },
+    {
+      "number": 7,
+      "title": "Visualizing Geographic Data with Basemap",
+      "description": null
+    }
+  ]
+}

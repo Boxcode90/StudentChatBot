@@ -1,0 +1,19 @@
+{
+  "course_code": "CS3551",
+  "textbooks": [
+    {
+      "title": "Kshemkalyani Ajay D, Mukesh Singhal, “Distributed Computing: Principles, Algorithms and\nSystems”, Cambridge Press, 2011.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Mukesh Singhal, Niranjan G Shivaratri, “Advanced Concepts in Operating systems”, McGraw Hill Publishers, 1994.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

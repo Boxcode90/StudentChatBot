@@ -1,0 +1,30 @@
+{
+  "course_code": "MA3151",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "MATRICES** **9 + 3**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "DIFFERENTIAL CALCULUS 9 + 3**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "FUNCTIONS OF SEVERAL VARIABLES 9 + 3**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "INTEGRAL CALCULUS 9 + 3**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "MULTIPLE INTEGRALS** **9 + 3**",
+      "hours": null
+    }
+  ]
+}

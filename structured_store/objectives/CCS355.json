@@ -1,0 +1,11 @@
+{
+  "course_code": "CCS355",
+  "objectives": [
+    ":**",
+    "To understand the basics in deep neural networks",
+    "To understand the basics of associative memory and unsupervised learning networks",
+    "To apply CNN architectures of deep neural networks",
+    "To analyze the key computations underlying deep learning, then use them to build and train deep neural networks for various tasks.",
+    "To apply autoencoders and generative models for suitable applications."
+  ]
+}

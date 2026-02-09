@@ -1,0 +1,26 @@
+{
+  "course_code": "MA3151",
+  "textbooks": [
+    {
+      "title": "Kreyszig.E, \"Advanced Engineering Mathematics\", John Wiley and Sons,\n10 [th ] Edition, New Delhi, 2016.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Grewal.B.S., “Higher Engineering Mathematics”, Khanna Publishers, New Delhi,\n44 [th ] Edition, 2018.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "James Stewart, \" Calculus: Early Transcendentals\", Cengage Learning, 8 [th] Edition, New\nDelhi, 2015. [For",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

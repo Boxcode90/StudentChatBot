@@ -1,0 +1,30 @@
+{
+  "course_code": "CCW331",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION TO BUSINESS ANALYTICS** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**BUSINESS INTELLIGENCE** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**BUSINESS FORECASTING** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**HR & SUPPLY CHAIN ANALYTICS** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**MARKETING & SALES ANALYTICS** **6**",
+      "hours": null
+    }
+  ]
+}

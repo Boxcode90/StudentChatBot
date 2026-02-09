@@ -1,0 +1,30 @@
+{
+  "course_code": "OBT355",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**BIOLOGICAL TREATMENT PROCESS 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**WASTE BIOMASS AND ITS VALUE ADDITION 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**BIOCONVERSION OF WASTES TO ENERGY 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**CHEMICALS AND ENZYME PRODUCTION FROM WASTES 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**BIOCOMPOSTING OF ORGANIC WASTES 9**",
+      "hours": null
+    }
+  ]
+}

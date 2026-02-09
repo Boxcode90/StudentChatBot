@@ -1,0 +1,30 @@
+{
+  "course_code": "OGI351",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**REMOTE SENSING AND ELECTROMAGNETIC RADIATION 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**EMR INTERACTION WITH ATMOSPHERE AND EARTH MATERIAL 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**ORBITS AND PLATFORMS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**SENSING TECHNIQUES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**DATA PRODUCTS AND INTERPRETATION** **9**",
+      "hours": null
+    }
+  ]
+}

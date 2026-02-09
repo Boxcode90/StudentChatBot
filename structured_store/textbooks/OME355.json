@@ -1,0 +1,26 @@
+{
+  "course_code": "OME355",
+  "textbooks": [
+    {
+      "title": "Peter Fiell, Charlotte Fiell, Industrial Design A-Z, TASCHEN America Llc(2003)",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Samar Malik, Autodesk Fusion 360 - The Master Guide.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Steve Krug, Don't Make Me Think, Revisited: A Common Sense Approach to Web Usability,\nPearson,3rd edition(2014)",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "course_code": "CCS334",
+  "exercises": [
+    {
+      "number": 1,
+      "title": "Downloading and installing Hadoop; Understanding different Hadoop modes. Startup scripts,",
+      "description": null
+    },
+    {
+      "number": 2,
+      "title": "Hadoop Implementation of file management tasks, such as Adding files and directories,",
+      "description": null
+    },
+    {
+      "number": 3,
+      "title": "Implement of Matrix Multiplication with Hadoop Map Reduce",
+      "description": null
+    },
+    {
+      "number": 4,
+      "title": "Run a basic Word Count Map Reduce program to understand Map Reduce Paradigm.",
+      "description": null
+    },
+    {
+      "number": 5,
+      "title": "Installation of Hive along with practice examples.",
+      "description": null
+    },
+    {
+      "number": 7,
+      "title": "Installation of HBase, Installing thrift along with Practice examples",
+      "description": null
+    },
+    {
+      "number": 8,
+      "title": "Practice importing and exporting data from various databases.",
+      "description": null
+    }
+  ]
+}

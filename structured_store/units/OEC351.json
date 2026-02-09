@@ -1,0 +1,30 @@
+{
+  "course_code": "OEC351",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**CLASSIFICATION OF SIGNALS AND SYSTEMS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**ANALYSIS OF CONTINUOUS TIME SIGNALS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**LINEAR TIME INVARIANT CONTINUOUS TIME SYSTEMS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**ANALYSIS OF DISCRETE TIME SIGNALS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**LINEAR TIME INVARIANT-DISCRETE TIME SYSTEMS** **9**",
+      "hours": null
+    }
+  ]
+}

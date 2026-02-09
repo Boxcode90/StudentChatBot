@@ -1,0 +1,19 @@
+{
+  "course_code": "OGI351",
+  "textbooks": [
+    {
+      "title": "Thomas M.Lillesand, Ralph W. Kiefer and Jonathan W. Chipman, Remote Sensing and\nImage interpretation, John Wiley and Sons, Inc, New York,2015.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "George Joseph and C Jeganathan, Fundamentals of Remote Sensing,Third Edition\nUniversities Press (India) Private limited, Hyderabad, 2018",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

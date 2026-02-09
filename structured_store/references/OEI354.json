@@ -1,0 +1,68 @@
+{
+  "course_code": "OEI354",
+  "references": [
+    {
+      "title": "John W. Webb and Ronald A. Reis, “Programmable Logic Controllers: Principles and Applications”,\n5th Edition, Prentice Hall Inc., New Jersey, 2003.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Frank D. Petruzella, “Programmable Logic Controllers”, 5th Edition, McGraw- Hill, New York, 2016.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Krishna Kant, “Computer - Based Industrial Control”, 2nd Edition, Prentice Hall, New Delhi, 2011.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Gary Dunning, Thomson Delmar,“Programmable Logic Controller”, CeneageLearning, 3 rd\nEdition,2005.\n\n**List of Open Source Software/ Learning website:**",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "[https://archive.nptel.ac.in/courses/108/105/108105062/](https://archive.nptel.ac.in/courses/108/105/108105062/)",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "[https://nptel.ac.in/courses/108105063](https://nptel.ac.in/courses/108105063)",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "[https://www.electrical4u.com/industrial-automation/](https://www.electrical4u.com/industrial-automation/)",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "[https://realpars.com/what-is-industrial-automation/](https://realpars.com/what-is-industrial-automation/)",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "[https://automationforum.co/what-is-industrial-automation-2/](https://automationforum.co/what-is-industrial-automation-2/)\n\n**CO’s-PO’s & PSO’s MAPPING**\n\n|CO’s|PO’s|Col3|Col4|Col5|Col6|Col7|Col8|Col9|Col10|Col11|Col12|Col13|PSO’s|Col15|Col16|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|<br>**CO’s**|1|2|3|4|5|6|7|8|9|10|11|12|1|2|3|\n|** CO1**|3|2|2|2|1|1|-|1|-|1|-|1|1|-|1|\n|**CO2**|3|`1|1|-|1|-|-|1|-|1|-|-|1|-|1|\n|**CO3**|3|-|1|-|1|-|-|1|-|1|-|-|1|-|1|\n|**CO4**|3|3|3|3|1|||1||1|||1||1|\n\n\n# Padeepz App\n\n\n# Padeepz App\n\n|CO5|3|3|3|3|1|1|Col8|1|Col10|1|Col12|Col13|1|Col15|1|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|**AVg.**|3|2.25|2|2.6|1|1|-|1|-|1|-|-|1|-|1|\n\n\n**1 - low, 2 - medium, 3 - high, ‘-“- no correlation",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

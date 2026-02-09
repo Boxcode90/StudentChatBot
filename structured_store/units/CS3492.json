@@ -1,0 +1,30 @@
+{
+  "course_code": "CS3492",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**RELATIONAL DATABASES** **10**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**DATABASE DESIGN** **8**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**TRANSACTIONS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**IMPLEMENTATION TECHNIQUES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**ADVANCED TOPICS** **9**",
+      "hours": null
+    }
+  ]
+}

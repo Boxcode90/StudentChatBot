@@ -1,0 +1,30 @@
+{
+  "course_code": "CCS368",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**FOUNDATIONS OF DATA SYSTEMS** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**REAL-TIME DATA PROCESSING** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**DATA MODELS AND QUERY LANGUAGES** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**EVENT PROCESSING WITH APACHE KAFKA** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**REAL-TIME PROCESSING USING SPARK STREAMING** **6**",
+      "hours": null
+    }
+  ]
+}

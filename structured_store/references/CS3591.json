@@ -1,0 +1,33 @@
+{
+  "course_code": "CS3591",
+  "references": [
+    {
+      "title": "Larry L. Peterson, Bruce S. Davie, Computer Networks: A Systems Approach, Fifth Edition,\nMorgan Kaufmann Publishers Inc., 2012.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "William Stallings, Data and Computer Communications, Tenth Edition, Pearson Education,",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "3. Nader F. Mir, Computer and Communication Networks, Second Edition, Prentice Hall, 2014.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Ying-Dar Lin, Ren-Hung Hwang, Fred Baker, “Computer Networks: An Open Source\nApproach”, McGraw Hill, 2012.\n\n**CO’s-PO’s & PSO’s MAPPING**\n\n|CO’s|PO’s|Col3|Col4|Col5|Col6|Col7|Col8|Col9|Col10|Col11|Col12|Col13|PSO’s|Col15|Col16|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|**CO’s**|**1 **|**2 **|**3 **|**4 **|**5 **|**6 **|**7 **|**8 **|**9 **|**10**|**11**|**12**|**1 **|**2 **|**3 **|\n|**1 **|**- **|2|**- **|**- **||**- **|**- **|**- **|**- **|**- **|**- **|**- **|3|**- **|**- **|\n|**2 **|**- **|1|**- **|**- **|2|**- **|**- **|**- **|**- **|**- **|**- **|2|**- **|2|**- **|\n|**3 **|**- **|2|**- **|**- **|3|**- **|**- **|**- **|**- **|**- **|**- **|**- **|**- **|3|**- **|\n|**4 **|**- **||**- **|1|2|**- **|**- **|**- **|**- **|3|**- **|**- **|**- **|**- **|**- **|\n|**5 **|**- **|3|2|**- **|**- **|**- **|**- **|**- **|**- **|**- **|**- **|**- **|**- **|**- **|3|\n|**AVg.**|-|1|-|-|1|-|-|-|-|1|-|-|-|1|1|\n\n\n**1 - low, 2 - medium, 3 - high, ‘-“- no correlation",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

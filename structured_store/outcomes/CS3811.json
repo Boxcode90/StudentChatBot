@@ -1,0 +1,21 @@
+{
+  "course_code": "CS3811",
+  "outcomes": [
+    {
+      "code": "CO1",
+      "description": "Gain Domain knowledge and technical skill set required for solving industry / research problems"
+    },
+    {
+      "code": "CO2",
+      "description": "Provide solution architecture, module level designs, algorithms"
+    },
+    {
+      "code": "CO3",
+      "description": "Implement, test and deploy the solution for the target platform"
+    },
+    {
+      "code": "CO4",
+      "description": "Prepare detailed technical report, demonstrate and present the work # Padeepz App # Padeepz App **VERTICALS**"
+    }
+  ]
+}

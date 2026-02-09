@@ -1,0 +1,26 @@
+{
+  "course_code": "CBM348",
+  "textbooks": [
+    {
+      "title": "Book specially prepared by NASSCOM as per the MoU.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Karl T Ulrich and Stephen D Eppinger, \"Product Design and Development\", Tata McGraw Hill,\n\nFifth Edition, 2011.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "John W Newstorm and Keith Davis, \"Organizational Behavior\", Tata McGraw Hill, Eleventh\n\nEdition, 2005.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

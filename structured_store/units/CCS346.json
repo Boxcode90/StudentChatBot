@@ -1,0 +1,30 @@
+{
+  "course_code": "CCS346",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**EXPLORATORY DATA ANALYSIS** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**EDA USING PYTHON** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**UNIVARIATE ANALYSIS** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**BIVARIATE ANALYSIS** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**MULTIVARIATE AND TIME SERIES ANALYSIS** **6**",
+      "hours": null
+    }
+  ]
+}

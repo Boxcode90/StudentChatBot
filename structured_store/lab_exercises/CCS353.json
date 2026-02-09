@@ -1,0 +1,55 @@
+{
+  "course_code": "CCS353",
+  "exercises": [
+    {
+      "number": 1,
+      "title": "Construct Huffman codes for given symbol probabilities.",
+      "description": null
+    },
+    {
+      "number": 2,
+      "title": "Encode run lengths with fixed-length code.",
+      "description": null
+    },
+    {
+      "number": 3,
+      "title": "Lempel-Ziv algorithm for adaptive variable-length encoding",
+      "description": null
+    },
+    {
+      "number": 4,
+      "title": "Compress the given word using arithmetic coding based on the frequency of the letters.",
+      "description": null
+    },
+    {
+      "number": 5,
+      "title": "Write a shell script, which converts all images in the current directory in JPEG.",
+      "description": null
+    },
+    {
+      "number": 6,
+      "title": "Write a program to split images from a video without using any primitives.",
+      "description": null
+    },
+    {
+      "number": 7,
+      "title": "Create a photo album of a trip by applying appropriate image dimensions and format.",
+      "description": null
+    },
+    {
+      "number": 8,
+      "title": "Write the code for identifying the popularity of content retrieval from media server.",
+      "description": null
+    },
+    {
+      "number": 9,
+      "title": "Write the code for ensuring data availability in disks using strip based method.",
+      "description": null
+    },
+    {
+      "number": 10,
+      "title": "Program for scheduling requests for data streams.",
+      "description": null
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "course_code": "MF3003",
+  "textbooks": [
+    {
+      "title": "[Robert W. Messler, Reverse Engineering: Mechanisms, Structures, Systems & Materials, 1st](javascript://)\nEdition, McGraw-Hill Education, 2014",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Wego Wang, Reverse Engineering Technology of Reinvention, CRC Press, 2011",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "course_code": "CS3691",
+  "exercises": [
+    {
+      "number": 2,
+      "title": "Test data transfer between registers and memory.",
+      "description": null
+    },
+    {
+      "number": 3,
+      "title": "Perform ALU operations.",
+      "description": null
+    },
+    {
+      "number": 4,
+      "title": "Write Basic and arithmetic Programs Using Embedded C.",
+      "description": null
+    },
+    {
+      "number": 5,
+      "title": "Introduction to Arduino platform and programming",
+      "description": null
+    },
+    {
+      "number": 6,
+      "title": "Explore different communication methods with IoT devices (Zigbee, GSM, Bluetooth)",
+      "description": null
+    },
+    {
+      "number": 7,
+      "title": "Introduction to Raspberry PI platform and python programming",
+      "description": null
+    },
+    {
+      "number": 8,
+      "title": "Interfacing sensors with Raspberry PI",
+      "description": null
+    },
+    {
+      "number": 9,
+      "title": "Communicate between Arduino and Raspberry PI using any wireless medium",
+      "description": null
+    },
+    {
+      "number": 10,
+      "title": "Setup a cloud platform to log the data",
+      "description": null
+    },
+    {
+      "number": 11,
+      "title": "Log Data using Raspberry PI and upload to the cloud platform",
+      "description": null
+    },
+    {
+      "number": 12,
+      "title": "Design an IOT based system",
+      "description": null
+    }
+  ]
+}

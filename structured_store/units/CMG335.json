@@ -1,0 +1,30 @@
+{
+  "course_code": "CMG335",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**CURRENCY EXCHANGE AND PAYMENT** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**DIGITAL FINANCE AND ALTERNATIVE FINANCE** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**INSURETECH** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**PEER TO PEER LENDING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**REGULATORY ISSUES** **9**",
+      "hours": null
+    }
+  ]
+}

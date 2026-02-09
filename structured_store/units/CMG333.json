@@ -1,0 +1,30 @@
+{
+  "course_code": "CMG333",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION TO INDIAN BANKING SYSTEM** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**MANAGING BANK FUNDS/ PRODUCTS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**DEVELOPMENT IN BANKING TECHNOLOGY** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**FINANCIAL SERVICES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**INSURANCE** **9**",
+      "hours": null
+    }
+  ]
+}

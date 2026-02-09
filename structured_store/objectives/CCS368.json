@@ -1,0 +1,11 @@
+{
+  "course_code": "CCS368",
+  "objectives": [
+    ":**",
+    "Introduce Data Processing terminology, definition & concepts",
+    "Define different types of Data Processing",
+    "Explain the concepts of Real-time Data processing",
+    "Select appropriate structures for designing and running real-time data services in a business environment",
+    "Illustrate the benefits and drive the adoption of real-time data services to solve real world problems"
+  ]
+}

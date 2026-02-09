@@ -1,0 +1,11 @@
+{
+  "course_code": "CCS349",
+  "objectives": [
+    ":**",
+    "To understand the basics of image processing techniques for computer vision.",
+    "To learn the techniques used for image pre-processing.",
+    "To discuss the various object detection techniques.",
+    "To understand the various Object recognition mechanisms.",
+    "To elaborate on the video analytics techniques."
+  ]
+}

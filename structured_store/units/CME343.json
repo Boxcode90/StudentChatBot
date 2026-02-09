@@ -1,0 +1,35 @@
+{
+  "course_code": "CME343",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**FUNDAMENTALS OF NPD** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**MATERIAL SPECIFICATIONS, ANALYSIS & PROCESS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**ESSENTIALS OF NPD** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**CRITERIONS OF NPD** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**CRITERIONS OF NPD** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**REPORTING & FORWARD-THINKING OF NPD** **9**",
+      "hours": null
+    }
+  ]
+}

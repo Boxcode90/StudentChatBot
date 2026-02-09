@@ -1,0 +1,19 @@
+{
+  "course_code": "CS3492",
+  "textbooks": [
+    {
+      "title": "Abraham Silberschatz, Henry F. Korth, S. Sudharshan, “Database System Concepts”, Seventh\nEdition, McGraw Hill, 2020.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Ramez Elmasri, Shamkant B. Navathe, “Fundamentals of Database Systems”, Seventh\nEdition, Pearson Education, 2017",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

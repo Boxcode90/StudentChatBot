@@ -1,0 +1,25 @@
+{
+  "course_code": "OEE352",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**ROTATING POWER CONVERTERS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**STATIC POWER CONVERTERS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "CONTROL OF DC AND AC MOTOR DRIVES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "HYBRID ELECTRIC VEHICLE ARCHITECTURE AND POWER TRAIN**",
+      "hours": null
+    }
+  ]
+}

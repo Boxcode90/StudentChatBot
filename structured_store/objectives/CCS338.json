@@ -1,0 +1,11 @@
+{
+  "course_code": "CCS338",
+  "objectives": [
+    ":**",
+    "To understand the fundamental concepts related to Image formation and processing.",
+    "To learn feature detection, matching and detection",
+    "To become familiar with feature based alignment and motion estimation",
+    "To develop skills on 3D reconstruction",
+    "To understand image based rendering and recognition"
+  ]
+}

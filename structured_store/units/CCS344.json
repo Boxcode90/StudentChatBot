@@ -1,0 +1,30 @@
+{
+  "course_code": "CCS344",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**FOOT PRINTING, RECONNAISSANCE AND SCANNING NETWORKS** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**ENUMERATION AND VULNERABILITY ANALYSIS** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**SYSTEM HACKING** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**NETWORK PROTECTION SYSTEMS** **6**",
+      "hours": null
+    }
+  ]
+}

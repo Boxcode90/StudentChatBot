@@ -1,0 +1,30 @@
+{
+  "course_code": "CBM356",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION TO MEDICAL INFORMATICS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**COMPUTERS IN CLINICAL LABORATORY AND MEDICAL IMAGING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**COMPUTERISED PATIENT RECORD** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**COMPUTER ASSISTED MEDICAL DECISION-MAKING** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**RECENT TRENDS IN MEDICAL INFORMATICS** **9**",
+      "hours": null
+    }
+  ]
+}

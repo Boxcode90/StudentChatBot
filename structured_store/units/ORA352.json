@@ -1,0 +1,30 @@
+{
+  "course_code": "ORA352",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION TO MOBILE ROBOTICS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**KINEMATICS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**PERCEPTION** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**LOCALIZATION** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**PLANNING, NAVIGATION AND COLLABORATIVE ROBOTS** **9**",
+      "hours": null
+    }
+  ]
+}

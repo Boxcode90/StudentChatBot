@@ -1,0 +1,11 @@
+{
+  "course_code": "OMA354",
+  "objectives": [
+    ":**",
+    "To test the consistency and solve system of linear equations.",
+    "To find the basis and dimension of vector space.",
+    "To obtain the matrix of linear transformation and its eigenvalues and eigenvectors.",
+    "To find orthonormal basis of inner product space and find least square approximation.",
+    "To find eigenvalues of a matrix using numerical techniques and perform matrix decomposition."
+  ]
+}

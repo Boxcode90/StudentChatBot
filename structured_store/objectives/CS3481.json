@@ -1,0 +1,29 @@
+{
+  "course_code": "CS3481",
+  "objectives": [
+    ":**",
+    "To learn and implement important commands in SQL.",
+    "To learn the usage of nested and joint queries.",
+    "To understand functions, procedures and procedural extensions of databases.",
+    "To understand design and implementation of typical database applications.",
+    "To be familiar with the use of a front end tool for GUI based application development. **LIST OF EXPERIMENTS:**",
+    "Create a database table, add constraints (primary key, unique, check, Not null), insert rows, update and delete rows using SQL DDL and DML commands.",
+    "Create a set of tables, add foreign key constraints and incorporate referential integrity.",
+    "Query the database tables using different ‘where’ clause conditions and also implement aggregate functions.",
+    "Query the database tables and explore sub queries and simple join operations.",
+    "Query the database tables and explore natural, equi and outer joins.",
+    "Write user defined functions and stored procedures in SQL.",
+    "Execute complex transactions and realize DCL and TCL commands.",
+    "Write SQL Triggers for insert, delete, and update operations in a database table.",
+    "Create View and index for database tables with a large number of records.",
+    "0. Create an XML database and validate it using XML schema.",
+    "1. Create Document, column and graph based data using NOSQL database tools.",
+    "2. Develop a simple GUI based database application and incorporate all the abovementioned features",
+    "3. Case Study using any of the real life database applications from the following list # Padeepz App # Padeepz App a) Inventory Management for a EMart Grocery Shop b) Society Financial Management c) Cop Friendly App – Eseva d) Property Management – eMall e) Star Small and Medium Banking and Finance",
+    "Build Entity Model diagram. The diagram should align with the business and functional goals stated in the application.",
+    "Apply Normalization rules in designing the tables in scope.",
+    "Prepared applicable views, triggers (for auditing purposes), functions for enabling enterprise grade features.",
+    "Build PL SQL / Stored Procedures for Complex Functionalities, ex EOD Batch Processing for calculating the EMI for Gold Loan for each eligible Customer.",
+    "Ability to showcase ACID Properties with sample queries with appropriate settings **TOTAL: 45 PERIODS**"
+  ]
+}

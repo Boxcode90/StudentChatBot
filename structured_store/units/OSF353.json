@@ -1,0 +1,30 @@
+{
+  "course_code": "OSF353",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**SAFETY IN THE STORAGE AND HANDLING OF CHEMICALS AND GASES 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "CHEMICAL REACTION HAZARDS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**SAFETY IN THE DESIGN OF CHEMICAL PROCESS PLANTS 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**SAFETY IN THE OPERATION OF CHEMICAL PROCESS PLANTS 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**SAFETY AND ANALYSIS 9**",
+      "hours": null
+    }
+  ]
+}

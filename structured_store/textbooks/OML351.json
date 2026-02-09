@@ -1,0 +1,26 @@
+{
+  "course_code": "OML351",
+  "textbooks": [
+    {
+      "title": "Baldev Raj, T. Jayakumar and M. Thavasimuthu, Practical Non Destructive Testing, Alpha\nScience International Limited, 3rd edition, 2002.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "J. Prasad and C. G. K. Nair, Non-Destructive Test and Evaluation of Materials, Tata McGrawHill Education, 2nd edition, 2011.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Ravi Prakash, “Non-Destructive Testing Techniques”, 1st revised edition, New Age\nInternational Publishers, 2010.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

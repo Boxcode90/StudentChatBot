@@ -1,0 +1,11 @@
+{
+  "course_code": "CCS335",
+  "objectives": [
+    ":**",
+    "To understand the principles of cloud architecture, models and infrastructure.",
+    "To understand the concepts of virtualization and virtual machines.",
+    "To gain knowledge about virtualization Infrastructure.",
+    "To explore and experiment with various Cloud deployment environments.",
+    "To learn about the security issues in the cloud environment."
+  ]
+}

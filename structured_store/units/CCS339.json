@@ -1,0 +1,30 @@
+{
+  "course_code": "CCS339",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION TO BLOCKCHAIN** **7**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**BITCOIN AND CRYPTOCURRENCY** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**BITCOIN CONSENSUS** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**HYPERLEDGER FABRIC & ETHEREUM** **5**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**BLOCKCHAIN APPLICATIONS** **6**",
+      "hours": null
+    }
+  ]
+}

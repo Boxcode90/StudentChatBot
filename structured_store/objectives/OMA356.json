@@ -1,0 +1,11 @@
+{
+  "course_code": "OMA356",
+  "objectives": [
+    ":**",
+    "To introduce the basic concepts of probability, one and two dimensional random variables with applications to engineering which can describe real life phenomenon.",
+    "To understand the basic concepts of random processes which are widely used in communication networks.",
+    "To acquaint with specialized random processes which are apt for modelling the real time scenario.",
+    "To understand the concept of correlation and spectral densities.",
+    "To understand the significance of linear systems with random inputs."
+  ]
+}

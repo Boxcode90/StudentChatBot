@@ -1,0 +1,11 @@
+{
+  "course_code": "CS3452",
+  "objectives": [
+    ":**",
+    "To understand foundations of computation including automata theory",
+    "To construct models of regular expressions and languages.",
+    "To design context free grammar and push down automata",
+    "To understand Turing machines and their capability",
+    "To understand Undecidability and NP class problems"
+  ]
+}

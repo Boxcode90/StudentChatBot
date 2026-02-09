@@ -1,0 +1,30 @@
+{
+  "course_code": "OPY353",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION AND SIGNIFICANCE** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**PHYTOCHEMICALS AS NUTRACEUTICALS** **11**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**ASSESSMENT OF ANTIOXIDANT ACTIVITY** **11**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**ROLE IN HEALTH AND DISEASE** **11**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**SAFETY ISSUES** **6**",
+      "hours": null
+    }
+  ]
+}

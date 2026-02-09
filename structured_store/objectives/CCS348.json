@@ -1,0 +1,11 @@
+{
+  "course_code": "CCS348",
+  "objectives": [
+    ":**",
+    "To introduce the student to the notion of a game, its solutions concepts, and other basic notions and tools of game theory, and the main applications for which they are appropriate, including electronic trading markets.",
+    "To formalize the notion of strategic thinking and rational choice by using the tools of game theory, and to provide insights into using game theory in 41odeIIing applications.",
+    "To draw the connections between game theory, computer science, and economics, especially emphasizing the computational issues.",
+    "To introduce contemporary topics in the intersection of game theory, computer science, and economics.",
+    "To apply game theory in searching, auctioning and trading."
+  ]
+}

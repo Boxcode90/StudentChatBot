@@ -1,0 +1,70 @@
+{
+  "course_code": "CS3481",
+  "exercises": [
+    {
+      "number": 1,
+      "title": "Create a database table, add constraints (primary key, unique, check, Not null), insert rows,",
+      "description": null
+    },
+    {
+      "number": 2,
+      "title": "Create a set of tables, add foreign key constraints and incorporate referential integrity.",
+      "description": null
+    },
+    {
+      "number": 3,
+      "title": "Query the database tables using different ‘where’ clause conditions and also implement",
+      "description": null
+    },
+    {
+      "number": 4,
+      "title": "Query the database tables and explore sub queries and simple join operations.",
+      "description": null
+    },
+    {
+      "number": 5,
+      "title": "Query the database tables and explore natural, equi and outer joins.",
+      "description": null
+    },
+    {
+      "number": 6,
+      "title": "Write user defined functions and stored procedures in SQL.",
+      "description": null
+    },
+    {
+      "number": 7,
+      "title": "Execute complex transactions and realize DCL and TCL commands.",
+      "description": null
+    },
+    {
+      "number": 8,
+      "title": "Write SQL Triggers for insert, delete, and update operations in a database table.",
+      "description": null
+    },
+    {
+      "number": 9,
+      "title": "Create View and index for database tables with a large number of records.",
+      "description": null
+    },
+    {
+      "number": 10,
+      "title": "Create an XML database and validate it using XML schema.",
+      "description": null
+    },
+    {
+      "number": 11,
+      "title": "Create Document, column and graph based data using NOSQL database tools.",
+      "description": null
+    },
+    {
+      "number": 12,
+      "title": "Develop a simple GUI based database application and incorporate all the abovementioned features",
+      "description": null
+    },
+    {
+      "number": 13,
+      "title": "Case Study using any of the real life database applications from the following list",
+      "description": null
+    }
+  ]
+}

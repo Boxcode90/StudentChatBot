@@ -1,0 +1,30 @@
+{
+  "course_code": "OML352",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**DIELECTRIC MATERIALS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**MAGNETIC MATERIALS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**SEMICONDUCTOR MATERIALS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**MATERIALS FOR ELECTRICAL APPLICATIONS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**OPTICAL AND OPTOELECTRONIC MATERIALS** **9**",
+      "hours": null
+    }
+  ]
+}

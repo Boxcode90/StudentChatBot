@@ -1,0 +1,19 @@
+{
+  "course_code": "GE3151",
+  "textbooks": [
+    {
+      "title": "Allen B. Downey, “Think Python: How to Think like a Computer Scientist”, 2nd Edition,\nO’Reilly Publishers, 2016.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Karl Beecher, “Computational Thinking: A Beginner's Guide to Problem Solving and\nProgramming”, 1st Edition, BCS Learning & Development Limited, 2017.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

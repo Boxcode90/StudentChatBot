@@ -1,0 +1,75 @@
+{
+  "course_code": "CS3311",
+  "exercises": [
+    {
+      "number": 1,
+      "title": "Array implementation of Stack, Queue and Circular Queue ADTs",
+      "description": null
+    },
+    {
+      "number": 2,
+      "title": "Implementation of Singly Linked List",
+      "description": null
+    },
+    {
+      "number": 3,
+      "title": "Linked list implementation of Stack and Linear Queue ADTs",
+      "description": null
+    },
+    {
+      "number": 4,
+      "title": "Implementation of Polynomial Manipulation using Linked list",
+      "description": null
+    },
+    {
+      "number": 5,
+      "title": "Implementation of Evaluating Postfix Expressions, Infix to Postfix conversion",
+      "description": null
+    },
+    {
+      "number": 6,
+      "title": "Implementation of Binary Search Trees",
+      "description": null
+    },
+    {
+      "number": 7,
+      "title": "Implementation of AVL Trees",
+      "description": null
+    },
+    {
+      "number": 8,
+      "title": "Implementation of Heaps using Priority Queues",
+      "description": null
+    },
+    {
+      "number": 9,
+      "title": "Implementation of Dijkstra’s Algorithm",
+      "description": null
+    },
+    {
+      "number": 10,
+      "title": "Implementation of Prim’s Algorithm",
+      "description": null
+    },
+    {
+      "number": 11,
+      "title": "Implementation of Linear Search and Binary Search",
+      "description": null
+    },
+    {
+      "number": 12,
+      "title": "Implementation of Insertion Sort and Selection Sort",
+      "description": null
+    },
+    {
+      "number": 13,
+      "title": "Implementation of Merge Sort",
+      "description": null
+    },
+    {
+      "number": 14,
+      "title": "Implementation of Open Addressing (Linear Probing and Quadratic Probing)",
+      "description": null
+    }
+  ]
+}

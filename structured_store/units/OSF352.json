@@ -1,0 +1,30 @@
+{
+  "course_code": "OSF352",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION AND SCOPE** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**MONITORING FOR SAFETY, HEALTH & ENVIRONMENT** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**OCCUPATIONAL HEALTH AND ENVIRONMENTAL SAFETY EDUCATION 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**OCCUPATIONAL SAFETY, HEALTH AND ENVIRONMENT MANAGEMENT 9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**INDUSTRIAL HAZARDS** **9**",
+      "hours": null
+    }
+  ]
+}

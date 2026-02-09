@@ -1,0 +1,30 @@
+{
+  "course_code": "AU3791",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**DESIGN CONSIDERATIONS FOR ELECTRIC VEHICLES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "**ENERGY SOURCES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**MOTORS AND DRIVES** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "**POWER CONVERTERS AND CONTROLLERS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**HYBRID AND ELECTRIC VEHICLES** **9**",
+      "hours": null
+    }
+  ]
+}

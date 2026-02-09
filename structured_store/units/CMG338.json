@@ -1,0 +1,30 @@
+{
+  "course_code": "CMG338",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "**INTRODUCTION TO MANAGING TEAMS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "MANAGING AND DEVELOPING EFFECTIVE TEAMS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "**INTRODUCTION TO LEADERSHIP** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "LEADERSHIP IN ORGANISATIONS** **9**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "LEADERSHIP EFFECTIVENESS** **9**",
+      "hours": null
+    }
+  ]
+}

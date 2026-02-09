@@ -1,0 +1,19 @@
+{
+  "course_code": "CS3351",
+  "textbooks": [
+    {
+      "title": "M. Morris Mano, Michael D. Ciletti, “Digital Design : With an Introduction to the Verilog HDL,\nVHDL, and System Verilog”, Sixth Edition, Pearson Education, 2018.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "David A. Patterson, John L. Hennessy, “Computer Organization and Design, The\nHardware/Software Interface”, Sixth Edition, Morgan Kaufmann/Elsevier, 2020.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

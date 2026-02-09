@@ -1,0 +1,130 @@
+{
+  "course_code": "CCS356",
+  "exercises": [
+    {
+      "number": 1,
+      "title": "Identify a software system that needs to be developed.",
+      "description": null
+    },
+    {
+      "number": 2,
+      "title": "Document the Software Requirements Specification (SRS) for the identified system.",
+      "description": null
+    },
+    {
+      "number": 3,
+      "title": "Identify use cases and develop the Use Case model.",
+      "description": null
+    },
+    {
+      "number": 4,
+      "title": "Identify the conceptual classes and develop a Domain Model and also derive a Class",
+      "description": null
+    },
+    {
+      "number": 5,
+      "title": "Using the identified scenarios, find the interaction between objects and represent them using",
+      "description": null
+    },
+    {
+      "number": 6,
+      "title": "Draw relevant State Chart and Activity Diagrams for the same system.",
+      "description": null
+    },
+    {
+      "number": 7,
+      "title": "Implement the system as per the detailed design",
+      "description": null
+    },
+    {
+      "number": 8,
+      "title": "Test the software system for all the scenarios identified as per the usecase diagram",
+      "description": null
+    },
+    {
+      "number": 9,
+      "title": "Improve the reusability and maintainability of the software system by applying appropriate",
+      "description": null
+    },
+    {
+      "number": 10,
+      "title": "Implement the modified system and test it for various scenarios.",
+      "description": null
+    },
+    {
+      "number": 1,
+      "title": "Passport automation system.",
+      "description": null
+    },
+    {
+      "number": 2,
+      "title": "Book bank",
+      "description": null
+    },
+    {
+      "number": 3,
+      "title": "Exam registration",
+      "description": null
+    },
+    {
+      "number": 4,
+      "title": "Stock maintenance system.",
+      "description": null
+    },
+    {
+      "number": 5,
+      "title": "Online course reservation system",
+      "description": null
+    },
+    {
+      "number": 6,
+      "title": "Airline/Railway reservation system",
+      "description": null
+    },
+    {
+      "number": 7,
+      "title": "Software personnel management system",
+      "description": null
+    },
+    {
+      "number": 8,
+      "title": "Credit card processing",
+      "description": null
+    },
+    {
+      "number": 9,
+      "title": "e-book management system",
+      "description": null
+    },
+    {
+      "number": 10,
+      "title": "Recruitment system",
+      "description": null
+    },
+    {
+      "number": 11,
+      "title": "Foreign trading system",
+      "description": null
+    },
+    {
+      "number": 12,
+      "title": "Conference management system",
+      "description": null
+    },
+    {
+      "number": 13,
+      "title": "BPO management system",
+      "description": null
+    },
+    {
+      "number": 14,
+      "title": "Library management system",
+      "description": null
+    },
+    {
+      "number": 15,
+      "title": "Student information system",
+      "description": null
+    }
+  ]
+}

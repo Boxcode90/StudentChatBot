@@ -1,0 +1,40 @@
+{
+  "course_code": "BE3251",
+  "textbooks": [
+    {
+      "title": "Kothari DP and I.J Nagrath, “Basic Electrical and Electronics Engineering”, Second Edition,\nMcGraw Hill Education, 2020",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "S.K.Bhattacharya “Basic Electrical and Electronics Engineering”, Pearson Education, Second\nEdition, 2017.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Sedha R.S., “A textbook book of Applied Electronics”, S. Chand & Co., 2008",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "James A .Svoboda, Richard C. Dorf, “Dorf’s Introduction to Electric Circuits”, Wiley, 2018.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "A.K. Sawhney, Puneet Sawhney ‘A Course in Electrical & Electronic Measurements &\nInstrumentation’, Dhanpat Rai and Co, 2015.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

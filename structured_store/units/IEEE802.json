@@ -1,0 +1,15 @@
+{
+  "course_code": "IEEE802",
+  "units": [
+    {
+      "unit_number": "IV",
+      "unit_title": "**APPLICATION LAYER SECURITY** **5**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "**SECURITY PRACTICES** **6**",
+      "hours": null
+    }
+  ]
+}

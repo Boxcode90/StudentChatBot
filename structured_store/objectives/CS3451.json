@@ -1,0 +1,13 @@
+{
+  "course_code": "CS3451",
+  "objectives": [
+    ":**",
+    "To understand the basics and functions of operating systems.",
+    "To understand processes and threads",
+    "To analyze scheduling algorithms and process synchronization.",
+    "To understand the concept of deadlocks.",
+    "To analyze various memory management schemes.",
+    "To be familiar with I/O management and file systems.",
+    "To be familiar with the basics of virtual machines and Mobile OS like iOS and Android **.**"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "course_code": "CCS370",
+  "units": [
+    {
+      "unit_number": "I",
+      "unit_title": "FOUNDATIONS OF DESIGN** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "II",
+      "unit_title": "FOUNDATIONS OF UI DESIGN** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "III",
+      "unit_title": "FOUNDATIONS OF UX DESIGN** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "IV",
+      "unit_title": "WIREFRAMING, PROTOTYPING AND TESTING** **6**",
+      "hours": null
+    },
+    {
+      "unit_number": "V",
+      "unit_title": "RESEARCH, DESIGNING, IDEATING, & INFORMATION ARCHITECTURE** **6**",
+      "hours": null
+    }
+  ]
+}

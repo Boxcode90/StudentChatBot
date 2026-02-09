@@ -1,0 +1,47 @@
+{
+  "course_code": "MA3251",
+  "references": [
+    {
+      "title": "Burden, R.L and Faires, J.D, \"Numerical Analysis”, 9 [th] Edition, Cengage Learning, 2016.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Devore. J.L., \"Probability and Statistics for Engineering and the Sciences”, Cengage\nLearning, New Delhi, 8 [th] Edition, 2014.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Gerald. C.F. and Wheatley. P.O. \"Applied Numerical Analysis” Pearson Education, Asia,\nNew Delhi, 7 [th] Edition, 2007.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Gupta S.C. and Kapoor V. K., “Fundamentals of Mathematical Statistics”, Sultan Chand &\nSons, New Delhi, 12 [th] Edition, 2020.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Spiegel. M.R., Schiller. J. and Srinivasan. R.A., \"Schaum’s Outlines on Probability and\nStatistics \", Tata McGraw Hill Edition, 4 [th] Edition, 2012.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Walpole. R.E., Myers. R.H., Myers. S.L. and Ye. K., “Probability and Statistics for Engineers\nand Scientists\", 9 [th] Edition, Pearson Education, Asia, 2010.\n**CO’s-PO’s & PSO’s MAPPING**\n\n|CO|PO1|PO2|PO3|PO4|PO5|PO6|PO7|PO8|PO9|PO10|PO11|PO12|PSO1|PSO2|PSO3|\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|**CO1**|3|3|1|1|1|0|0|0|2|0|2|3|-|-|-|\n|**CO2**|3|3|1|1|1|0|0|0|2|0|2|3|-|-|-|\n|**CO3**|3|3|1|1|1|0|0|0|2|0|2|3|-|-|-|\n|**CO4**|3|3|1|1|1|0|0|0|2|0|2|3|-|-|-|\n|**CO5**|3|3|1|1|1|0|0|0|2|0|2|3|-|-|-|\n|**Avg**|3|3|1|1|1|0|0|0|2|0|2|3|-|-|-|\n\n\n**1 - low, 2 - medium, 3 - high, ‘-' - no correlation",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

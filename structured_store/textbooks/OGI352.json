@@ -1,0 +1,19 @@
+{
+  "course_code": "OGI352",
+  "textbooks": [
+    {
+      "title": "Kang - Tsung Chang, Introduction to Geographic Information Systems, McGraw Hill Publishing,\n2nd Edition, 2011.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Ian Heywood, Sarah Cornelius, Steve Carver, Srinivasa Raju, “An Introduction Geographical\nInformation Systems, Pearson Education, 2nd Edition,2007.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}

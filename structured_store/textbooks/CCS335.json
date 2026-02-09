@@ -1,0 +1,26 @@
+{
+  "course_code": "CCS335",
+  "textbooks": [
+    {
+      "title": "Kai Hwang, Geoffrey C Fox, Jack G Dongarra, “Distributed and Cloud Computing, From\nParallel Processing to the Internet of Things”, Morgan Kaufmann Publishers, 2012.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "James Turnbull, “The Docker Book”, O’Reilly Publishers, 2014.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    },
+    {
+      "title": "Krutz, R. L., Vines, R. D, “Cloud security. A Comprehensive Guide to Secure Cloud\nComputing”, Wiley Publishing, 2010.",
+      "authors": null,
+      "edition": null,
+      "publisher": null,
+      "year": null
+    }
+  ]
+}
